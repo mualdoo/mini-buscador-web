@@ -12,6 +12,8 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 # Archivos locales
+BUSQUEDA_DICT_PATH = Path(os.environ.get("BUSQUEDA_DICT_PATH", BASE_DIR / "data" / "corpus_dict_formatted.json"))
+CORPUS_PATH = Path(os.environ.get("CORPUS_PATH", BASE_DIR / "corpus_test"))
 INDEX_PATH = Path(os.environ.get("BUSQUEDA_INDEX_PATH", BASE_DIR / "data" / "index.json"))
 TEST_QUERIES_PATH = Path(os.environ.get("BUSQUEDA_TEST_QUERIES_PATH", BASE_DIR / "data" / "test_queries.json"))
 

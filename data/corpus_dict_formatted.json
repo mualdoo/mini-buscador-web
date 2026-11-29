@@ -1,1626 +1,3126 @@
 {
   "administracion": {
-    "name": "Administración",
+    "faculty": "Administración",
     "documents": [
       {
-        "administracion_de_empresas": "Administración de empresas"
+        "1486121868": {
+          "title": "Administración de empresas",
+          "file_name": "administracion_de_empresas"
+        }
       },
       {
-        "administracion_estrategica": "Administración estratégica"
+        "834076600": {
+          "title": "Administración estratégica",
+          "file_name": "administracion_estrategica"
+        }
       },
       {
-        "teoria_de_la_organizacion": "Teoría de la organización"
+        "279261987": {
+          "title": "Teoría de la organización",
+          "file_name": "teoria_de_la_organizacion"
+        }
       },
       {
-        "recursos_humanos": "Recursos humanos"
+        "1270868567": {
+          "title": "Recursos humanos",
+          "file_name": "recursos_humanos"
+        }
       },
       {
-        "gestion_empresarial": "Gestión empresarial"
+        "469754939": {
+          "title": "Gestión empresarial",
+          "file_name": "gestion_empresarial"
+        }
       },
       {
-        "liderazgo": "Liderazgo"
+        "585555873": {
+          "title": "Liderazgo",
+          "file_name": "liderazgo"
+        }
       },
       {
-        "emprendimiento": "Emprendimiento"
+        "997394632": {
+          "title": "Emprendimiento",
+          "file_name": "emprendimiento"
+        }
       },
       {
-        "marketing": "Marketing"
+        "2885868222": {
+          "title": "Marketing",
+          "file_name": "marketing"
+        }
       },
       {
-        "mercadotecnia": "Mercadotecnia"
+        "3727341822": {
+          "title": "Mercadotecnia",
+          "file_name": "mercadotecnia"
+        }
       },
       {
-        "comportamiento_organizacional": "Comportamiento organizacional"
+        "583971434": {
+          "title": "Comportamiento organizacional",
+          "file_name": "comportamiento_organizacional"
+        }
       },
       {
-        "cultura_organizacional": "Cultura organizacional"
+        "3018123711": {
+          "title": "Cultura organizacional",
+          "file_name": "cultura_organizacional"
+        }
       },
       {
-        "planeacion_estrategica": "Planeación estratégica"
+        "2383419693": {
+          "title": "Planeación estratégica",
+          "file_name": "planeacion_estrategica"
+        }
       },
       {
-        "gestion_de_proyectos": "Gestión de proyectos"
+        "2933969898": {
+          "title": "Gestión de proyectos",
+          "file_name": "gestion_de_proyectos"
+        }
       },
       {
-        "administracion_financiera": "Administración financiera"
+        "2473838482": {
+          "title": "Administración financiera",
+          "file_name": "administracion_financiera"
+        }
       },
       {
-        "logistica": "Logística"
+        "1706063863": {
+          "title": "Logística",
+          "file_name": "logistica"
+        }
       },
       {
-        "cadena_de_suministro": "Cadena de suministro"
+        "2021028328": {
+          "title": "Cadena de suministro",
+          "file_name": "cadena_de_suministro"
+        }
       },
       {
-        "responsabilidad_social_empresarial": "Responsabilidad social empresarial"
+        "401396942": {
+          "title": "Responsabilidad social empresarial",
+          "file_name": "responsabilidad_social_empresarial"
+        }
       },
       {
-        "innovacion_empresarial": "Innovación empresarial"
+        "1360104060": {
+          "title": "Innovación empresarial",
+          "file_name": "innovacion_empresarial"
+        }
       },
       {
-        "teoria_de_la_administracion": "Teoría de la administración"
+        "445157689": {
+          "title": "Teoría de la administración",
+          "file_name": "teoria_de_la_administracion"
+        }
       },
       {
-        "desarrollo_organizacional": "Desarrollo organizacional"
+        "1167175409": {
+          "title": "Desarrollo organizacional",
+          "file_name": "desarrollo_organizacional"
+        }
       }
     ]
   },
   "arquitectura": {
-    "name": "Arquitectura",
+    "faculty": "Arquitectura",
     "documents": [
       {
-        "arquitectura": "Arquitectura"
+        "1117878367": {
+          "title": "Arquitectura",
+          "file_name": "arquitectura"
+        }
       },
       {
-        "arquitectura_moderna": "Arquitectura moderna"
+        "2950784392": {
+          "title": "Arquitectura moderna",
+          "file_name": "arquitectura_moderna"
+        }
       },
       {
-        "arquitectura_contemporanea": "Arquitectura contemporánea"
+        "1625965736": {
+          "title": "Arquitectura contemporánea",
+          "file_name": "arquitectura_contemporanea"
+        }
       },
       {
-        "arquitectura_gotica": "Arquitectura gótica"
+        "3756656626": {
+          "title": "Arquitectura gótica",
+          "file_name": "arquitectura_gotica"
+        }
       },
       {
-        "arquitectura_renacentista": "Arquitectura renacentista"
+        "846456875": {
+          "title": "Arquitectura renacentista",
+          "file_name": "arquitectura_renacentista"
+        }
       },
       {
-        "arquitectura_barroca": "Arquitectura barroca"
+        "3768399739": {
+          "title": "Arquitectura barroca",
+          "file_name": "arquitectura_barroca"
+        }
       },
       {
-        "arquitectura_romana": "Arquitectura romana"
+        "442344250": {
+          "title": "Arquitectura romana",
+          "file_name": "arquitectura_romana"
+        }
       },
       {
-        "arquitectura_griega": "Arquitectura griega"
+        "2292180963": {
+          "title": "Arquitectura griega",
+          "file_name": "arquitectura_griega"
+        }
       },
       {
-        "arquitectura_sostenible": "Arquitectura sostenible"
+        "905213028": {
+          "title": "Arquitectura sostenible",
+          "file_name": "arquitectura_sostenible"
+        }
       },
       {
-        "urbanismo": "Urbanismo"
+        "133233924": {
+          "title": "Urbanismo",
+          "file_name": "urbanismo"
+        }
       },
       {
-        "diseno_arquitectonico": "Diseño arquitectónico"
+        "3604332496": {
+          "title": "Diseño arquitectónico",
+          "file_name": "diseno_arquitectonico"
+        }
       },
       {
-        "paisajismo": "Paisajismo"
+        "2079723751": {
+          "title": "Paisajismo",
+          "file_name": "paisajismo"
+        }
       },
       {
-        "arquitectura_bioclimatica": "Arquitectura bioclimática"
+        "1930488670": {
+          "title": "Arquitectura bioclimática",
+          "file_name": "arquitectura_bioclimatica"
+        }
       },
       {
-        "bauhaus": "Bauhaus"
+        "3947981450": {
+          "title": "Bauhaus",
+          "file_name": "bauhaus"
+        }
       },
       {
-        "brutalismo": "Brutalismo"
+        "2886979788": {
+          "title": "Brutalismo",
+          "file_name": "brutalismo"
+        }
       },
       {
-        "arquitectura_minimalista": "Arquitectura minimalista"
+        "1879687870": {
+          "title": "Arquitectura minimalista",
+          "file_name": "arquitectura_minimalista"
+        }
       },
       {
-        "arquitectura_mesoamericana": "Arquitectura mesoamericana"
+        "1220825188": {
+          "title": "Arquitectura mesoamericana",
+          "file_name": "arquitectura_mesoamericana"
+        }
       },
       {
-        "restauracion_arquitectonica": "Restauración arquitectónica"
+        "3073490934": {
+          "title": "Restauración arquitectónica",
+          "file_name": "restauracion_arquitectonica"
+        }
       },
       {
-        "frank_lloyd_wright": "Frank Lloyd Wright"
+        "979088510": {
+          "title": "Frank Lloyd Wright",
+          "file_name": "frank_lloyd_wright"
+        }
       },
       {
-        "le_corbusier": "Le Corbusier"
+        "2336319907": {
+          "title": "Le Corbusier",
+          "file_name": "le_corbusier"
+        }
       }
     ]
   },
   "artes": {
-    "name": "Artes",
+    "faculty": "Artes",
     "documents": [
       {
-        "historia_del_arte": "Historia del arte"
+        "2306777322": {
+          "title": "Historia del arte",
+          "file_name": "historia_del_arte"
+        }
       },
       {
-        "arte_contemporaneo": "Arte contemporáneo"
+        "135893076": {
+          "title": "Arte contemporáneo",
+          "file_name": "arte_contemporaneo"
+        }
       },
       {
-        "arte_moderno": "Arte moderno"
+        "2091580887": {
+          "title": "Arte moderno",
+          "file_name": "arte_moderno"
+        }
       },
       {
-        "arte_renacentista": "Arte renacentista"
+        "471133431": {
+          "title": "Arte renacentista",
+          "file_name": "arte_renacentista"
+        }
       },
       {
-        "arte_barroco": "Arte barroco"
+        "869707556": {
+          "title": "Arte barroco",
+          "file_name": "arte_barroco"
+        }
       },
       {
-        "impresionismo": "Impresionismo"
+        "1272523199": {
+          "title": "Impresionismo",
+          "file_name": "impresionismo"
+        }
       },
       {
-        "expresionismo": "Expresionismo"
+        "1171786408": {
+          "title": "Expresionismo",
+          "file_name": "expresionismo"
+        }
       },
       {
-        "surrealismo": "Surrealismo"
+        "79122156": {
+          "title": "Surrealismo",
+          "file_name": "surrealismo"
+        }
       },
       {
-        "cubismo": "Cubismo"
+        "2951933270": {
+          "title": "Cubismo",
+          "file_name": "cubismo"
+        }
       },
       {
-        "dadaismo": "Dadaísmo"
+        "3925858163": {
+          "title": "Dadaísmo",
+          "file_name": "dadaismo"
+        }
       },
       {
-        "arte_abstracto": "Arte abstracto"
+        "2622033822": {
+          "title": "Arte abstracto",
+          "file_name": "arte_abstracto"
+        }
       },
       {
-        "arte_conceptual": "Arte conceptual"
+        "546054380": {
+          "title": "Arte conceptual",
+          "file_name": "arte_conceptual"
+        }
       },
       {
-        "estetica": "Estética"
+        "3921368892": {
+          "title": "Estética",
+          "file_name": "estetica"
+        }
       },
       {
-        "teoria_del_arte": "Teoría del arte"
+        "791426121": {
+          "title": "Teoría del arte",
+          "file_name": "teoria_del_arte"
+        }
       },
       {
-        "performance": "Performance"
+        "4047785027": {
+          "title": "Performance",
+          "file_name": "performance"
+        }
       },
       {
-        "instalacion_artistica": "Instalación artística"
+        "905231552": {
+          "title": "Instalación artística",
+          "file_name": "instalacion_artistica"
+        }
       },
       {
-        "arte_digital": "Arte digital"
+        "671199158": {
+          "title": "Arte digital",
+          "file_name": "arte_digital"
+        }
       },
       {
-        "museologia": "Museología"
+        "3423422857": {
+          "title": "Museología",
+          "file_name": "museologia"
+        }
       },
       {
-        "vanguardismo": "Vanguardismo"
+        "1562632490": {
+          "title": "Vanguardismo",
+          "file_name": "vanguardismo"
+        }
       },
       {
-        "arte_prehispanico": "Arte prehispánico"
+        "1240373031": {
+          "title": "Arte prehispánico",
+          "file_name": "arte_prehispanico"
+        }
       }
     ]
   },
   "artes_plasticas_y_audiovisuales": {
-    "name": "Artes Plásticas y Audiovisuales",
+    "faculty": "Artes Plásticas y Audiovisuales",
     "documents": [
       {
-        "pintura": "Pintura"
+        "1756679315": {
+          "title": "Pintura",
+          "file_name": "pintura"
+        }
       },
       {
-        "escultura": "Escultura"
+        "1556635272": {
+          "title": "Escultura",
+          "file_name": "escultura"
+        }
       },
       {
-        "dibujo": "Dibujo"
+        "454749392": {
+          "title": "Dibujo",
+          "file_name": "dibujo"
+        }
       },
       {
-        "grabado": "Grabado"
+        "3035730021": {
+          "title": "Grabado",
+          "file_name": "grabado"
+        }
       },
       {
-        "fotografia": "Fotografía"
+        "4136749268": {
+          "title": "Fotografía",
+          "file_name": "fotografia"
+        }
       },
       {
-        "cine": "Cine"
+        "20464769": {
+          "title": "Cine",
+          "file_name": "cine"
+        }
       },
       {
-        "cinematografia": "Cinematografía"
+        "1948289254": {
+          "title": "Cinematografía",
+          "file_name": "cinematografia"
+        }
       },
       {
-        "documental": "Documental"
+        "3309705810": {
+          "title": "Documental",
+          "file_name": "documental"
+        }
       },
       {
-        "animacion": "Animación"
+        "3806229704": {
+          "title": "Animación",
+          "file_name": "animacion"
+        }
       },
       {
-        "cortometraje": "Cortometraje"
+        "1812644366": {
+          "title": "Cortometraje",
+          "file_name": "cortometraje"
+        }
       },
       {
-        "guion_cinematografico": "Guion cinematográfico"
+        "3482943751": {
+          "title": "Guion cinematográfico",
+          "file_name": "guion_cinematografico"
+        }
       },
       {
-        "direccion_de_fotografia": "Dirección de fotografía"
+        "2871846845": {
+          "title": "Dirección de fotografía",
+          "file_name": "direccion_de_fotografia"
+        }
       },
       {
-        "edicion_de_video": "Edición de video"
+        "1053746148": {
+          "title": "Edición de video",
+          "file_name": "edicion_de_video"
+        }
       },
       {
-        "arte_digital": "Arte digital"
+        "352065733": {
+          "title": "Arte digital",
+          "file_name": "arte_digital"
+        }
       },
       {
-        "videoarte": "Videoarte"
+        "2526058925": {
+          "title": "Videoarte",
+          "file_name": "videoarte"
+        }
       },
       {
-        "ilustracion": "Ilustración"
+        "1116405978": {
+          "title": "Ilustración",
+          "file_name": "ilustracion"
+        }
       },
       {
-        "serigrafia": "Serigrafía"
+        "126301275": {
+          "title": "Serigrafía",
+          "file_name": "serigrafia"
+        }
       },
       {
-        "acuarela": "Acuarela"
+        "1706671905": {
+          "title": "Acuarela",
+          "file_name": "acuarela"
+        }
       },
       {
-        "modelado_3d": "Modelado 3D"
+        "2641516277": {
+          "title": "Modelado 3D",
+          "file_name": "modelado_3d"
+        }
       },
       {
-        "diseno_grafico": "Diseño gráfico"
+        "3369818801": {
+          "title": "Diseño gráfico",
+          "file_name": "diseno_grafico"
+        }
       }
     ]
   },
   "ciencias_agricolas_y_pecuarias": {
-    "name": "Ciencias Agrícolas y Pecuarias",
+    "faculty": "Ciencias Agrícolas y Pecuarias",
     "documents": [
       {
-        "agronomia": "Agronomía"
+        "3665941030": {
+          "title": "Agronomía",
+          "file_name": "agronomia"
+        }
       },
       {
-        "agricultura": "Agricultura"
+        "1286559484": {
+          "title": "Agricultura",
+          "file_name": "agricultura"
+        }
       },
       {
-        "agricultura_sostenible": "Agricultura sostenible"
+        "3518452462": {
+          "title": "Agricultura sostenible",
+          "file_name": "agricultura_sostenible"
+        }
       },
       {
-        "agricultura_de_precision": "Agricultura de precisión"
+        "2111715442": {
+          "title": "Agricultura de precisión",
+          "file_name": "agricultura_de_precision"
+        }
       },
       {
-        "agroecologia": "Agroecología"
+        "3592389726": {
+          "title": "Agroecología",
+          "file_name": "agroecologia"
+        }
       },
       {
-        "permacultura": "Permacultura"
+        "548665239": {
+          "title": "Permacultura",
+          "file_name": "permacultura"
+        }
       },
       {
-        "edafologia": "Edafología"
+        "2300089140": {
+          "title": "Edafología",
+          "file_name": "edafologia"
+        }
       },
       {
-        "fertilidad_del_suelo": "Fertilidad del suelo"
+        "84198427": {
+          "title": "Fertilidad del suelo",
+          "file_name": "fertilidad_del_suelo"
+        }
       },
       {
-        "irrigacion": "Irrigación"
+        "3672924185": {
+          "title": "Irrigación",
+          "file_name": "irrigacion"
+        }
       },
       {
-        "hidroponia": "Hidroponía"
+        "4229498982": {
+          "title": "Hidroponía",
+          "file_name": "hidroponia"
+        }
       },
       {
-        "cultivo_de_maiz": "Cultivo de maíz"
+        "4058530381": {
+          "title": "Cultivo de maíz",
+          "file_name": "cultivo_de_maiz"
+        }
       },
       {
-        "cultivo_de_trigo": "Cultivo de trigo"
+        "3617793973": {
+          "title": "Cultivo de trigo",
+          "file_name": "cultivo_de_trigo"
+        }
       },
       {
-        "ganaderia": "Ganadería"
+        "3354863977": {
+          "title": "Ganadería",
+          "file_name": "ganaderia"
+        }
       },
       {
-        "produccion_animal": "Producción animal"
+        "2364959822": {
+          "title": "Producción animal",
+          "file_name": "produccion_animal"
+        }
       },
       {
-        "zootecnia": "Zootecnia"
+        "2007575193": {
+          "title": "Zootecnia",
+          "file_name": "zootecnia"
+        }
       },
       {
-        "avicultura": "Avicultura"
+        "282665036": {
+          "title": "Avicultura",
+          "file_name": "avicultura"
+        }
       },
       {
-        "apicultura": "Apicultura"
+        "1673746886": {
+          "title": "Apicultura",
+          "file_name": "apicultura"
+        }
       },
       {
-        "riego_agricola": "Riego agrícola"
+        "4082037210": {
+          "title": "Riego agrícola",
+          "file_name": "riego_agricola"
+        }
       },
       {
-        "control_biologico_de_plagas": "Control biológico de plagas"
+        "34254570": {
+          "title": "Control biológico de plagas",
+          "file_name": "control_biologico_de_plagas"
+        }
       },
       {
-        "seguridad_alimentaria": "Seguridad alimentaria"
+        "3168740572": {
+          "title": "Seguridad alimentaria",
+          "file_name": "seguridad_alimentaria"
+        }
       }
     ]
   },
   "ciencias_biologicas": {
-    "name": "Ciencias Biológicas",
+    "faculty": "Ciencias Biológicas",
     "documents": [
       {
-        "biologia": "Biología"
+        "2920389129": {
+          "title": "Biología",
+          "file_name": "biologia"
+        }
       },
       {
-        "biologia_celular": "Biología celular"
+        "3676997202": {
+          "title": "Biología celular",
+          "file_name": "biologia_celular"
+        }
       },
       {
-        "biologia_molecular": "Biología molecular"
+        "505775682": {
+          "title": "Biología molecular",
+          "file_name": "biologia_molecular"
+        }
       },
       {
-        "genetica": "Genética"
+        "2423544531": {
+          "title": "Genética",
+          "file_name": "genetica"
+        }
       },
       {
-        "ecologia": "Ecología"
+        "10800222": {
+          "title": "Ecología",
+          "file_name": "ecologia"
+        }
       },
       {
-        "evolucion_biologica": "Evolución biológica"
+        "4170829541": {
+          "title": "Evolución biológica",
+          "file_name": "evolucion_biologica"
+        }
       },
       {
-        "microbiologia": "Microbiología"
+        "2933748909": {
+          "title": "Microbiología",
+          "file_name": "microbiologia"
+        }
       },
       {
-        "botanica": "Botánica"
+        "344800063": {
+          "title": "Botánica",
+          "file_name": "botanica"
+        }
       },
       {
-        "zoologia": "Zoología"
+        "1654621613": {
+          "title": "Zoología",
+          "file_name": "zoologia"
+        }
       },
       {
-        "taxonomia": "Taxonomía"
+        "2383660118": {
+          "title": "Taxonomía",
+          "file_name": "taxonomia"
+        }
       },
       {
-        "biodiversidad": "Biodiversidad"
+        "657088715": {
+          "title": "Biodiversidad",
+          "file_name": "biodiversidad"
+        }
       },
       {
-        "biotecnologia": "Biotecnología"
+        "311097238": {
+          "title": "Biotecnología",
+          "file_name": "biotecnologia"
+        }
       },
       {
-        "bioquimica": "Bioquímica"
+        "1856090154": {
+          "title": "Bioquímica",
+          "file_name": "bioquimica"
+        }
       },
       {
-        "anatomia_comparada": "Anatomía comparada"
+        "1857022513": {
+          "title": "Anatomía comparada",
+          "file_name": "anatomia_comparada"
+        }
       },
       {
-        "fisiologia": "Fisiología"
+        "683296027": {
+          "title": "Fisiología",
+          "file_name": "fisiologia"
+        }
       },
       {
-        "biologia_marina": "Biología marina"
+        "3328388084": {
+          "title": "Biología marina",
+          "file_name": "biologia_marina"
+        }
       },
       {
-        "biologia_de_la_conservacion": "Biología de la conservación"
+        "1137928350": {
+          "title": "Biología de la conservación",
+          "file_name": "biologia_de_la_conservacion"
+        }
       },
       {
-        "ecosistema": "Ecosistema"
+        "1778430424": {
+          "title": "Ecosistema",
+          "file_name": "ecosistema"
+        }
       },
       {
-        "fotosintesis": "Fotosíntesis"
+        "710795658": {
+          "title": "Fotosíntesis",
+          "file_name": "fotosintesis"
+        }
       },
       {
-        "adn": "ADN"
+        "2982408256": {
+          "title": "ADN",
+          "file_name": "adn"
+        }
       }
     ]
   },
   "ciencias_de_la_computacion": {
-    "name": "Ciencias de la Computación",
+    "faculty": "Ciencias de la Computación",
     "documents": [
       {
-        "ciencias_de_la_computacion": "Ciencias de la computación"
+        "3538160841": {
+          "title": "Ciencias de la computación",
+          "file_name": "ciencias_de_la_computacion"
+        }
       },
       {
-        "recuperacion_de_la_informacion": "Recuperación de la información"
+        "891547327": {
+          "title": "Recuperación de la información",
+          "file_name": "recuperacion_de_la_informacion"
+        }
       },
       {
-        "estructura_de_datos": "Estructura de datos"
+        "3069054170": {
+          "title": "Estructura de datos",
+          "file_name": "estructura_de_datos"
+        }
       },
       {
-        "algoritmo": "Algoritmo"
+        "614502752": {
+          "title": "Algoritmo",
+          "file_name": "algoritmo"
+        }
       },
       {
-        "inteligencia_artificial": "Inteligencia artificial"
+        "1910747794": {
+          "title": "Inteligencia artificial",
+          "file_name": "inteligencia_artificial"
+        }
       },
       {
-        "aprendizaje_automatico": "Aprendizaje automático"
+        "3466661552": {
+          "title": "Aprendizaje automático",
+          "file_name": "aprendizaje_automatico"
+        }
       },
       {
-        "aprendizaje_profundo": "Aprendizaje profundo"
+        "424134472": {
+          "title": "Aprendizaje profundo",
+          "file_name": "aprendizaje_profundo"
+        }
       },
       {
-        "mineria_de_datos": "Minería de datos"
+        "2969482464": {
+          "title": "Minería de datos",
+          "file_name": "mineria_de_datos"
+        }
       },
       {
-        "bases_de_datos": "Bases de datos"
+        "3405647355": {
+          "title": "Bases de datos",
+          "file_name": "bases_de_datos"
+        }
       },
       {
-        "sistemas_operativos": "Sistemas operativos"
+        "1178851852": {
+          "title": "Sistemas operativos",
+          "file_name": "sistemas_operativos"
+        }
       },
       {
-        "redes_de_computadoras": "Redes de computadoras"
+        "2343452644": {
+          "title": "Redes de computadoras",
+          "file_name": "redes_de_computadoras"
+        }
       },
       {
-        "ingenieria_de_software": "Ingeniería de software"
+        "113852180": {
+          "title": "Ingeniería de software",
+          "file_name": "ingenieria_de_software"
+        }
       },
       {
-        "ciberseguridad": "Ciberseguridad"
+        "3341349609": {
+          "title": "Ciberseguridad",
+          "file_name": "ciberseguridad"
+        }
       },
       {
-        "procesamiento_del_lenguaje_natural": "Procesamiento del lenguaje natural"
+        "1665392548": {
+          "title": "Procesamiento del lenguaje natural",
+          "file_name": "procesamiento_del_lenguaje_natural"
+        }
       },
       {
-        "vision_artificial": "Visión artificial"
+        "3843866922": {
+          "title": "Visión artificial",
+          "file_name": "vision_artificial"
+        }
       },
       {
-        "computacion_en_la_nube": "Computación en la nube"
+        "2220651630": {
+          "title": "Computación en la nube",
+          "file_name": "computacion_en_la_nube"
+        }
       },
       {
-        "big_data": "Big data"
+        "337195944": {
+          "title": "Big data",
+          "file_name": "big_data"
+        }
       },
       {
-        "teoria_de_la_computacion": "Teoría de la computación"
+        "4163596191": {
+          "title": "Teoría de la computación",
+          "file_name": "teoria_de_la_computacion"
+        }
       },
       {
-        "lenguaje_de_programacion": "Lenguaje de programación"
+        "2252659335": {
+          "title": "Lenguaje de programación",
+          "file_name": "lenguaje_de_programacion"
+        }
       },
       {
-        "computacion_cuantica": "Computación cuántica"
+        "3883556981": {
+          "title": "Computación cuántica",
+          "file_name": "computacion_cuantica"
+        }
       }
     ]
   },
   "ciencias_de_la_comunicacion": {
-    "name": "Ciencias de la Comunicación",
+    "faculty": "Ciencias de la Comunicación",
     "documents": [
       {
-        "ciencias_de_la_comunicacion": "Ciencias de la comunicación"
+        "113456685": {
+          "title": "Ciencias de la comunicación",
+          "file_name": "ciencias_de_la_comunicacion"
+        }
       },
       {
-        "teoria_de_la_comunicacion": "Teoría de la comunicación"
+        "1139114642": {
+          "title": "Teoría de la comunicación",
+          "file_name": "teoria_de_la_comunicacion"
+        }
       },
       {
-        "comunicacion_de_masas": "Comunicación de masas"
+        "2356826979": {
+          "title": "Comunicación de masas",
+          "file_name": "comunicacion_de_masas"
+        }
       },
       {
-        "periodismo": "Periodismo"
+        "696519075": {
+          "title": "Periodismo",
+          "file_name": "periodismo"
+        }
       },
       {
-        "comunicacion_social": "Comunicación social"
+        "2453853264": {
+          "title": "Comunicación social",
+          "file_name": "comunicacion_social"
+        }
       },
       {
-        "comunicacion_politica": "Comunicación política"
+        "275542782": {
+          "title": "Comunicación política",
+          "file_name": "comunicacion_politica"
+        }
       },
       {
-        "comunicacion_organizacional": "Comunicación organizacional"
+        "672575448": {
+          "title": "Comunicación organizacional",
+          "file_name": "comunicacion_organizacional"
+        }
       },
       {
-        "publicidad": "Publicidad"
+        "3987753250": {
+          "title": "Publicidad",
+          "file_name": "publicidad"
+        }
       },
       {
-        "relaciones_publicas": "Relaciones públicas"
+        "1896602243": {
+          "title": "Relaciones públicas",
+          "file_name": "relaciones_publicas"
+        }
       },
       {
-        "medios_de_comunicacion": "Medios de comunicación"
+        "1524095506": {
+          "title": "Medios de comunicación",
+          "file_name": "medios_de_comunicacion"
+        }
       },
       {
-        "comunicacion_digital": "Comunicación digital"
+        "3541838229": {
+          "title": "Comunicación digital",
+          "file_name": "comunicacion_digital"
+        }
       },
       {
-        "redes_sociales": "Redes sociales"
+        "506455179": {
+          "title": "Redes sociales",
+          "file_name": "redes_sociales"
+        }
       },
       {
-        "opinion_publica": "Opinión pública"
+        "615681351": {
+          "title": "Opinión pública",
+          "file_name": "opinion_publica"
+        }
       },
       {
-        "propaganda": "Propaganda"
+        "1850167006": {
+          "title": "Propaganda",
+          "file_name": "propaganda"
+        }
       },
       {
-        "semiotica": "Semiótica"
+        "3923546679": {
+          "title": "Semiótica",
+          "file_name": "semiotica"
+        }
       },
       {
-        "estudios_culturales": "Estudios culturales"
+        "3726231846": {
+          "title": "Estudios culturales",
+          "file_name": "estudios_culturales"
+        }
       },
       {
-        "comunicacion_audiovisual": "Comunicación audiovisual"
+        "2954574604": {
+          "title": "Comunicación audiovisual",
+          "file_name": "comunicacion_audiovisual"
+        }
       },
       {
-        "alfabetizacion_mediatica": "Alfabetización mediática"
+        "1609248221": {
+          "title": "Alfabetización mediática",
+          "file_name": "alfabetizacion_mediatica"
+        }
       },
       {
-        "periodismo_digital": "Periodismo digital"
+        "1202328237": {
+          "title": "Periodismo digital",
+          "file_name": "periodismo_digital"
+        }
       },
       {
-        "teoria_de_la_informacion": "Teoría de la información"
+        "648951077": {
+          "title": "Teoría de la información",
+          "file_name": "teoria_de_la_informacion"
+        }
       }
     ]
   },
   "ciencias_de_la_electronica": {
-    "name": "Ciencias de la Electrónica",
+    "faculty": "Ciencias de la Electrónica",
     "documents": [
       {
-        "electronica": "Electrónica"
+        "928684495": {
+          "title": "Electrónica",
+          "file_name": "electronica"
+        }
       },
       {
-        "electronica_digital": "Electrónica digital"
+        "3636626905": {
+          "title": "Electrónica digital",
+          "file_name": "electronica_digital"
+        }
       },
       {
-        "electronica_analogica": "Electrónica analógica"
+        "3209394453": {
+          "title": "Electrónica analógica",
+          "file_name": "electronica_analogica"
+        }
       },
       {
-        "circuito_electrico": "Circuito eléctrico"
+        "3529867954": {
+          "title": "Circuito eléctrico",
+          "file_name": "circuito_electrico"
+        }
       },
       {
-        "circuito_integrado": "Circuito integrado"
+        "127281297": {
+          "title": "Circuito integrado",
+          "file_name": "circuito_integrado"
+        }
       },
       {
-        "microcontrolador": "Microcontrolador"
+        "2411968225": {
+          "title": "Microcontrolador",
+          "file_name": "microcontrolador"
+        }
       },
       {
-        "microprocesador": "Microprocesador"
+        "2568467487": {
+          "title": "Microprocesador",
+          "file_name": "microprocesador"
+        }
       },
       {
-        "arduino": "Arduino"
+        "2091298232": {
+          "title": "Arduino",
+          "file_name": "arduino"
+        }
       },
       {
-        "internet_de_las_cosas": "Internet de las cosas"
+        "1418629470": {
+          "title": "Internet de las cosas",
+          "file_name": "internet_de_las_cosas"
+        }
       },
       {
-        "robotica": "Robótica"
+        "785142371": {
+          "title": "Robótica",
+          "file_name": "robotica"
+        }
       },
       {
-        "automatizacion_industrial": "Automatización industrial"
+        "1769053290": {
+          "title": "Automatización industrial",
+          "file_name": "automatizacion_industrial"
+        }
       },
       {
-        "telecomunicacion": "Telecomunicación"
+        "4208594540": {
+          "title": "Telecomunicación",
+          "file_name": "telecomunicacion"
+        }
       },
       {
-        "senal_electrica": "Señal eléctrica"
+        "571835578": {
+          "title": "Señal eléctrica",
+          "file_name": "senal_electrica"
+        }
       },
       {
-        "procesamiento_digital_de_senales": "Procesamiento digital de señales"
+        "525195259": {
+          "title": "Procesamiento digital de señales",
+          "file_name": "procesamiento_digital_de_senales"
+        }
       },
       {
-        "semiconductor": "Semiconductor"
+        "1805821998": {
+          "title": "Semiconductor",
+          "file_name": "semiconductor"
+        }
       },
       {
-        "transistor": "Transistor"
+        "4187655293": {
+          "title": "Transistor",
+          "file_name": "transistor"
+        }
       },
       {
-        "diodo": "Diodo"
+        "3030474144": {
+          "title": "Diodo",
+          "file_name": "diodo"
+        }
       },
       {
-        "amplificador_operacional": "Amplificador operacional"
+        "1821205696": {
+          "title": "Amplificador operacional",
+          "file_name": "amplificador_operacional"
+        }
       },
       {
-        "sistemas_embebidos": "Sistemas embebidos"
+        "470919893": {
+          "title": "Sistemas embebidos",
+          "file_name": "sistemas_embebidos"
+        }
       },
       {
-        "control_automatico": "Control automático"
+        "1792298702": {
+          "title": "Control automático",
+          "file_name": "control_automatico"
+        }
       }
     ]
   },
   "ciencias_fisico_matematicas": {
-    "name": "Ciencias Físico Matemáticas",
+    "faculty": "Ciencias Físico Matemáticas",
     "documents": [
       {
-        "matematicas": "Matemáticas"
+        "2641366612": {
+          "title": "Matemáticas",
+          "file_name": "matematicas"
+        }
       },
       {
-        "fisica": "Física"
+        "506978852": {
+          "title": "Física",
+          "file_name": "fisica"
+        }
       },
       {
-        "algebra_lineal": "Álgebra lineal"
+        "3257421592": {
+          "title": "Álgebra lineal",
+          "file_name": "algebra_lineal"
+        }
       },
       {
-        "calculo_diferencial": "Cálculo diferencial"
+        "1940390513": {
+          "title": "Cálculo diferencial",
+          "file_name": "calculo_diferencial"
+        }
       },
       {
-        "calculo_integral": "Cálculo integral"
+        "253807609": {
+          "title": "Cálculo integral",
+          "file_name": "calculo_integral"
+        }
       },
       {
-        "geometria_analitica": "Geometría analítica"
+        "2485635295": {
+          "title": "Geometría analítica",
+          "file_name": "geometria_analitica"
+        }
       },
       {
-        "trigonometria": "Trigonometría"
+        "1063581957": {
+          "title": "Trigonometría",
+          "file_name": "trigonometria"
+        }
       },
       {
-        "estadistica": "Estadística"
+        "623030990": {
+          "title": "Estadística",
+          "file_name": "estadistica"
+        }
       },
       {
-        "probabilidad": "Probabilidad"
+        "3936826778": {
+          "title": "Probabilidad",
+          "file_name": "probabilidad"
+        }
       },
       {
-        "ecuacion_diferencial": "Ecuación diferencial"
+        "3948634319": {
+          "title": "Ecuación diferencial",
+          "file_name": "ecuacion_diferencial"
+        }
       },
       {
-        "teoria_de_numeros": "Teoría de números"
+        "52547383": {
+          "title": "Teoría de números",
+          "file_name": "teoria_de_numeros"
+        }
       },
       {
-        "topologia": "Topología"
+        "377824710": {
+          "title": "Topología",
+          "file_name": "topologia"
+        }
       },
       {
-        "mecanica_clasica": "Mecánica clásica"
+        "3640379544": {
+          "title": "Mecánica clásica",
+          "file_name": "mecanica_clasica"
+        }
       },
       {
-        "mecanica_cuantica": "Mecánica cuántica"
+        "3781147845": {
+          "title": "Mecánica cuántica",
+          "file_name": "mecanica_cuantica"
+        }
       },
       {
-        "termodinamica": "Termodinámica"
+        "2610458530": {
+          "title": "Termodinámica",
+          "file_name": "termodinamica"
+        }
       },
       {
-        "electromagnetismo": "Electromagnetismo"
+        "2248978251": {
+          "title": "Electromagnetismo",
+          "file_name": "electromagnetismo"
+        }
       },
       {
-        "relatividad_general": "Relatividad general"
+        "3876341494": {
+          "title": "Relatividad general",
+          "file_name": "relatividad_general"
+        }
       },
       {
-        "fisica_nuclear": "Física nuclear"
+        "1702713014": {
+          "title": "Física nuclear",
+          "file_name": "fisica_nuclear"
+        }
       },
       {
-        "astrofisica": "Astrofísica"
+        "588883505": {
+          "title": "Astrofísica",
+          "file_name": "astrofisica"
+        }
       },
       {
-        "fisica_de_particulas": "Física de partículas"
+        "2705928246": {
+          "title": "Física de partículas",
+          "file_name": "fisica_de_particulas"
+        }
       }
     ]
   },
   "ciencias_politicas_y_sociales": {
-    "name": "Ciencias Políticas y Sociales",
+    "faculty": "Ciencias Políticas y Sociales",
     "documents": [
       {
-        "ciencia_politica": "Ciencia política"
+        "2251603645": {
+          "title": "Ciencia política",
+          "file_name": "ciencia_politica"
+        }
       },
       {
-        "sociologia": "Sociología"
+        "1559601995": {
+          "title": "Sociología",
+          "file_name": "sociologia"
+        }
       },
       {
-        "antropologia": "Antropología"
+        "2936251885": {
+          "title": "Antropología",
+          "file_name": "antropologia"
+        }
       },
       {
-        "democracia": "Democracia"
+        "892838459": {
+          "title": "Democracia",
+          "file_name": "democracia"
+        }
       },
       {
-        "globalizacion": "Globalización"
+        "3152253541": {
+          "title": "Globalización",
+          "file_name": "globalizacion"
+        }
       },
       {
-        "estado": "Estado"
+        "831833415": {
+          "title": "Estado",
+          "file_name": "estado"
+        }
       },
       {
-        "gobierno": "Gobierno"
+        "2558196400": {
+          "title": "Gobierno",
+          "file_name": "gobierno"
+        }
       },
       {
-        "sistema_politico": "Sistema político"
+        "3362245728": {
+          "title": "Sistema político",
+          "file_name": "sistema_politico"
+        }
       },
       {
-        "politica_publica": "Política pública"
+        "1441159130": {
+          "title": "Política pública",
+          "file_name": "politica_publica"
+        }
       },
       {
-        "derechos_humanos": "Derechos humanos"
+        "1746955372": {
+          "title": "Derechos humanos",
+          "file_name": "derechos_humanos"
+        }
       },
       {
-        "movimientos_sociales": "Movimientos sociales"
+        "4278422810": {
+          "title": "Movimientos sociales",
+          "file_name": "movimientos_sociales"
+        }
       },
       {
-        "sistemas_electorales": "Sistemas electorales"
+        "4131038972": {
+          "title": "Sistemas electorales",
+          "file_name": "sistemas_electorales"
+        }
       },
       {
-        "relaciones_internacionales": "Relaciones internacionales"
+        "2971839800": {
+          "title": "Relaciones internacionales",
+          "file_name": "relaciones_internacionales"
+        }
       },
       {
-        "geopolitica": "Geopolítica"
+        "2062697023": {
+          "title": "Geopolítica",
+          "file_name": "geopolitica"
+        }
       },
       {
-        "ideologia": "Ideología"
+        "1408244824": {
+          "title": "Ideología",
+          "file_name": "ideologia"
+        }
       },
       {
-        "socialismo": "Socialismo"
+        "3681517128": {
+          "title": "Socialismo",
+          "file_name": "socialismo"
+        }
       },
       {
-        "liberalismo": "Liberalismo"
+        "1047868704": {
+          "title": "Liberalismo",
+          "file_name": "liberalismo"
+        }
       },
       {
-        "feminismo": "Feminismo"
+        "1644532094": {
+          "title": "Feminismo",
+          "file_name": "feminismo"
+        }
       },
       {
-        "desigualdad_social": "Desigualdad social"
+        "3122057007": {
+          "title": "Desigualdad social",
+          "file_name": "desigualdad_social"
+        }
       },
       {
-        "teoria_politica": "Teoría política"
+        "1687063104": {
+          "title": "Teoría política",
+          "file_name": "teoria_politica"
+        }
       }
     ]
   },
   "ciencias_quimicas": {
-    "name": "Ciencias Químicas",
+    "faculty": "Ciencias Químicas",
     "documents": [
       {
-        "quimica": "Química"
+        "1515051346": {
+          "title": "Química",
+          "file_name": "quimica"
+        }
       },
       {
-        "quimica_organica": "Química orgánica"
+        "2916657881": {
+          "title": "Química orgánica",
+          "file_name": "quimica_organica"
+        }
       },
       {
-        "quimica_inorganica": "Química inorgánica"
+        "2054827397": {
+          "title": "Química inorgánica",
+          "file_name": "quimica_inorganica"
+        }
       },
       {
-        "quimica_analitica": "Química analítica"
+        "75456909": {
+          "title": "Química analítica",
+          "file_name": "quimica_analitica"
+        }
       },
       {
-        "fisicoquimica": "Fisicoquímica"
+        "1767718577": {
+          "title": "Fisicoquímica",
+          "file_name": "fisicoquimica"
+        }
       },
       {
-        "bioquimica": "Bioquímica"
+        "1870915746": {
+          "title": "Bioquímica",
+          "file_name": "bioquimica"
+        }
       },
       {
-        "quimica_ambiental": "Química ambiental"
+        "1241029030": {
+          "title": "Química ambiental",
+          "file_name": "quimica_ambiental"
+        }
       },
       {
-        "quimica_industrial": "Química industrial"
+        "2226692410": {
+          "title": "Química industrial",
+          "file_name": "quimica_industrial"
+        }
       },
       {
-        "tabla_periodica": "Tabla periódica"
+        "2652872943": {
+          "title": "Tabla periódica",
+          "file_name": "tabla_periodica"
+        }
       },
       {
-        "enlace_quimico": "Enlace químico"
+        "3398907873": {
+          "title": "Enlace químico",
+          "file_name": "enlace_quimico"
+        }
       },
       {
-        "reaccion_quimica": "Reacción química"
+        "4264085882": {
+          "title": "Reacción química",
+          "file_name": "reaccion_quimica"
+        }
       },
       {
-        "estequiometria": "Estequiometría"
+        "1927891958": {
+          "title": "Estequiometría",
+          "file_name": "estequiometria"
+        }
       },
       {
-        "termoquimica": "Termoquímica"
+        "3468990502": {
+          "title": "Termoquímica",
+          "file_name": "termoquimica"
+        }
       },
       {
-        "electroquimica": "Electroquímica"
+        "11061929": {
+          "title": "Electroquímica",
+          "file_name": "electroquimica"
+        }
       },
       {
-        "cinetica_quimica": "Cinética química"
+        "3102117782": {
+          "title": "Cinética química",
+          "file_name": "cinetica_quimica"
+        }
       },
       {
-        "acido_y_base": "Ácido y base"
+        "484007159": {
+          "title": "Ácido y base",
+          "file_name": "acido_y_base"
+        }
       },
       {
-        "polimero": "Polímero"
+        "3396972639": {
+          "title": "Polímero",
+          "file_name": "polimero"
+        }
       },
       {
-        "catalisis": "Catálisis"
+        "4170947877": {
+          "title": "Catálisis",
+          "file_name": "catalisis"
+        }
       },
       {
-        "espectroscopia": "Espectroscopia"
+        "1444842201": {
+          "title": "Espectroscopia",
+          "file_name": "espectroscopia"
+        }
       },
       {
-        "quimica_cuantica": "Química cuántica"
+        "1417495087": {
+          "title": "Química cuántica",
+          "file_name": "quimica_cuantica"
+        }
       }
     ]
   },
   "contaduria_publica": {
-    "name": "Contaduría Pública",
+    "faculty": "Contaduría Pública",
     "documents": [
       {
-        "contabilidad": "Contabilidad"
+        "595933951": {
+          "title": "Contabilidad",
+          "file_name": "contabilidad"
+        }
       },
       {
-        "contabilidad_financiera": "Contabilidad financiera"
+        "3110803391": {
+          "title": "Contabilidad financiera",
+          "file_name": "contabilidad_financiera"
+        }
       },
       {
-        "contabilidad_de_costos": "Contabilidad de costos"
+        "3426968069": {
+          "title": "Contabilidad de costos",
+          "file_name": "contabilidad_de_costos"
+        }
       },
       {
-        "contabilidad_administrativa": "Contabilidad administrativa"
+        "4282584247": {
+          "title": "Contabilidad administrativa",
+          "file_name": "contabilidad_administrativa"
+        }
       },
       {
-        "auditoria": "Auditoría"
+        "2569508031": {
+          "title": "Auditoría",
+          "file_name": "auditoria"
+        }
       },
       {
-        "auditoria_financiera": "Auditoría financiera"
+        "1440109623": {
+          "title": "Auditoría financiera",
+          "file_name": "auditoria_financiera"
+        }
       },
       {
-        "contabilidad_fiscal": "Contabilidad fiscal"
+        "4124173068": {
+          "title": "Contabilidad fiscal",
+          "file_name": "contabilidad_fiscal"
+        }
       },
       {
-        "estados_financieros": "Estados financieros"
+        "1583211152": {
+          "title": "Estados financieros",
+          "file_name": "estados_financieros"
+        }
       },
       {
-        "balance_general": "Balance general"
+        "544296528": {
+          "title": "Balance general",
+          "file_name": "balance_general"
+        }
       },
       {
-        "estado_de_resultados": "Estado de resultados"
+        "2100441427": {
+          "title": "Estado de resultados",
+          "file_name": "estado_de_resultados"
+        }
       },
       {
-        "flujo_de_efectivo": "Flujo de efectivo"
+        "560262983": {
+          "title": "Flujo de efectivo",
+          "file_name": "flujo_de_efectivo"
+        }
       },
       {
-        "normas_internacionales_de_informacion_financiera": "Normas Internacionales de Información Financiera"
+        "2551378411": {
+          "title": "Normas Internacionales de Información Financiera",
+          "file_name": "normas_internacionales_de_informacion_financiera"
+        }
       },
       {
-        "impuesto": "Impuesto"
+        "3649891851": {
+          "title": "Impuesto",
+          "file_name": "impuesto"
+        }
       },
       {
-        "impuesto_sobre_la_renta": "Impuesto sobre la renta"
+        "1079055008": {
+          "title": "Impuesto sobre la renta",
+          "file_name": "impuesto_sobre_la_renta"
+        }
       },
       {
-        "impuesto_al_valor_agregado": "Impuesto al valor agregado"
+        "2343162135": {
+          "title": "Impuesto al valor agregado",
+          "file_name": "impuesto_al_valor_agregado"
+        }
       },
       {
-        "presupuesto": "Presupuesto"
+        "2277455959": {
+          "title": "Presupuesto",
+          "file_name": "presupuesto"
+        }
       },
       {
-        "finanzas": "Finanzas"
+        "2738588872": {
+          "title": "Finanzas",
+          "file_name": "finanzas"
+        }
       },
       {
-        "analisis_financiero": "Análisis financiero"
+        "75223576": {
+          "title": "Análisis financiero",
+          "file_name": "analisis_financiero"
+        }
       },
       {
-        "control_interno": "Control interno"
+        "3132925582": {
+          "title": "Control interno",
+          "file_name": "control_interno"
+        }
       },
       {
-        "etica_profesional": "Ética profesional"
+        "2030357037": {
+          "title": "Ética profesional",
+          "file_name": "etica_profesional"
+        }
       }
     ]
   },
   "cultura_fisica": {
-    "name": "Cultura Física",
+    "faculty": "Cultura Física",
     "documents": [
       {
-        "educacion_fisica": "Educación física"
+        "1572047725": {
+          "title": "Educación física",
+          "file_name": "educacion_fisica"
+        }
       },
       {
-        "actividad_fisica": "Actividad física"
+        "2197839805": {
+          "title": "Actividad física",
+          "file_name": "actividad_fisica"
+        }
       },
       {
-        "deporte": "Deporte"
+        "3078639595": {
+          "title": "Deporte",
+          "file_name": "deporte"
+        }
       },
       {
-        "entrenamiento_deportivo": "Entrenamiento deportivo"
+        "32781742": {
+          "title": "Entrenamiento deportivo",
+          "file_name": "entrenamiento_deportivo"
+        }
       },
       {
-        "fisiologia_del_ejercicio": "Fisiología del ejercicio"
+        "2093232596": {
+          "title": "Fisiología del ejercicio",
+          "file_name": "fisiologia_del_ejercicio"
+        }
       },
       {
-        "biomecanica": "Biomecánica"
+        "1461707322": {
+          "title": "Biomecánica",
+          "file_name": "biomecanica"
+        }
       },
       {
-        "nutricion_deportiva": "Nutrición deportiva"
+        "4266547539": {
+          "title": "Nutrición deportiva",
+          "file_name": "nutricion_deportiva"
+        }
       },
       {
-        "psicologia_del_deporte": "Psicología del deporte"
+        "3245113383": {
+          "title": "Psicología del deporte",
+          "file_name": "psicologia_del_deporte"
+        }
       },
       {
-        "atletismo": "Atletismo"
+        "3650469500": {
+          "title": "Atletismo",
+          "file_name": "atletismo"
+        }
       },
       {
-        "futbol": "Fútbol"
+        "1961584378": {
+          "title": "Fútbol",
+          "file_name": "futbol"
+        }
       },
       {
-        "baloncesto": "Baloncesto"
+        "3715411041": {
+          "title": "Baloncesto",
+          "file_name": "baloncesto"
+        }
       },
       {
-        "voleibol": "Voleibol"
+        "1618947534": {
+          "title": "Voleibol",
+          "file_name": "voleibol"
+        }
       },
       {
-        "natacion": "Natación"
+        "150811794": {
+          "title": "Natación",
+          "file_name": "natacion"
+        }
       },
       {
-        "gimnasia": "Gimnasia"
+        "4287230310": {
+          "title": "Gimnasia",
+          "file_name": "gimnasia"
+        }
       },
       {
-        "deporte_adaptado": "Deporte adaptado"
+        "2767399956": {
+          "title": "Deporte adaptado",
+          "file_name": "deporte_adaptado"
+        }
       },
       {
-        "preparacion_fisica": "Preparación física"
+        "3937202073": {
+          "title": "Preparación física",
+          "file_name": "preparacion_fisica"
+        }
       },
       {
-        "rendimiento_deportivo": "Rendimiento deportivo"
+        "1587529791": {
+          "title": "Rendimiento deportivo",
+          "file_name": "rendimiento_deportivo"
+        }
       },
       {
-        "lesiones_deportivas": "Lesiones deportivas"
+        "2263189489": {
+          "title": "Lesiones deportivas",
+          "file_name": "lesiones_deportivas"
+        }
       },
       {
-        "desarrollo_motor": "Desarrollo motor"
+        "3898266416": {
+          "title": "Desarrollo motor",
+          "file_name": "desarrollo_motor"
+        }
       },
       {
-        "medicina_deportiva": "Medicina deportiva"
+        "490564606": {
+          "title": "Medicina deportiva",
+          "file_name": "medicina_deportiva"
+        }
       }
     ]
   },
   "derecho": {
-    "name": "Derecho",
+    "faculty": "Derecho",
     "documents": [
       {
-        "derecho": "Derecho"
+        "1945440023": {
+          "title": "Derecho",
+          "file_name": "derecho"
+        }
       },
       {
-        "derecho_constitucional": "Derecho constitucional"
+        "893975499": {
+          "title": "Derecho constitucional",
+          "file_name": "derecho_constitucional"
+        }
       },
       {
-        "derecho_penal": "Derecho penal"
+        "3088578734": {
+          "title": "Derecho penal",
+          "file_name": "derecho_penal"
+        }
       },
       {
-        "derecho_civil": "Derecho civil"
+        "258855556": {
+          "title": "Derecho civil",
+          "file_name": "derecho_civil"
+        }
       },
       {
-        "derecho_administrativo": "Derecho administrativo"
+        "1915835454": {
+          "title": "Derecho administrativo",
+          "file_name": "derecho_administrativo"
+        }
       },
       {
-        "derecho_laboral": "Derecho laboral"
+        "4070676176": {
+          "title": "Derecho laboral",
+          "file_name": "derecho_laboral"
+        }
       },
       {
-        "derecho_mercantil": "Derecho mercantil"
+        "3347949421": {
+          "title": "Derecho mercantil",
+          "file_name": "derecho_mercantil"
+        }
       },
       {
-        "derecho_internacional": "Derecho internacional"
+        "1001154959": {
+          "title": "Derecho internacional",
+          "file_name": "derecho_internacional"
+        }
       },
       {
-        "derecho_procesal": "Derecho procesal"
+        "1940491041": {
+          "title": "Derecho procesal",
+          "file_name": "derecho_procesal"
+        }
       },
       {
-        "derechos_humanos": "Derechos humanos"
+        "1644056959": {
+          "title": "Derechos humanos",
+          "file_name": "derechos_humanos"
+        }
       },
       {
-        "constitucion": "Constitución"
+        "557048149": {
+          "title": "Constitución",
+          "file_name": "constitucion"
+        }
       },
       {
-        "justicia": "Justicia"
+        "3123545571": {
+          "title": "Justicia",
+          "file_name": "justicia"
+        }
       },
       {
-        "estado_de_derecho": "Estado de derecho"
+        "1809950112": {
+          "title": "Estado de derecho",
+          "file_name": "estado_de_derecho"
+        }
       },
       {
-        "codigo_penal": "Código penal"
+        "1798948351": {
+          "title": "Código penal",
+          "file_name": "codigo_penal"
+        }
       },
       {
-        "contratos": "Contratos"
+        "1377977423": {
+          "title": "Contratos",
+          "file_name": "contratos"
+        }
       },
       {
-        "propiedad_intelectual": "Propiedad intelectual"
+        "433833455": {
+          "title": "Propiedad intelectual",
+          "file_name": "propiedad_intelectual"
+        }
       },
       {
-        "derecho_ambiental": "Derecho ambiental"
+        "155245740": {
+          "title": "Derecho ambiental",
+          "file_name": "derecho_ambiental"
+        }
       },
       {
-        "criminologia": "Criminología"
+        "1658511225": {
+          "title": "Criminología",
+          "file_name": "criminologia"
+        }
       },
       {
-        "filosofia_del_derecho": "Filosofía del derecho"
+        "3167326287": {
+          "title": "Filosofía del derecho",
+          "file_name": "filosofia_del_derecho"
+        }
       },
       {
-        "sistema_judicial": "Sistema judicial"
+        "1708048739": {
+          "title": "Sistema judicial",
+          "file_name": "sistema_judicial"
+        }
       }
     ]
   },
   "economia": {
-    "name": "Economía",
+    "faculty": "Economía",
     "documents": [
       {
-        "economia": "Economía"
+        "1848996525": {
+          "title": "Economía",
+          "file_name": "economia"
+        }
       },
       {
-        "microeconomia": "Microeconomía"
+        "396148595": {
+          "title": "Microeconomía",
+          "file_name": "microeconomia"
+        }
       },
       {
-        "macroeconomia": "Macroeconomía"
+        "294701453": {
+          "title": "Macroeconomía",
+          "file_name": "macroeconomia"
+        }
       },
       {
-        "economia_internacional": "Economía internacional"
+        "153113956": {
+          "title": "Economía internacional",
+          "file_name": "economia_internacional"
+        }
       },
       {
-        "economia_del_desarrollo": "Economía del desarrollo"
+        "2514111586": {
+          "title": "Economía del desarrollo",
+          "file_name": "economia_del_desarrollo"
+        }
       },
       {
-        "economia_politica": "Economía política"
+        "2505921743": {
+          "title": "Economía política",
+          "file_name": "economia_politica"
+        }
       },
       {
-        "economia_ambiental": "Economía ambiental"
+        "3990313447": {
+          "title": "Economía ambiental",
+          "file_name": "economia_ambiental"
+        }
       },
       {
-        "economia_conductual": "Economía conductual"
+        "3778633091": {
+          "title": "Economía conductual",
+          "file_name": "economia_conductual"
+        }
       },
       {
-        "oferta_y_demanda": "Oferta y demanda"
+        "1398838930": {
+          "title": "Oferta y demanda",
+          "file_name": "oferta_y_demanda"
+        }
       },
       {
-        "producto_interno_bruto": "Producto interno bruto"
+        "1971494583": {
+          "title": "Producto interno bruto",
+          "file_name": "producto_interno_bruto"
+        }
       },
       {
-        "inflacion": "Inflación"
+        "3020730164": {
+          "title": "Inflación",
+          "file_name": "inflacion"
+        }
       },
       {
-        "desempleo": "Desempleo"
+        "113228051": {
+          "title": "Desempleo",
+          "file_name": "desempleo"
+        }
       },
       {
-        "mercado": "Mercado"
+        "3968675634": {
+          "title": "Mercado",
+          "file_name": "mercado"
+        }
       },
       {
-        "comercio_internacional": "Comercio internacional"
+        "1572641945": {
+          "title": "Comercio internacional",
+          "file_name": "comercio_internacional"
+        }
       },
       {
-        "politica_monetaria": "Política monetaria"
+        "2687387858": {
+          "title": "Política monetaria",
+          "file_name": "politica_monetaria"
+        }
       },
       {
-        "politica_fiscal": "Política fiscal"
+        "1585006500": {
+          "title": "Política fiscal",
+          "file_name": "politica_fiscal"
+        }
       },
       {
-        "banco_central": "Banco central"
+        "2793674204": {
+          "title": "Banco central",
+          "file_name": "banco_central"
+        }
       },
       {
-        "sistema_financiero": "Sistema financiero"
+        "1235392265": {
+          "title": "Sistema financiero",
+          "file_name": "sistema_financiero"
+        }
       },
       {
-        "capitalismo": "Capitalismo"
+        "3019982373": {
+          "title": "Capitalismo",
+          "file_name": "capitalismo"
+        }
       },
       {
-        "desarrollo_economico": "Desarrollo económico"
+        "3401413321": {
+          "title": "Desarrollo económico",
+          "file_name": "desarrollo_economico"
+        }
       }
     ]
   },
   "enfermeria": {
-    "name": "Enfermería",
+    "faculty": "Enfermería",
     "documents": [
       {
-        "enfermeria": "Enfermería"
+        "4174785955": {
+          "title": "Enfermería",
+          "file_name": "enfermeria"
+        }
       },
       {
-        "enfermeria_comunitaria": "Enfermería comunitaria"
+        "175697208": {
+          "title": "Enfermería comunitaria",
+          "file_name": "enfermeria_comunitaria"
+        }
       },
       {
-        "enfermeria_geriatrica": "Enfermería geriátrica"
+        "4048934064": {
+          "title": "Enfermería geriátrica",
+          "file_name": "enfermeria_geriatrica"
+        }
       },
       {
-        "enfermeria_pediatrica": "Enfermería pediátrica"
+        "2398320269": {
+          "title": "Enfermería pediátrica",
+          "file_name": "enfermeria_pediatrica"
+        }
       },
       {
-        "enfermeria_quirurgica": "Enfermería quirúrgica"
+        "1139642535": {
+          "title": "Enfermería quirúrgica",
+          "file_name": "enfermeria_quirurgica"
+        }
       },
       {
-        "enfermeria_obstetrica": "Enfermería obstétrica"
+        "3620816395": {
+          "title": "Enfermería obstétrica",
+          "file_name": "enfermeria_obstetrica"
+        }
       },
       {
-        "cuidados_paliativos": "Cuidados paliativos"
+        "1014035916": {
+          "title": "Cuidados paliativos",
+          "file_name": "cuidados_paliativos"
+        }
       },
       {
-        "primeros_auxilios": "Primeros auxilios"
+        "3883082707": {
+          "title": "Primeros auxilios",
+          "file_name": "primeros_auxilios"
+        }
       },
       {
-        "salud_publica": "Salud pública"
+        "1318761508": {
+          "title": "Salud pública",
+          "file_name": "salud_publica"
+        }
       },
       {
-        "bioetica": "Bioética"
+        "4118585085": {
+          "title": "Bioética",
+          "file_name": "bioetica"
+        }
       },
       {
-        "proceso_de_atencion_de_enfermeria": "Proceso de atención de enfermería"
+        "2434826912": {
+          "title": "Proceso de atención de enfermería",
+          "file_name": "proceso_de_atencion_de_enfermeria"
+        }
       },
       {
-        "signos_vitales": "Signos vitales"
+        "2622350323": {
+          "title": "Signos vitales",
+          "file_name": "signos_vitales"
+        }
       },
       {
-        "administracion_de_medicamentos": "Administración de medicamentos"
+        "3901400012": {
+          "title": "Administración de medicamentos",
+          "file_name": "administracion_de_medicamentos"
+        }
       },
       {
-        "control_de_infecciones": "Control de infecciones"
+        "3048673082": {
+          "title": "Control de infecciones",
+          "file_name": "control_de_infecciones"
+        }
       },
       {
-        "higiene_hospitalaria": "Higiene hospitalaria"
+        "200170878": {
+          "title": "Higiene hospitalaria",
+          "file_name": "higiene_hospitalaria"
+        }
       },
       {
-        "atencion_primaria_de_salud": "Atención primaria de salud"
+        "59553174": {
+          "title": "Atención primaria de salud",
+          "file_name": "atencion_primaria_de_salud"
+        }
       },
       {
-        "epidemiologia": "Epidemiología"
+        "2844935816": {
+          "title": "Epidemiología",
+          "file_name": "epidemiologia"
+        }
       },
       {
-        "seguridad_del_paciente": "Seguridad del paciente"
+        "3092235276": {
+          "title": "Seguridad del paciente",
+          "file_name": "seguridad_del_paciente"
+        }
       },
       {
-        "reanimacion_cardiopulmonar": "Reanimación cardiopulmonar"
+        "2715932221": {
+          "title": "Reanimación cardiopulmonar",
+          "file_name": "reanimacion_cardiopulmonar"
+        }
       },
       {
-        "promocion_de_la_salud": "Promoción de la salud"
+        "3060913259": {
+          "title": "Promoción de la salud",
+          "file_name": "promocion_de_la_salud"
+        }
       }
     ]
   },
   "estomatologia": {
-    "name": "Estomatología",
+    "faculty": "Estomatología",
     "documents": [
       {
-        "odontologia": "Odontología"
+        "492094868": {
+          "title": "Odontología",
+          "file_name": "odontologia"
+        }
       },
       {
-        "anatomia_dental": "Anatomía dental"
+        "2920312771": {
+          "title": "Anatomía dental",
+          "file_name": "anatomia_dental"
+        }
       },
       {
-        "caries_dental": "Caries dental"
+        "2628151897": {
+          "title": "Caries dental",
+          "file_name": "caries_dental"
+        }
       },
       {
-        "periodoncia": "Periodoncia"
+        "1876541190": {
+          "title": "Periodoncia",
+          "file_name": "periodoncia"
+        }
       },
       {
-        "endodoncia": "Endodoncia"
+        "2771589930": {
+          "title": "Endodoncia",
+          "file_name": "endodoncia"
+        }
       },
       {
-        "ortodoncia": "Ortodoncia"
+        "2220755885": {
+          "title": "Ortodoncia",
+          "file_name": "ortodoncia"
+        }
       },
       {
-        "prostodoncia": "Prostodoncia"
+        "782083777": {
+          "title": "Prostodoncia",
+          "file_name": "prostodoncia"
+        }
       },
       {
-        "cirugia_oral": "Cirugía oral"
+        "180280256": {
+          "title": "Cirugía oral",
+          "file_name": "cirugia_oral"
+        }
       },
       {
-        "odontopediatria": "Odontopediatría"
+        "4004361256": {
+          "title": "Odontopediatría",
+          "file_name": "odontopediatria"
+        }
       },
       {
-        "implantologia_dental": "Implantología dental"
+        "3531305597": {
+          "title": "Implantología dental",
+          "file_name": "implantologia_dental"
+        }
       },
       {
-        "higiene_bucal": "Higiene bucal"
+        "193158014": {
+          "title": "Higiene bucal",
+          "file_name": "higiene_bucal"
+        }
       },
       {
-        "placa_bacteriana": "Placa bacteriana"
+        "586618033": {
+          "title": "Placa bacteriana",
+          "file_name": "placa_bacteriana"
+        }
       },
       {
-        "enfermedad_periodontal": "Enfermedad periodontal"
+        "1452241485": {
+          "title": "Enfermedad periodontal",
+          "file_name": "enfermedad_periodontal"
+        }
       },
       {
-        "maloclusion": "Maloclusión"
+        "3382694253": {
+          "title": "Maloclusión",
+          "file_name": "maloclusion"
+        }
       },
       {
-        "fluoruro": "Fluoruro"
+        "2458459778": {
+          "title": "Fluoruro",
+          "file_name": "fluoruro"
+        }
       },
       {
-        "radiografia_dental": "Radiografía dental"
+        "3431927543": {
+          "title": "Radiografía dental",
+          "file_name": "radiografia_dental"
+        }
       },
       {
-        "anestesia_local": "Anestesia local"
+        "1411294587": {
+          "title": "Anestesia local",
+          "file_name": "anestesia_local"
+        }
       },
       {
-        "patologia_oral": "Patología oral"
+        "862857389": {
+          "title": "Patología oral",
+          "file_name": "patologia_oral"
+        }
       },
       {
-        "anatomia_de_la_cabeza_y_el_cuello": "Anatomía de la cabeza y el cuello"
+        "3543611281": {
+          "title": "Anatomía de la cabeza y el cuello",
+          "file_name": "anatomia_de_la_cabeza_y_el_cuello"
+        }
       },
       {
-        "salud_bucodental": "Salud bucodental"
+        "1072748077": {
+          "title": "Salud bucodental",
+          "file_name": "salud_bucodental"
+        }
       }
     ]
   },
   "filosofia_y_letras": {
-    "name": "Filosofía y Letras",
+    "faculty": "Filosofía y Letras",
     "documents": [
       {
-        "filosofia": "Filosofía"
+        "457335426": {
+          "title": "Filosofía",
+          "file_name": "filosofia"
+        }
       },
       {
-        "etica": "Ética"
+        "2224760561": {
+          "title": "Ética",
+          "file_name": "etica"
+        }
       },
       {
-        "metafisica": "Metafísica"
+        "2198201514": {
+          "title": "Metafísica",
+          "file_name": "metafisica"
+        }
       },
       {
-        "epistemologia": "Epistemología"
+        "2095814025": {
+          "title": "Epistemología",
+          "file_name": "epistemologia"
+        }
       },
       {
-        "logica": "Lógica"
+        "3452469459": {
+          "title": "Lógica",
+          "file_name": "logica"
+        }
       },
       {
-        "existencialismo": "Existencialismo"
+        "2073590938": {
+          "title": "Existencialismo",
+          "file_name": "existencialismo"
+        }
       },
       {
-        "filosofia_antigua": "Filosofía antigua"
+        "3247782585": {
+          "title": "Filosofía antigua",
+          "file_name": "filosofia_antigua"
+        }
       },
       {
-        "filosofia_medieval": "Filosofía medieval"
+        "3662375184": {
+          "title": "Filosofía medieval",
+          "file_name": "filosofia_medieval"
+        }
       },
       {
-        "filosofia_moderna": "Filosofía moderna"
+        "1417937235": {
+          "title": "Filosofía moderna",
+          "file_name": "filosofia_moderna"
+        }
       },
       {
-        "filosofia_contemporanea": "Filosofía contemporánea"
+        "3251167945": {
+          "title": "Filosofía contemporánea",
+          "file_name": "filosofia_contemporanea"
+        }
       },
       {
-        "literatura": "Literatura"
+        "230232674": {
+          "title": "Literatura",
+          "file_name": "literatura"
+        }
       },
       {
-        "literatura_universal": "Literatura universal"
+        "376325386": {
+          "title": "Literatura universal",
+          "file_name": "literatura_universal"
+        }
       },
       {
-        "literatura_mexicana": "Literatura mexicana"
+        "1323613813": {
+          "title": "Literatura mexicana",
+          "file_name": "literatura_mexicana"
+        }
       },
       {
-        "linguistica": "Lingüística"
+        "836821298": {
+          "title": "Lingüística",
+          "file_name": "linguistica"
+        }
       },
       {
-        "semiotica": "Semiótica"
+        "154115568": {
+          "title": "Semiótica",
+          "file_name": "semiotica"
+        }
       },
       {
-        "gramatica": "Gramática"
+        "1836851388": {
+          "title": "Gramática",
+          "file_name": "gramatica"
+        }
       },
       {
-        "retorica": "Retórica"
+        "1407466465": {
+          "title": "Retórica",
+          "file_name": "retorica"
+        }
       },
       {
-        "hermeneutica": "Hermenéutica"
+        "1305535207": {
+          "title": "Hermenéutica",
+          "file_name": "hermeneutica"
+        }
       },
       {
-        "mitologia_griega": "Mitología griega"
+        "2814986728": {
+          "title": "Mitología griega",
+          "file_name": "mitologia_griega"
+        }
       },
       {
-        "historia_de_la_literatura": "Historia de la literatura"
+        "2836120268": {
+          "title": "Historia de la literatura",
+          "file_name": "historia_de_la_literatura"
+        }
       }
     ]
   },
   "ingenieria": {
-    "name": "Ingeniería",
+    "faculty": "Ingeniería",
     "documents": [
       {
-        "ingenieria": "Ingeniería"
+        "423991725": {
+          "title": "Ingeniería",
+          "file_name": "ingenieria"
+        }
       },
       {
-        "ingenieria_civil": "Ingeniería civil"
+        "2991075403": {
+          "title": "Ingeniería civil",
+          "file_name": "ingenieria_civil"
+        }
       },
       {
-        "ingenieria_mecanica": "Ingeniería mecánica"
+        "216315377": {
+          "title": "Ingeniería mecánica",
+          "file_name": "ingenieria_mecanica"
+        }
       },
       {
-        "ingenieria_industrial": "Ingeniería industrial"
+        "485708326": {
+          "title": "Ingeniería industrial",
+          "file_name": "ingenieria_industrial"
+        }
       },
       {
-        "ingenieria_electrica": "Ingeniería eléctrica"
+        "979832215": {
+          "title": "Ingeniería eléctrica",
+          "file_name": "ingenieria_electrica"
+        }
       },
       {
-        "ingenieria_de_materiales": "Ingeniería de materiales"
+        "2101056203": {
+          "title": "Ingeniería de materiales",
+          "file_name": "ingenieria_de_materiales"
+        }
       },
       {
-        "ingenieria_estructural": "Ingeniería estructural"
+        "2031754844": {
+          "title": "Ingeniería estructural",
+          "file_name": "ingenieria_estructural"
+        }
       },
       {
-        "mecanica_de_fluidos": "Mecánica de fluidos"
+        "2715621399": {
+          "title": "Mecánica de fluidos",
+          "file_name": "mecanica_de_fluidos"
+        }
       },
       {
-        "resistencia_de_materiales": "Resistencia de materiales"
+        "1054414536": {
+          "title": "Resistencia de materiales",
+          "file_name": "resistencia_de_materiales"
+        }
       },
       {
-        "termodinamica": "Termodinámica"
+        "2954108377": {
+          "title": "Termodinámica",
+          "file_name": "termodinamica"
+        }
       },
       {
-        "diseno_asistido_por_computadora": "Diseño asistido por computadora"
+        "664214257": {
+          "title": "Diseño asistido por computadora",
+          "file_name": "diseno_asistido_por_computadora"
+        }
       },
       {
-        "manufactura": "Manufactura"
+        "3494376960": {
+          "title": "Manufactura",
+          "file_name": "manufactura"
+        }
       },
       {
-        "mecatronica": "Mecatrónica"
+        "429936848": {
+          "title": "Mecatrónica",
+          "file_name": "mecatronica"
+        }
       },
       {
-        "automatizacion_industrial": "Automatización industrial"
+        "97286612": {
+          "title": "Automatización industrial",
+          "file_name": "automatizacion_industrial"
+        }
       },
       {
-        "energia_renovable": "Energía renovable"
+        "1296705611": {
+          "title": "Energía renovable",
+          "file_name": "energia_renovable"
+        }
       },
       {
-        "energia_solar": "Energía solar"
+        "620826077": {
+          "title": "Energía solar",
+          "file_name": "energia_solar"
+        }
       },
       {
-        "energia_eolica": "Energía eólica"
+        "2562032137": {
+          "title": "Energía eólica",
+          "file_name": "energia_eolica"
+        }
       },
       {
-        "control_de_calidad": "Control de calidad"
+        "2876551504": {
+          "title": "Control de calidad",
+          "file_name": "control_de_calidad"
+        }
       },
       {
-        "investigacion_de_operaciones": "Investigación de operaciones"
+        "1052209189": {
+          "title": "Investigación de operaciones",
+          "file_name": "investigacion_de_operaciones"
+        }
       },
       {
-        "gestion_de_proyectos_de_ingenieria": "Gestión de proyectos de ingeniería"
+        "3456426531": {
+          "title": "Gestión de proyectos de ingeniería",
+          "file_name": "gestion_de_proyectos_de_ingenieria"
+        }
       }
     ]
   },
   "ingenieria_quimica": {
-    "name": "Ingeniería Química",
+    "faculty": "Ingeniería Química",
     "documents": [
       {
-        "ingenieria_quimica": "Ingeniería química"
+        "2031014517": {
+          "title": "Ingeniería química",
+          "file_name": "ingenieria_quimica"
+        }
       },
       {
-        "operaciones_unitarias": "Operaciones unitarias"
+        "3277729452": {
+          "title": "Operaciones unitarias",
+          "file_name": "operaciones_unitarias"
+        }
       },
       {
-        "transferencia_de_calor": "Transferencia de calor"
+        "1647119087": {
+          "title": "Transferencia de calor",
+          "file_name": "transferencia_de_calor"
+        }
       },
       {
-        "transferencia_de_masa": "Transferencia de masa"
+        "893392034": {
+          "title": "Transferencia de masa",
+          "file_name": "transferencia_de_masa"
+        }
       },
       {
-        "termodinamica_quimica": "Termodinámica química"
+        "2082563625": {
+          "title": "Termodinámica química",
+          "file_name": "termodinamica_quimica"
+        }
       },
       {
-        "reactores_quimicos": "Reactores químicos"
+        "387428077": {
+          "title": "Reactores químicos",
+          "file_name": "reactores_quimicos"
+        }
       },
       {
-        "ingenieria_de_procesos": "Ingeniería de procesos"
+        "529867712": {
+          "title": "Ingeniería de procesos",
+          "file_name": "ingenieria_de_procesos"
+        }
       },
       {
-        "destilacion": "Destilación"
+        "1911710177": {
+          "title": "Destilación",
+          "file_name": "destilacion"
+        }
       },
       {
-        "absorcion_quimica": "Absorción química"
+        "1433703055": {
+          "title": "Absorción química",
+          "file_name": "absorcion_quimica"
+        }
       },
       {
-        "filtracion": "Filtración"
+        "479654918": {
+          "title": "Filtración",
+          "file_name": "filtracion"
+        }
       },
       {
-        "evaporacion": "Evaporación"
+        "546682390": {
+          "title": "Evaporación",
+          "file_name": "evaporacion"
+        }
       },
       {
-        "cristalizacion": "Cristalización"
+        "3229797119": {
+          "title": "Cristalización",
+          "file_name": "cristalizacion"
+        }
       },
       {
-        "catalisis_quimica": "Catálisis química"
+        "1074063109": {
+          "title": "Catálisis química",
+          "file_name": "catalisis_quimica"
+        }
       },
       {
-        "cinetica_quimica": "Cinética química"
+        "1778471129": {
+          "title": "Cinética química",
+          "file_name": "cinetica_quimica"
+        }
       },
       {
-        "petroquimica": "Petroquímica"
+        "2378372017": {
+          "title": "Petroquímica",
+          "file_name": "petroquimica"
+        }
       },
       {
-        "ingenieria_ambiental": "Ingeniería ambiental"
+        "4107339883": {
+          "title": "Ingeniería ambiental",
+          "file_name": "ingenieria_ambiental"
+        }
       },
       {
-        "bioprocesos": "Bioprocesos"
+        "2207516906": {
+          "title": "Bioprocesos",
+          "file_name": "bioprocesos"
+        }
       },
       {
-        "control_de_procesos": "Control de procesos"
+        "311480473": {
+          "title": "Control de procesos",
+          "file_name": "control_de_procesos"
+        }
       },
       {
-        "simulacion_de_procesos": "Simulación de procesos"
+        "4189090214": {
+          "title": "Simulación de procesos",
+          "file_name": "simulacion_de_procesos"
+        }
       },
       {
-        "diseno_de_plantas_industriales": "Diseño de plantas industriales"
+        "700402860": {
+          "title": "Diseño de plantas industriales",
+          "file_name": "diseno_de_plantas_industriales"
+        }
       }
     ]
   },
   "lenguas": {
-    "name": "Lenguas",
+    "faculty": "Lenguas",
     "documents": [
       {
-        "linguistica": "Lingüística"
+        "3094919584": {
+          "title": "Lingüística",
+          "file_name": "linguistica"
+        }
       },
       {
-        "fonetica": "Fonética"
+        "1662881535": {
+          "title": "Fonética",
+          "file_name": "fonetica"
+        }
       },
       {
-        "fonologia": "Fonología"
+        "3731279469": {
+          "title": "Fonología",
+          "file_name": "fonologia"
+        }
       },
       {
-        "morfologia_linguistica": "Morfología lingüística"
+        "603193388": {
+          "title": "Morfología lingüística",
+          "file_name": "morfologia_linguistica"
+        }
       },
       {
-        "sintaxis": "Sintaxis"
+        "442748304": {
+          "title": "Sintaxis",
+          "file_name": "sintaxis"
+        }
       },
       {
-        "semantica": "Semántica"
+        "2948261896": {
+          "title": "Semántica",
+          "file_name": "semantica"
+        }
       },
       {
-        "pragmatica": "Pragmática"
+        "1114389021": {
+          "title": "Pragmática",
+          "file_name": "pragmatica"
+        }
       },
       {
-        "traduccion": "Traducción"
+        "518942423": {
+          "title": "Traducción",
+          "file_name": "traduccion"
+        }
       },
       {
-        "interpretacion_linguistica": "Interpretación lingüística"
+        "2978528890": {
+          "title": "Interpretación lingüística",
+          "file_name": "interpretacion_linguistica"
+        }
       },
       {
-        "adquisicion_del_lenguaje": "Adquisición del lenguaje"
+        "2687794120": {
+          "title": "Adquisición del lenguaje",
+          "file_name": "adquisicion_del_lenguaje"
+        }
       },
       {
-        "ensenanza_de_idiomas": "Enseñanza de idiomas"
+        "3590946258": {
+          "title": "Enseñanza de idiomas",
+          "file_name": "ensenanza_de_idiomas"
+        }
       },
       {
-        "bilinguismo": "Bilingüismo"
+        "3407371675": {
+          "title": "Bilingüismo",
+          "file_name": "bilinguismo"
+        }
       },
       {
-        "multilinguismo": "Multilingüismo"
+        "928707818": {
+          "title": "Multilingüismo",
+          "file_name": "multilinguismo"
+        }
       },
       {
-        "sociolinguistica": "Sociolingüística"
+        "2905339925": {
+          "title": "Sociolingüística",
+          "file_name": "sociolinguistica"
+        }
       },
       {
-        "psicolinguistica": "Psicolingüística"
+        "1830602481": {
+          "title": "Psicolingüística",
+          "file_name": "psicolinguistica"
+        }
       },
       {
-        "lengua_espanola": "Lengua española"
+        "1147769056": {
+          "title": "Lengua española",
+          "file_name": "lengua_espanola"
+        }
       },
       {
-        "lengua_inglesa": "Lengua inglesa"
+        "2919679316": {
+          "title": "Lengua inglesa",
+          "file_name": "lengua_inglesa"
+        }
       },
       {
-        "lengua_francesa": "Lengua francesa"
+        "351046093": {
+          "title": "Lengua francesa",
+          "file_name": "lengua_francesa"
+        }
       },
       {
-        "lengua_alemana": "Lengua alemana"
+        "3929594621": {
+          "title": "Lengua alemana",
+          "file_name": "lengua_alemana"
+        }
       },
       {
-        "lenguas_indigenas_de_mexico": "Lenguas indígenas de México"
+        "282021938": {
+          "title": "Lenguas indígenas de México",
+          "file_name": "lenguas_indigenas_de_mexico"
+        }
       }
     ]
   },
   "medicina": {
-    "name": "Medicina",
+    "faculty": "Medicina",
     "documents": [
       {
-        "medicina": "Medicina"
+        "3125169169": {
+          "title": "Medicina",
+          "file_name": "medicina"
+        }
       },
       {
-        "anatomia_humana": "Anatomía humana"
+        "578613632": {
+          "title": "Anatomía humana",
+          "file_name": "anatomia_humana"
+        }
       },
       {
-        "fisiologia_humana": "Fisiología humana"
+        "290694823": {
+          "title": "Fisiología humana",
+          "file_name": "fisiologia_humana"
+        }
       },
       {
-        "patologia": "Patología"
+        "2328655224": {
+          "title": "Patología",
+          "file_name": "patologia"
+        }
       },
       {
-        "farmacologia": "Farmacología"
+        "4264536715": {
+          "title": "Farmacología",
+          "file_name": "farmacologia"
+        }
       },
       {
-        "inmunologia": "Inmunología"
+        "14357506": {
+          "title": "Inmunología",
+          "file_name": "inmunologia"
+        }
       },
       {
-        "microbiologia_medica": "Microbiología médica"
+        "3185170944": {
+          "title": "Microbiología médica",
+          "file_name": "microbiologia_medica"
+        }
       },
       {
-        "cardiologia": "Cardiología"
+        "363894160": {
+          "title": "Cardiología",
+          "file_name": "cardiologia"
+        }
       },
       {
-        "neurologia": "Neurología"
+        "3725332844": {
+          "title": "Neurología",
+          "file_name": "neurologia"
+        }
       },
       {
-        "oncologia": "Oncología"
+        "2196523060": {
+          "title": "Oncología",
+          "file_name": "oncologia"
+        }
       },
       {
-        "pediatria": "Pediatría"
+        "3664015845": {
+          "title": "Pediatría",
+          "file_name": "pediatria"
+        }
       },
       {
-        "ginecologia": "Ginecología"
+        "2492483667": {
+          "title": "Ginecología",
+          "file_name": "ginecologia"
+        }
       },
       {
-        "obstetricia": "Obstetricia"
+        "3428769779": {
+          "title": "Obstetricia",
+          "file_name": "obstetricia"
+        }
       },
       {
-        "dermatologia": "Dermatología"
+        "11855318": {
+          "title": "Dermatología",
+          "file_name": "dermatologia"
+        }
       },
       {
-        "psiquiatria": "Psiquiatría"
+        "141813119": {
+          "title": "Psiquiatría",
+          "file_name": "psiquiatria"
+        }
       },
       {
-        "endocrinologia": "Endocrinología"
+        "2046290795": {
+          "title": "Endocrinología",
+          "file_name": "endocrinologia"
+        }
       },
       {
-        "epidemiologia": "Epidemiología"
+        "619159502": {
+          "title": "Epidemiología",
+          "file_name": "epidemiologia"
+        }
       },
       {
-        "medicina_interna": "Medicina interna"
+        "3811337348": {
+          "title": "Medicina interna",
+          "file_name": "medicina_interna"
+        }
       },
       {
-        "cirugia": "Cirugía"
+        "3694452957": {
+          "title": "Cirugía",
+          "file_name": "cirugia"
+        }
       },
       {
-        "salud_publica": "Salud pública"
+        "3287248226": {
+          "title": "Salud pública",
+          "file_name": "salud_publica"
+        }
       }
     ]
   },
   "medicina_veterinaria_y_zootecnia": {
-    "name": "Medicina Veterinaria y Zootecnia",
+    "faculty": "Medicina Veterinaria y Zootecnia",
     "documents": [
       {
-        "medicina_veterinaria": "Medicina veterinaria"
+        "1711543108": {
+          "title": "Medicina veterinaria",
+          "file_name": "medicina_veterinaria"
+        }
       },
       {
-        "zootecnia": "Zootecnia"
+        "1049477173": {
+          "title": "Zootecnia",
+          "file_name": "zootecnia"
+        }
       },
       {
-        "anatomia_animal": "Anatomía animal"
+        "2819551125": {
+          "title": "Anatomía animal",
+          "file_name": "anatomia_animal"
+        }
       },
       {
-        "fisiologia_animal": "Fisiología animal"
+        "3888902581": {
+          "title": "Fisiología animal",
+          "file_name": "fisiologia_animal"
+        }
       },
       {
-        "patologia_veterinaria": "Patología veterinaria"
+        "3549358983": {
+          "title": "Patología veterinaria",
+          "file_name": "patologia_veterinaria"
+        }
       },
       {
-        "parasitologia_veterinaria": "Parasitología veterinaria"
+        "4193108184": {
+          "title": "Parasitología veterinaria",
+          "file_name": "parasitologia_veterinaria"
+        }
       },
       {
-        "microbiologia_veterinaria": "Microbiología veterinaria"
+        "1638938303": {
+          "title": "Microbiología veterinaria",
+          "file_name": "microbiologia_veterinaria"
+        }
       },
       {
-        "farmacologia_veterinaria": "Farmacología veterinaria"
+        "1549688887": {
+          "title": "Farmacología veterinaria",
+          "file_name": "farmacologia_veterinaria"
+        }
       },
       {
-        "medicina_bovina": "Medicina bovina"
+        "124103056": {
+          "title": "Medicina bovina",
+          "file_name": "medicina_bovina"
+        }
       },
       {
-        "medicina_equina": "Medicina equina"
+        "3607437093": {
+          "title": "Medicina equina",
+          "file_name": "medicina_equina"
+        }
       },
       {
-        "medicina_felina": "Medicina felina"
+        "3923789020": {
+          "title": "Medicina felina",
+          "file_name": "medicina_felina"
+        }
       },
       {
-        "medicina_canina": "Medicina canina"
+        "3869555492": {
+          "title": "Medicina canina",
+          "file_name": "medicina_canina"
+        }
       },
       {
-        "produccion_animal": "Producción animal"
+        "521804492": {
+          "title": "Producción animal",
+          "file_name": "produccion_animal"
+        }
       },
       {
-        "nutricion_animal": "Nutrición animal"
+        "4099006126": {
+          "title": "Nutrición animal",
+          "file_name": "nutricion_animal"
+        }
       },
       {
-        "bienestar_animal": "Bienestar animal"
+        "496928018": {
+          "title": "Bienestar animal",
+          "file_name": "bienestar_animal"
+        }
       },
       {
-        "reproduccion_animal": "Reproducción animal"
+        "4202242219": {
+          "title": "Reproducción animal",
+          "file_name": "reproduccion_animal"
+        }
       },
       {
-        "vacunacion_animal": "Vacunación animal"
+        "1987892400": {
+          "title": "Vacunación animal",
+          "file_name": "vacunacion_animal"
+        }
       },
       {
-        "zoonosis": "Zoonosis"
+        "120929578": {
+          "title": "Zoonosis",
+          "file_name": "zoonosis"
+        }
       },
       {
-        "epidemiologia_veterinaria": "Epidemiología veterinaria"
+        "3933764488": {
+          "title": "Epidemiología veterinaria",
+          "file_name": "epidemiologia_veterinaria"
+        }
       },
       {
-        "etologia_animal": "Etología animal"
+        "1898408826": {
+          "title": "Etología animal",
+          "file_name": "etologia_animal"
+        }
       }
     ]
   },
   "psicologia": {
-    "name": "Psicología",
+    "faculty": "Psicología",
     "documents": [
       {
-        "psicologia": "Psicología"
+        "3665611350": {
+          "title": "Psicología",
+          "file_name": "psicologia"
+        }
       },
       {
-        "psicologia_clinica": "Psicología clínica"
+        "343227285": {
+          "title": "Psicología clínica",
+          "file_name": "psicologia_clinica"
+        }
       },
       {
-        "psicologia_social": "Psicología social"
+        "233812840": {
+          "title": "Psicología social",
+          "file_name": "psicologia_social"
+        }
       },
       {
-        "psicologia_educativa": "Psicología educativa"
+        "4035374155": {
+          "title": "Psicología educativa",
+          "file_name": "psicologia_educativa"
+        }
       },
       {
-        "psicologia_cognitiva": "Psicología cognitiva"
+        "2723765359": {
+          "title": "Psicología cognitiva",
+          "file_name": "psicologia_cognitiva"
+        }
       },
       {
-        "psicologia_del_desarrollo": "Psicología del desarrollo"
+        "1442417715": {
+          "title": "Psicología del desarrollo",
+          "file_name": "psicologia_del_desarrollo"
+        }
       },
       {
-        "psicologia_experimental": "Psicología experimental"
+        "1070859833": {
+          "title": "Psicología experimental",
+          "file_name": "psicologia_experimental"
+        }
       },
       {
-        "psicoanalisis": "Psicoanálisis"
+        "841872799": {
+          "title": "Psicoanálisis",
+          "file_name": "psicoanalisis"
+        }
       },
       {
-        "conductismo": "Conductismo"
+        "2448192876": {
+          "title": "Conductismo",
+          "file_name": "conductismo"
+        }
       },
       {
-        "neuropsicologia": "Neuropsicología"
+        "3235900532": {
+          "title": "Neuropsicología",
+          "file_name": "neuropsicologia"
+        }
       },
       {
-        "psicologia_organizacional": "Psicología organizacional"
+        "3338348426": {
+          "title": "Psicología organizacional",
+          "file_name": "psicologia_organizacional"
+        }
       },
       {
-        "psicologia_humanista": "Psicología humanista"
+        "2877625788": {
+          "title": "Psicología humanista",
+          "file_name": "psicologia_humanista"
+        }
       },
       {
-        "psicopatologia": "Psicopatología"
+        "826288316": {
+          "title": "Psicopatología",
+          "file_name": "psicopatologia"
+        }
       },
       {
-        "inteligencia_emocional": "Inteligencia emocional"
+        "653344979": {
+          "title": "Inteligencia emocional",
+          "file_name": "inteligencia_emocional"
+        }
       },
       {
-        "memoria": "Memoria"
+        "1487562010": {
+          "title": "Memoria",
+          "file_name": "memoria"
+        }
       },
       {
-        "aprendizaje": "Aprendizaje"
+        "2337143866": {
+          "title": "Aprendizaje",
+          "file_name": "aprendizaje"
+        }
       },
       {
-        "percepcion": "Percepción"
+        "2790370704": {
+          "title": "Percepción",
+          "file_name": "percepcion"
+        }
       },
       {
-        "personalidad": "Personalidad"
+        "166941469": {
+          "title": "Personalidad",
+          "file_name": "personalidad"
+        }
       },
       {
-        "motivacion": "Motivación"
+        "1542632856": {
+          "title": "Motivación",
+          "file_name": "motivacion"
+        }
       },
       {
-        "psicometria": "Psicometría"
+        "1905247140": {
+          "title": "Psicometría",
+          "file_name": "psicometria"
+        }
       }
     ]
   }

@@ -34,11 +34,20 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
+import zlib
 
 import config
 from text_extraction import extract_text
 from text_processing import crear_indice_invertido, processing_fingerprint
+
+
+def generate_document_id(faculty_format: str, document_format: str) -> str:
+    """Genera un ID único y determinista a partir de la facultad y el documento."""
+
+    identifier = f"{faculty_format}:{document_format}"
+
+    return zlib.crc32(identifier.encode("utf-8"))
 
 
 def format_size(num_bytes: int) -> str:
@@ -53,6 +62,77 @@ def format_size(num_bytes: int) -> str:
 def build_title(file_path: Path) -> str:
     """Título del documento a partir del nombre del archivo."""
     return file_path.stem.replace("_", " ").replace("-", " ").strip() or file_path.stem
+
+
+def load_search_dict() -> Optional[dict]:
+    """Carga el diccionario de metadatos desde BUSQUEDA_DICT_PATH si existe."""
+    dict_path = getattr(config, "BUSQUEDA_DICT_PATH", None)
+    if not dict_path:
+        return None
+
+    path = Path(dict_path).expanduser().resolve()
+    if not path.is_file():
+        print(
+            f"Aviso: no se encontró el archivo de metadatos en {path}; se usará el fallback de carpeta/archivo.",
+            file=sys.stderr,
+        )
+        return None
+
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+        if isinstance(data, dict):
+            return data
+        print(f"Aviso: el contenido de {path} no es un objeto JSON válido; se usará el fallback.", file=sys.stderr)
+    except Exception as error:  # noqa: BLE001 - cualquier fallo de lectura del diccionario cae al fallback
+        print(f"Aviso: no se pudo leer {path} ({error}); se usará el fallback.", file=sys.stderr)
+
+    return None
+
+
+def resolve_metadata(faculty_folder: str, file_path: Path, search_dict: Optional[dict]) -> Tuple[str, str, str]:
+    """Devuelve (doc_id, faculty_name, title) usando el JSON de metadatos o el fallback de ruta."""
+    doc_stem = file_path.stem
+    fallback_id = generate_document_id(faculty_folder, doc_stem)
+    default_title = build_title(file_path)
+
+    if not search_dict:
+        return fallback_id, faculty_folder, default_title
+
+    faculty_entry = search_dict.get(faculty_folder)
+    if not isinstance(faculty_entry, dict):
+        return fallback_id, faculty_folder, default_title
+
+    faculty_name = faculty_entry.get("faculty")
+    resolved_faculty = faculty_name if isinstance(faculty_name, str) and faculty_name.strip() else faculty_folder
+
+    documents_list = faculty_entry.get("documents")
+    if isinstance(documents_list, list):
+        for item in documents_list:
+            if not isinstance(item, dict):
+                continue
+            for entry_id, entry_data in item.items():
+                if not isinstance(entry_data, dict):
+                    continue
+                if entry_data.get("file_name") == doc_stem:
+                    resolved_id = entry_id if isinstance(entry_id, str) and entry_id.strip() else fallback_id
+                    entry_title = entry_data.get("title")
+                    resolved_title = (
+                        entry_title if isinstance(entry_title, str) and entry_title.strip() else default_title
+                    )
+                    return resolved_id, resolved_faculty, resolved_title
+
+    return fallback_id, resolved_faculty, default_title
+
+
+def build_snippet(text: str) -> str:
+    """Genera el snippet truncado según SNIPPET_LENGTH de config."""
+    snippet_length = int(getattr(config, "SNIPPET_LENGTH", 200))
+    if snippet_length <= 0:
+        return ""
+    if len(text) <= snippet_length:
+        return text
+    return text[:snippet_length]
 
 
 def discover_files(root: Path, extensions: Tuple[str, ...]) -> Tuple[List[Tuple[str, Path]], List[str]]:
@@ -132,12 +212,15 @@ def main() -> int:
         )
     print(f"Archivos encontrados: {len(files)}. Extrayendo texto e indexando...")
 
+    search_dict = load_search_dict()
+
     # --- Extracción ------------------------------------------------------- #
     # El ID sale de la posición en la lista ordenada, de modo que un archivo ilegible
     # no desplaza los IDs de los demás.
-    documents: Dict[int, dict] = {}
+    documents: Dict[str, dict] = {}
+    extracted_texts: Dict[str, str] = {}
     skipped: List[str] = []
-    for doc_id, (faculty, path) in enumerate(files, start=1):
+    for _, (faculty, path) in enumerate(files, start=1):
         relative = path.relative_to(root).as_posix()
         try:
             text = extract_text(path)
@@ -145,21 +228,28 @@ def main() -> int:
             skipped.append(relative)
             print(f"  Aviso: se omitió {relative} ({error})", file=sys.stderr)
             continue
-        documents[doc_id] = {"title": build_title(path), "faculty": faculty, "path": relative, "content": text}
+        doc_id, faculty_name, doc_title = resolve_metadata(faculty, path, search_dict)
+        extracted_texts[doc_id] = text
+        documents[doc_id] = {
+            "title": doc_title,
+            "faculty": faculty_name,
+            "path": relative,
+            "snippet": build_snippet(text),
+        }
 
     if not documents:
         print("Error: no se pudo leer ningún documento.", file=sys.stderr)
         return 1
 
     # --- Índice invertido (normalización + stopwords + stemming) ---------- #
-    inverted = crear_indice_invertido({doc_id: doc["content"] for doc_id, doc in documents.items()})
+    inverted = crear_indice_invertido(extracted_texts)
 
     payload = {
         "version": config.INDEX_FORMAT_VERSION,
         "created_at": datetime.now().isoformat(timespec="seconds"),
         "root": str(root),
         "text_processing": processing_fingerprint(),
-        "documents": {str(doc_id): doc for doc_id, doc in documents.items()},
+        "documents": documents,
         "inverted_index": {term: sorted(ids) for term, ids in sorted(inverted.items())},
     }
 
@@ -168,7 +258,7 @@ def main() -> int:
     output.parent.mkdir(parents=True, exist_ok=True)
     temp_path = output.with_name(output.name + ".tmp")
     with open(temp_path, "w", encoding="utf-8") as handle:
-        json.dump(payload, handle, ensure_ascii=False, separators=(",", ":"))
+        json.dump(payload, handle, ensure_ascii=False, indent=2)
     os.replace(temp_path, output)
 
     elapsed = time.perf_counter() - started
@@ -193,7 +283,7 @@ def main() -> int:
     if args.list_ids:
         print("\nCorrespondencia ID -> archivo:")
         for doc_id, doc in documents.items():
-            print(f"  {doc_id:>6}  {doc['path']}")
+            print(f"  {doc_id}  {doc['path']}")
 
     return 0
 

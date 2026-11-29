@@ -6,6 +6,7 @@ Las funciones `buscar` y `metricas` conservan la lógica de la práctica anterio
 Solo se adaptaron para: IDs enteros leídos del índice JSON, el parámetro `top_k`
 y la estructura de este proyecto.
 """
+
 import json
 import logging
 import threading
@@ -14,6 +15,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Set
 
 import config
+from text_extraction import extract_text
 from text_processing import normalizar, procesar, processing_fingerprint
 
 logger = logging.getLogger(__name__)
@@ -133,18 +135,6 @@ def free_query_relevant_docs(terminos: List[str], indice: Dict[str, Set[int]]) -
 
 
 # =========================================================================== #
-# Vista previa
-# =========================================================================== #
-def make_snippet(content: str, max_chars: int = config.SNIPPET_LENGTH) -> str:
-    """Inicio del documento en una sola línea, cortado en límite de palabra."""
-    text = " ".join(content.split())
-    if len(text) <= max_chars:
-        return text
-    cut = text[:max_chars].rsplit(" ", 1)[0]
-    return cut.rstrip(" ,;:.") + "…"
-
-
-# =========================================================================== #
 # Motor: índice en memoria + consultas de prueba
 # =========================================================================== #
 class SearchEngine:
@@ -206,12 +196,11 @@ class SearchEngine:
         doc = self.documents.get(doc_id)
         if doc is None:
             return None
-        return {
-            "id": doc_id,
-            "title": doc["title"],
-            "faculty": doc["faculty"],
-            "content": doc["content"],
-        }
+        file_path = Path(doc["path"])
+        if not file_path.is_absolute():
+            file_path = (Path(config.CORPUS_PATH) / file_path).resolve()
+        content = extract_text(file_path)
+        return {"id": doc_id, "title": doc["title"], "faculty": doc["faculty"], "content": content}
 
     # ---- Consultas de prueba -------------------------------------------- #
     def test_queries(self) -> List[dict]:
@@ -284,14 +273,7 @@ class SearchEngine:
         results = []
         for doc_id in ranking:
             doc = self.documents[doc_id]
-            results.append(
-                {
-                    "id": doc_id,
-                    "title": doc["title"],
-                    "faculty": doc["faculty"],
-                    "snippet": make_snippet(doc["content"]),
-                }
-            )
+            results.append({"id": doc_id, "title": doc["title"], "faculty": doc["faculty"], "snippet": doc["snippet"]})
 
         relevantes = self.relevant_docs_for(query, terminos)
         metrics = build_metrics(ranking, relevantes, beta) if relevantes else None

@@ -1,0 +1,332 @@
+
+{
+  "¿Qué es la recuperación de información y cuáles son sus principales aplicaciones?": [
+    "ciencias_de_la_computacion:recuperacion_de_la_informacion",
+    "ciencias_de_la_computacion:mineria_de_datos",
+    "ciencias_de_la_computacion:bases_de_datos",
+    "ciencias_de_la_comunicacion:teoria_de_la_informacion"
+  ],
+  "¿Cómo funciona la inteligencia artificial y qué técnicas utiliza para aprender de los datos?": [
+    "ciencias_de_la_computacion:inteligencia_artificial",
+    "ciencias_de_la_computacion:aprendizaje_automatico",
+    "ciencias_de_la_computacion:aprendizaje_profundo",
+    "ciencias_de_la_computacion:mineria_de_datos"
+  ],
+  "¿Qué estructuras de datos existen y cómo se utilizan para organizar información en un programa?": [
+    "ciencias_de_la_computacion:estructura_de_datos",
+    "ciencias_de_la_computacion:algoritmo",
+    "ciencias_de_la_computacion:lenguaje_de_programacion"
+  ],
+  "¿Cuáles son los principales riesgos de seguridad en las redes y los sistemas informáticos?": [
+    "ciencias_de_la_computacion:ciberseguridad",
+    "ciencias_de_la_computacion:redes_de_computadoras",
+    "ciencias_de_la_computacion:sistemas_operativos"
+  ],
+  "¿Cómo se almacenan, organizan y administran grandes cantidades de información?": [
+    "ciencias_de_la_computacion:bases_de_datos",
+    "ciencias_de_la_computacion:big_data",
+    "ciencias_de_la_computacion:computacion_en_la_nube",
+    "ciencias_de_la_computacion:estructura_de_datos"
+  ],
+  "¿Qué es el Internet de las cosas y cómo se relaciona con los microcontroladores?": [
+    "ciencias_de_la_electronica:internet_de_las_cosas",
+    "ciencias_de_la_electronica:microcontrolador",
+    "ciencias_de_la_electronica:sistemas_embebidos",
+    "ciencias_de_la_electronica:arduino"
+  ],
+  "¿Cómo funcionan los circuitos electrónicos y cuáles son sus componentes principales?": [
+    "ciencias_de_la_electronica:circuito_electrico",
+    "ciencias_de_la_electronica:electronica_digital",
+    "ciencias_de_la_electronica:transistor",
+    "ciencias_de_la_electronica:diodo",
+    "ciencias_de_la_electronica:circuito_integrado"
+  ],
+  "¿Qué aplicaciones tiene la robótica en la industria y en la vida cotidiana?": [
+    "ciencias_de_la_electronica:robotica",
+    "ingenieria:mecatronica",
+    "ciencias_de_la_electronica:automatizacion_industrial",
+    "ciencias_de_la_electronica:control_automatico"
+  ],
+  "¿Cuáles son las diferencias entre la mecánica clásica y la mecánica cuántica?": [
+    "ciencias_fisico_matematicas:mecanica_clasica",
+    "ciencias_fisico_matematicas:mecanica_cuantica",
+    "ciencias_fisico_matematicas:fisica_de_particulas"
+  ],
+  "¿Cómo se utilizan las matemáticas para analizar fenómenos aleatorios y predecir resultados?": [
+    "ciencias_fisico_matematicas:probabilidad",
+    "ciencias_fisico_matematicas:estadistica",
+    "ciencias_fisico_matematicas:ecuacion_diferencial"
+  ],
+  "¿Qué es la biodiversidad y por qué es importante conservar los ecosistemas?": [
+    "ciencias_biologicas:biodiversidad",
+    "ciencias_biologicas:ecosistema",
+    "ciencias_biologicas:ecologia",
+    "ciencias_biologicas:biologia_de_la_conservacion"
+  ],
+  "¿Cómo funciona la transmisión de información genética de una generación a otra?": [
+    "ciencias_biologicas:genetica",
+    "ciencias_biologicas:adn",
+    "ciencias_biologicas:biologia_molecular",
+    "ciencias_biologicas:evolucion_biologica"
+  ],
+  "¿Qué es la fotosíntesis y cómo permite a las plantas producir su alimento?": [
+    "ciencias_biologicas:fotosintesis",
+    "ciencias_biologicas:botanica",
+    "ciencias_biologicas:biologia_celular"
+  ],
+  "¿Cuáles son las técnicas agrícolas que permiten producir alimentos de manera sostenible?": [
+    "ciencias_agricolas_y_pecuarias:agricultura_sostenible",
+    "ciencias_agricolas_y_pecuarias:agroecologia",
+    "ciencias_agricolas_y_pecuarias:agricultura_de_precision",
+    "ciencias_agricolas_y_pecuarias:permacultura"
+  ],
+  "¿Cómo se pueden controlar las plagas agrícolas sin depender exclusivamente de pesticidas químicos?": [
+    "ciencias_agricolas_y_pecuarias:control_biologico_de_plagas",
+    "ciencias_agricolas_y_pecuarias:agroecologia",
+    "ciencias_agricolas_y_pecuarias:agricultura_sostenible"
+  ],
+  "¿Qué factores influyen en la fertilidad del suelo y en el crecimiento de los cultivos?": [
+    "ciencias_agricolas_y_pecuarias:edafologia",
+    "ciencias_agricolas_y_pecuarias:fertilidad_del_suelo",
+    "ciencias_agricolas_y_pecuarias:irrigacion",
+    "ciencias_agricolas_y_pecuarias:agronomia"
+  ],
+  "¿Cómo se producen los medicamentos y qué papel desempeña la química orgánica en su desarrollo?": [
+    "ciencias_quimicas:quimica_organica",
+    "ciencias_quimicas:quimica_analitica",
+    "ciencias_quimicas:catálisis",
+    "ciencias_quimicas:espectroscopia"
+  ],
+  "¿Qué diferencia existe entre los ácidos y las bases y cómo se mide su acidez?": [
+    "ciencias_quimicas:acido_y_base",
+    "ciencias_quimicas:quimica_analitica",
+    "ciencias_quimicas:reaccion_quimica"
+  ],
+  "¿Cómo se utilizan los polímeros en la fabricación de materiales y productos industriales?": [
+    "ciencias_quimicas:polimero",
+    "ingenieria:ingenieria_de_materiales",
+    "ingenieria:manufactura",
+    "ingenieria_quimica:ingenieria_de_procesos"
+  ],
+  "¿Qué procesos químicos se utilizan para separar y purificar sustancias en la industria?": [
+    "ingenieria_quimica:destilacion",
+    "ingenieria_quimica:filtracion",
+    "ingenieria_quimica:absorcion_quimica",
+    "ingenieria_quimica:operaciones_unitarias"
+  ],
+  "¿Cómo se puede reducir el impacto ambiental de los procesos industriales?": [
+    "ciencias_quimicas:quimica_ambiental",
+    "ingenieria_quimica:ingenieria_ambiental",
+    "ingenieria:energia_renovable",
+    "ciencias_agricolas_y_pecuarias:agricultura_sostenible"
+  ],
+  "¿Qué enfermedades afectan al corazón y cómo se diagnostican?": [
+    "medicina:cardiologia",
+    "medicina:anatomia_humana",
+    "medicina:fisiologia_humana",
+    "medicina:medicina_interna"
+  ],
+  "¿Cómo funciona el sistema inmunológico para proteger al organismo de infecciones?": [
+    "medicina:inmunologia",
+    "medicina:microbiologia_medica",
+    "ciencias_biologicas:microbiologia",
+    "medicina:patologia"
+  ],
+  "¿Cuáles son las principales medidas para prevenir enfermedades infecciosas en hospitales?": [
+    "enfermeria:control_de_infecciones",
+    "enfermeria:higiene_hospitalaria",
+    "enfermeria:seguridad_del_paciente",
+    "medicina:microbiologia_medica"
+  ],
+  "¿Qué cuidados necesitan los pacientes adultos mayores durante su atención médica?": [
+    "enfermeria:enfermeria_geriatrica",
+    "enfermeria:proceso_de_atencion_de_enfermeria",
+    "enfermeria:cuidados_paliativos",
+    "medicina:medicina_interna"
+  ],
+  "¿Cómo se realiza una reanimación cardiopulmonar y cuándo debe aplicarse?": [
+    "enfermeria:reanimacion_cardiopulmonar",
+    "enfermeria:primeros_auxilios",
+    "enfermeria:signos_vitales"
+  ],
+  "¿Qué causa las caries dentales y cómo pueden prevenirse?": [
+    "estomatologia:caries_dental",
+    "estomatologia:higiene_bucal",
+    "estomatologia:placa_bacteriana",
+    "estomatologia:salud_bucodental"
+  ],
+  "¿Qué tratamientos existen para corregir los problemas de alineación de los dientes?": [
+    "estomatologia:ortodoncia",
+    "estomatologia:maloclusion",
+    "estomatologia:anatomia_dental"
+  ],
+  "¿Qué es el bienestar animal y cómo se garantiza en la producción ganadera?": [
+    "medicina_veterinaria_y_zootecnia:bienestar_animal",
+    "medicina_veterinaria_y_zootecnia:produccion_animal",
+    "ciencias_agricolas_y_pecuarias:ganaderia",
+    "medicina_veterinaria_y_zootecnia:etologia_animal"
+  ],
+  "¿Qué enfermedades pueden transmitirse de los animales a los seres humanos?": [
+    "medicina_veterinaria_y_zootecnia:zoonosis",
+    "medicina_veterinaria_y_zootecnia:epidemiologia_veterinaria",
+    "medicina:epidemiologia",
+    "ciencias_biologicas:microbiologia"
+  ],
+  "¿Cómo influye la alimentación en el rendimiento de los deportistas?": [
+    "cultura_fisica:nutricion_deportiva",
+    "cultura_fisica:rendimiento_deportivo",
+    "cultura_fisica:fisiologia_del_ejercicio",
+    "cultura_fisica:entrenamiento_deportivo"
+  ],
+  "¿Qué lesiones son frecuentes durante la práctica deportiva y cómo se pueden prevenir?": [
+    "cultura_fisica:lesiones_deportivas",
+    "cultura_fisica:medicina_deportiva",
+    "cultura_fisica:biomecanica",
+    "cultura_fisica:preparacion_fisica"
+  ],
+  "¿Cómo influye la actividad física en la salud física y mental de las personas?": [
+    "cultura_fisica:actividad_fisica",
+    "cultura_fisica:educacion_fisica",
+    "cultura_fisica:fisiologia_del_ejercicio",
+    "psicologia:psicologia_de_la_salud"
+  ],
+  "¿Cuáles son las principales teorías psicológicas que explican el comportamiento humano?": [
+    "psicologia:conductismo",
+    "psicologia:psicoanalisis",
+    "psicologia:psicologia_cognitiva",
+    "psicologia:psicologia_humanista",
+    "psicologia:personalidad"
+  ],
+  "¿Cómo se desarrolla la memoria y qué factores afectan el aprendizaje?": [
+    "psicologia:memoria",
+    "psicologia:aprendizaje",
+    "psicologia:psicologia_cognitiva",
+    "psicologia:psicologia_del_desarrollo"
+  ],
+  "¿Qué es la inteligencia emocional y cómo influye en las relaciones interpersonales?": [
+    "psicologia:inteligencia_emocional",
+    "psicologia:psicologia_social",
+    "psicologia:personalidad",
+    "administracion:liderazgo"
+  ],
+  "¿Cómo influye la comunicación en la formación de la opinión pública?": [
+    "ciencias_de_la_comunicacion:opinion_publica",
+    "ciencias_de_la_comunicacion:comunicacion_de_masas",
+    "ciencias_de_la_comunicacion:medios_de_comunicacion",
+    "ciencias_de_la_comunicacion:propaganda"
+  ],
+  "¿Qué papel desempeñan las redes sociales en la comunicación de las empresas?": [
+    "ciencias_de_la_comunicacion:redes_sociales",
+    "ciencias_de_la_comunicacion:comunicacion_digital",
+    "administracion:marketing",
+    "administracion:comunicacion_organizacional"
+  ],
+  "¿Cuáles son las diferencias entre la democracia y otros sistemas políticos?": [
+    "ciencias_politicas_y_sociales:democracia",
+    "ciencias_politicas_y_sociales:sistema_politico",
+    "ciencias_politicas_y_sociales:teoria_politica",
+    "ciencias_politicas_y_sociales:gobierno"
+  ],
+  "¿Cómo influyen los movimientos sociales en los cambios políticos y culturales?": [
+    "ciencias_politicas_y_sociales:movimientos_sociales",
+    "ciencias_politicas_y_sociales:desigualdad_social",
+    "ciencias_politicas_y_sociales:ideologia",
+    "ciencias_de_la_comunicacion:comunicacion_social"
+  ],
+  "¿Qué derechos protegen a las personas frente a los abusos del poder del Estado?": [
+    "derecho:derechos_humanos",
+    "derecho:derecho_constitucional",
+    "derecho:constitucion",
+    "ciencias_politicas_y_sociales:estado"
+  ],
+  "¿Cuáles son las diferencias entre el derecho civil y el derecho penal?": [
+    "derecho:derecho_civil",
+    "derecho:derecho_penal",
+    "derecho:derecho_procesal",
+    "derecho:codigo_penal"
+  ],
+  "¿Cómo afectan la inflación y el desempleo al crecimiento económico de un país?": [
+    "economia:inflacion",
+    "economia:desempleo",
+    "economia:macroeconomia",
+    "economia:producto_interno_bruto",
+    "economia:desarrollo_economico"
+  ],
+  "¿Cómo funciona la oferta y la demanda en la determinación de los precios de mercado?": [
+    "economia:oferta_y_demanda",
+    "economia:microeconomia",
+    "economia:mercado",
+    "economia:capitalismo"
+  ],
+  "¿Qué herramientas utilizan las empresas para administrar sus recursos financieros?": [
+    "administracion:administracion_financiera",
+    "contaduria_publica:contabilidad_financiera",
+    "contaduria_publica:presupuesto",
+    "contaduria_publica:analisis_financiero",
+    "contaduria_publica:estados_financieros"
+  ],
+  "¿Cuál es la importancia de las auditorías y los controles internos en una organización?": [
+    "contaduria_publica:auditoria",
+    "contaduria_publica:auditoria_financiera",
+    "contaduria_publica:control_interno",
+    "administracion:administracion_de_empresas"
+  ],
+  "¿Cómo pueden las empresas mejorar su productividad mediante la planeación estratégica?": [
+    "administracion:planeacion_estrategica",
+    "administracion:administracion_estrategica",
+    "administracion:gestion_empresarial",
+    "administracion:desarrollo_organizacional",
+    "ingenieria:control_de_calidad"
+  ],
+  "¿Qué importancia tiene la logística en el transporte y distribución de productos?": [
+    "administracion:logistica",
+    "administracion:cadena_de_suministro",
+    "ingenieria:investigacion_de_operaciones",
+    "administracion:gestion_empresarial"
+  ],
+  "¿Cómo influye la arquitectura sostenible en el diseño de edificios que aprovechan los recursos naturales?": [
+    "arquitectura:arquitectura_sostenible",
+    "arquitectura:arquitectura_bioclimatica",
+    "ingenieria:energia_renovable",
+    "arquitectura:diseno_arquitectonico"
+  ],
+  "¿Cuáles son las características principales de la arquitectura gótica y renacentista?": [
+    "arquitectura:arquitectura_gotica",
+    "arquitectura:arquitectura_renacentista",
+    "artes:arte_renacentista",
+    "arquitectura:arquitectura"
+  ],
+  "¿Cómo han evolucionado las expresiones artísticas desde el impresionismo hasta el arte contemporáneo?": [
+    "artes:impresionismo",
+    "artes:arte_contemporaneo",
+    "artes:arte_moderno",
+    "artes:expresionismo",
+    "artes:vanguardismo"
+  ],
+  "¿Qué técnicas se utilizan en la fotografía y cómo influyen en la composición de una imagen?": [
+    "artes_plasticas_y_audiovisuales:fotografia",
+    "artes_plasticas_y_audiovisuales:dibujo",
+    "artes_plasticas_y_audiovisuales:direccion_de_fotografia",
+    "artes:estetica"
+  ],
+  "¿Cómo se desarrolla una producción cinematográfica desde la escritura del guion hasta la edición final?": [
+    "artes_plasticas_y_audiovisuales:cine",
+    "artes_plasticas_y_audiovisuales:guion_cinematografico",
+    "artes_plasticas_y_audiovisuales:edicion_de_video",
+    "artes_plasticas_y_audiovisuales:cinematografia",
+    "artes_plasticas_y_audiovisuales:direccion_de_fotografia"
+  ],
+  "¿Cómo se relacionan la filosofía, la ética y la toma de decisiones en la sociedad?": [
+    "filosofia_y_letras:filosofia",
+    "filosofia_y_letras:etica",
+    "filosofia_y_letras:filosofia_contemporanea",
+    "ciencias_politicas_y_sociales:teoria_politica"
+  ],
+  "¿Cuáles son las principales diferencias entre la lingüística, la fonética y la fonología?": [
+    "lenguas:linguistica",
+    "lenguas:fonetica",
+    "lenguas:fonologia",
+    "lenguas:morfologia_linguistica",
+    "lenguas:sintaxis"
+  ]
+}
