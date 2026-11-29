@@ -1,0 +1,1627 @@
+{
+  "administracion": {
+    "name": "Administración",
+    "documents": [
+      {
+        "administracion_de_empresas": "Administración de empresas"
+      },
+      {
+        "administracion_estrategica": "Administración estratégica"
+      },
+      {
+        "teoria_de_la_organizacion": "Teoría de la organización"
+      },
+      {
+        "recursos_humanos": "Recursos humanos"
+      },
+      {
+        "gestion_empresarial": "Gestión empresarial"
+      },
+      {
+        "liderazgo": "Liderazgo"
+      },
+      {
+        "emprendimiento": "Emprendimiento"
+      },
+      {
+        "marketing": "Marketing"
+      },
+      {
+        "mercadotecnia": "Mercadotecnia"
+      },
+      {
+        "comportamiento_organizacional": "Comportamiento organizacional"
+      },
+      {
+        "cultura_organizacional": "Cultura organizacional"
+      },
+      {
+        "planeacion_estrategica": "Planeación estratégica"
+      },
+      {
+        "gestion_de_proyectos": "Gestión de proyectos"
+      },
+      {
+        "administracion_financiera": "Administración financiera"
+      },
+      {
+        "logistica": "Logística"
+      },
+      {
+        "cadena_de_suministro": "Cadena de suministro"
+      },
+      {
+        "responsabilidad_social_empresarial": "Responsabilidad social empresarial"
+      },
+      {
+        "innovacion_empresarial": "Innovación empresarial"
+      },
+      {
+        "teoria_de_la_administracion": "Teoría de la administración"
+      },
+      {
+        "desarrollo_organizacional": "Desarrollo organizacional"
+      }
+    ]
+  },
+  "arquitectura": {
+    "name": "Arquitectura",
+    "documents": [
+      {
+        "arquitectura": "Arquitectura"
+      },
+      {
+        "arquitectura_moderna": "Arquitectura moderna"
+      },
+      {
+        "arquitectura_contemporanea": "Arquitectura contemporánea"
+      },
+      {
+        "arquitectura_gotica": "Arquitectura gótica"
+      },
+      {
+        "arquitectura_renacentista": "Arquitectura renacentista"
+      },
+      {
+        "arquitectura_barroca": "Arquitectura barroca"
+      },
+      {
+        "arquitectura_romana": "Arquitectura romana"
+      },
+      {
+        "arquitectura_griega": "Arquitectura griega"
+      },
+      {
+        "arquitectura_sostenible": "Arquitectura sostenible"
+      },
+      {
+        "urbanismo": "Urbanismo"
+      },
+      {
+        "diseno_arquitectonico": "Diseño arquitectónico"
+      },
+      {
+        "paisajismo": "Paisajismo"
+      },
+      {
+        "arquitectura_bioclimatica": "Arquitectura bioclimática"
+      },
+      {
+        "bauhaus": "Bauhaus"
+      },
+      {
+        "brutalismo": "Brutalismo"
+      },
+      {
+        "arquitectura_minimalista": "Arquitectura minimalista"
+      },
+      {
+        "arquitectura_mesoamericana": "Arquitectura mesoamericana"
+      },
+      {
+        "restauracion_arquitectonica": "Restauración arquitectónica"
+      },
+      {
+        "frank_lloyd_wright": "Frank Lloyd Wright"
+      },
+      {
+        "le_corbusier": "Le Corbusier"
+      }
+    ]
+  },
+  "artes": {
+    "name": "Artes",
+    "documents": [
+      {
+        "historia_del_arte": "Historia del arte"
+      },
+      {
+        "arte_contemporaneo": "Arte contemporáneo"
+      },
+      {
+        "arte_moderno": "Arte moderno"
+      },
+      {
+        "arte_renacentista": "Arte renacentista"
+      },
+      {
+        "arte_barroco": "Arte barroco"
+      },
+      {
+        "impresionismo": "Impresionismo"
+      },
+      {
+        "expresionismo": "Expresionismo"
+      },
+      {
+        "surrealismo": "Surrealismo"
+      },
+      {
+        "cubismo": "Cubismo"
+      },
+      {
+        "dadaismo": "Dadaísmo"
+      },
+      {
+        "arte_abstracto": "Arte abstracto"
+      },
+      {
+        "arte_conceptual": "Arte conceptual"
+      },
+      {
+        "estetica": "Estética"
+      },
+      {
+        "teoria_del_arte": "Teoría del arte"
+      },
+      {
+        "performance": "Performance"
+      },
+      {
+        "instalacion_artistica": "Instalación artística"
+      },
+      {
+        "arte_digital": "Arte digital"
+      },
+      {
+        "museologia": "Museología"
+      },
+      {
+        "vanguardismo": "Vanguardismo"
+      },
+      {
+        "arte_prehispanico": "Arte prehispánico"
+      }
+    ]
+  },
+  "artes_plasticas_y_audiovisuales": {
+    "name": "Artes Plásticas y Audiovisuales",
+    "documents": [
+      {
+        "pintura": "Pintura"
+      },
+      {
+        "escultura": "Escultura"
+      },
+      {
+        "dibujo": "Dibujo"
+      },
+      {
+        "grabado": "Grabado"
+      },
+      {
+        "fotografia": "Fotografía"
+      },
+      {
+        "cine": "Cine"
+      },
+      {
+        "cinematografia": "Cinematografía"
+      },
+      {
+        "documental": "Documental"
+      },
+      {
+        "animacion": "Animación"
+      },
+      {
+        "cortometraje": "Cortometraje"
+      },
+      {
+        "guion_cinematografico": "Guion cinematográfico"
+      },
+      {
+        "direccion_de_fotografia": "Dirección de fotografía"
+      },
+      {
+        "edicion_de_video": "Edición de video"
+      },
+      {
+        "arte_digital": "Arte digital"
+      },
+      {
+        "videoarte": "Videoarte"
+      },
+      {
+        "ilustracion": "Ilustración"
+      },
+      {
+        "serigrafia": "Serigrafía"
+      },
+      {
+        "acuarela": "Acuarela"
+      },
+      {
+        "modelado_3d": "Modelado 3D"
+      },
+      {
+        "diseno_grafico": "Diseño gráfico"
+      }
+    ]
+  },
+  "ciencias_agricolas_y_pecuarias": {
+    "name": "Ciencias Agrícolas y Pecuarias",
+    "documents": [
+      {
+        "agronomia": "Agronomía"
+      },
+      {
+        "agricultura": "Agricultura"
+      },
+      {
+        "agricultura_sostenible": "Agricultura sostenible"
+      },
+      {
+        "agricultura_de_precision": "Agricultura de precisión"
+      },
+      {
+        "agroecologia": "Agroecología"
+      },
+      {
+        "permacultura": "Permacultura"
+      },
+      {
+        "edafologia": "Edafología"
+      },
+      {
+        "fertilidad_del_suelo": "Fertilidad del suelo"
+      },
+      {
+        "irrigacion": "Irrigación"
+      },
+      {
+        "hidroponia": "Hidroponía"
+      },
+      {
+        "cultivo_de_maiz": "Cultivo de maíz"
+      },
+      {
+        "cultivo_de_trigo": "Cultivo de trigo"
+      },
+      {
+        "ganaderia": "Ganadería"
+      },
+      {
+        "produccion_animal": "Producción animal"
+      },
+      {
+        "zootecnia": "Zootecnia"
+      },
+      {
+        "avicultura": "Avicultura"
+      },
+      {
+        "apicultura": "Apicultura"
+      },
+      {
+        "riego_agricola": "Riego agrícola"
+      },
+      {
+        "control_biologico_de_plagas": "Control biológico de plagas"
+      },
+      {
+        "seguridad_alimentaria": "Seguridad alimentaria"
+      }
+    ]
+  },
+  "ciencias_biologicas": {
+    "name": "Ciencias Biológicas",
+    "documents": [
+      {
+        "biologia": "Biología"
+      },
+      {
+        "biologia_celular": "Biología celular"
+      },
+      {
+        "biologia_molecular": "Biología molecular"
+      },
+      {
+        "genetica": "Genética"
+      },
+      {
+        "ecologia": "Ecología"
+      },
+      {
+        "evolucion_biologica": "Evolución biológica"
+      },
+      {
+        "microbiologia": "Microbiología"
+      },
+      {
+        "botanica": "Botánica"
+      },
+      {
+        "zoologia": "Zoología"
+      },
+      {
+        "taxonomia": "Taxonomía"
+      },
+      {
+        "biodiversidad": "Biodiversidad"
+      },
+      {
+        "biotecnologia": "Biotecnología"
+      },
+      {
+        "bioquimica": "Bioquímica"
+      },
+      {
+        "anatomia_comparada": "Anatomía comparada"
+      },
+      {
+        "fisiologia": "Fisiología"
+      },
+      {
+        "biologia_marina": "Biología marina"
+      },
+      {
+        "biologia_de_la_conservacion": "Biología de la conservación"
+      },
+      {
+        "ecosistema": "Ecosistema"
+      },
+      {
+        "fotosintesis": "Fotosíntesis"
+      },
+      {
+        "adn": "ADN"
+      }
+    ]
+  },
+  "ciencias_de_la_computacion": {
+    "name": "Ciencias de la Computación",
+    "documents": [
+      {
+        "ciencias_de_la_computacion": "Ciencias de la computación"
+      },
+      {
+        "recuperacion_de_la_informacion": "Recuperación de la información"
+      },
+      {
+        "estructura_de_datos": "Estructura de datos"
+      },
+      {
+        "algoritmo": "Algoritmo"
+      },
+      {
+        "inteligencia_artificial": "Inteligencia artificial"
+      },
+      {
+        "aprendizaje_automatico": "Aprendizaje automático"
+      },
+      {
+        "aprendizaje_profundo": "Aprendizaje profundo"
+      },
+      {
+        "mineria_de_datos": "Minería de datos"
+      },
+      {
+        "bases_de_datos": "Bases de datos"
+      },
+      {
+        "sistemas_operativos": "Sistemas operativos"
+      },
+      {
+        "redes_de_computadoras": "Redes de computadoras"
+      },
+      {
+        "ingenieria_de_software": "Ingeniería de software"
+      },
+      {
+        "ciberseguridad": "Ciberseguridad"
+      },
+      {
+        "procesamiento_del_lenguaje_natural": "Procesamiento del lenguaje natural"
+      },
+      {
+        "vision_artificial": "Visión artificial"
+      },
+      {
+        "computacion_en_la_nube": "Computación en la nube"
+      },
+      {
+        "big_data": "Big data"
+      },
+      {
+        "teoria_de_la_computacion": "Teoría de la computación"
+      },
+      {
+        "lenguaje_de_programacion": "Lenguaje de programación"
+      },
+      {
+        "computacion_cuantica": "Computación cuántica"
+      }
+    ]
+  },
+  "ciencias_de_la_comunicacion": {
+    "name": "Ciencias de la Comunicación",
+    "documents": [
+      {
+        "ciencias_de_la_comunicacion": "Ciencias de la comunicación"
+      },
+      {
+        "teoria_de_la_comunicacion": "Teoría de la comunicación"
+      },
+      {
+        "comunicacion_de_masas": "Comunicación de masas"
+      },
+      {
+        "periodismo": "Periodismo"
+      },
+      {
+        "comunicacion_social": "Comunicación social"
+      },
+      {
+        "comunicacion_politica": "Comunicación política"
+      },
+      {
+        "comunicacion_organizacional": "Comunicación organizacional"
+      },
+      {
+        "publicidad": "Publicidad"
+      },
+      {
+        "relaciones_publicas": "Relaciones públicas"
+      },
+      {
+        "medios_de_comunicacion": "Medios de comunicación"
+      },
+      {
+        "comunicacion_digital": "Comunicación digital"
+      },
+      {
+        "redes_sociales": "Redes sociales"
+      },
+      {
+        "opinion_publica": "Opinión pública"
+      },
+      {
+        "propaganda": "Propaganda"
+      },
+      {
+        "semiotica": "Semiótica"
+      },
+      {
+        "estudios_culturales": "Estudios culturales"
+      },
+      {
+        "comunicacion_audiovisual": "Comunicación audiovisual"
+      },
+      {
+        "alfabetizacion_mediatica": "Alfabetización mediática"
+      },
+      {
+        "periodismo_digital": "Periodismo digital"
+      },
+      {
+        "teoria_de_la_informacion": "Teoría de la información"
+      }
+    ]
+  },
+  "ciencias_de_la_electronica": {
+    "name": "Ciencias de la Electrónica",
+    "documents": [
+      {
+        "electronica": "Electrónica"
+      },
+      {
+        "electronica_digital": "Electrónica digital"
+      },
+      {
+        "electronica_analogica": "Electrónica analógica"
+      },
+      {
+        "circuito_electrico": "Circuito eléctrico"
+      },
+      {
+        "circuito_integrado": "Circuito integrado"
+      },
+      {
+        "microcontrolador": "Microcontrolador"
+      },
+      {
+        "microprocesador": "Microprocesador"
+      },
+      {
+        "arduino": "Arduino"
+      },
+      {
+        "internet_de_las_cosas": "Internet de las cosas"
+      },
+      {
+        "robotica": "Robótica"
+      },
+      {
+        "automatizacion_industrial": "Automatización industrial"
+      },
+      {
+        "telecomunicacion": "Telecomunicación"
+      },
+      {
+        "senal_electrica": "Señal eléctrica"
+      },
+      {
+        "procesamiento_digital_de_senales": "Procesamiento digital de señales"
+      },
+      {
+        "semiconductor": "Semiconductor"
+      },
+      {
+        "transistor": "Transistor"
+      },
+      {
+        "diodo": "Diodo"
+      },
+      {
+        "amplificador_operacional": "Amplificador operacional"
+      },
+      {
+        "sistemas_embebidos": "Sistemas embebidos"
+      },
+      {
+        "control_automatico": "Control automático"
+      }
+    ]
+  },
+  "ciencias_fisico_matematicas": {
+    "name": "Ciencias Físico Matemáticas",
+    "documents": [
+      {
+        "matematicas": "Matemáticas"
+      },
+      {
+        "fisica": "Física"
+      },
+      {
+        "algebra_lineal": "Álgebra lineal"
+      },
+      {
+        "calculo_diferencial": "Cálculo diferencial"
+      },
+      {
+        "calculo_integral": "Cálculo integral"
+      },
+      {
+        "geometria_analitica": "Geometría analítica"
+      },
+      {
+        "trigonometria": "Trigonometría"
+      },
+      {
+        "estadistica": "Estadística"
+      },
+      {
+        "probabilidad": "Probabilidad"
+      },
+      {
+        "ecuacion_diferencial": "Ecuación diferencial"
+      },
+      {
+        "teoria_de_numeros": "Teoría de números"
+      },
+      {
+        "topologia": "Topología"
+      },
+      {
+        "mecanica_clasica": "Mecánica clásica"
+      },
+      {
+        "mecanica_cuantica": "Mecánica cuántica"
+      },
+      {
+        "termodinamica": "Termodinámica"
+      },
+      {
+        "electromagnetismo": "Electromagnetismo"
+      },
+      {
+        "relatividad_general": "Relatividad general"
+      },
+      {
+        "fisica_nuclear": "Física nuclear"
+      },
+      {
+        "astrofisica": "Astrofísica"
+      },
+      {
+        "fisica_de_particulas": "Física de partículas"
+      }
+    ]
+  },
+  "ciencias_politicas_y_sociales": {
+    "name": "Ciencias Políticas y Sociales",
+    "documents": [
+      {
+        "ciencia_politica": "Ciencia política"
+      },
+      {
+        "sociologia": "Sociología"
+      },
+      {
+        "antropologia": "Antropología"
+      },
+      {
+        "democracia": "Democracia"
+      },
+      {
+        "globalizacion": "Globalización"
+      },
+      {
+        "estado": "Estado"
+      },
+      {
+        "gobierno": "Gobierno"
+      },
+      {
+        "sistema_politico": "Sistema político"
+      },
+      {
+        "politica_publica": "Política pública"
+      },
+      {
+        "derechos_humanos": "Derechos humanos"
+      },
+      {
+        "movimientos_sociales": "Movimientos sociales"
+      },
+      {
+        "sistemas_electorales": "Sistemas electorales"
+      },
+      {
+        "relaciones_internacionales": "Relaciones internacionales"
+      },
+      {
+        "geopolitica": "Geopolítica"
+      },
+      {
+        "ideologia": "Ideología"
+      },
+      {
+        "socialismo": "Socialismo"
+      },
+      {
+        "liberalismo": "Liberalismo"
+      },
+      {
+        "feminismo": "Feminismo"
+      },
+      {
+        "desigualdad_social": "Desigualdad social"
+      },
+      {
+        "teoria_politica": "Teoría política"
+      }
+    ]
+  },
+  "ciencias_quimicas": {
+    "name": "Ciencias Químicas",
+    "documents": [
+      {
+        "quimica": "Química"
+      },
+      {
+        "quimica_organica": "Química orgánica"
+      },
+      {
+        "quimica_inorganica": "Química inorgánica"
+      },
+      {
+        "quimica_analitica": "Química analítica"
+      },
+      {
+        "fisicoquimica": "Fisicoquímica"
+      },
+      {
+        "bioquimica": "Bioquímica"
+      },
+      {
+        "quimica_ambiental": "Química ambiental"
+      },
+      {
+        "quimica_industrial": "Química industrial"
+      },
+      {
+        "tabla_periodica": "Tabla periódica"
+      },
+      {
+        "enlace_quimico": "Enlace químico"
+      },
+      {
+        "reaccion_quimica": "Reacción química"
+      },
+      {
+        "estequiometria": "Estequiometría"
+      },
+      {
+        "termoquimica": "Termoquímica"
+      },
+      {
+        "electroquimica": "Electroquímica"
+      },
+      {
+        "cinetica_quimica": "Cinética química"
+      },
+      {
+        "acido_y_base": "Ácido y base"
+      },
+      {
+        "polimero": "Polímero"
+      },
+      {
+        "catalisis": "Catálisis"
+      },
+      {
+        "espectroscopia": "Espectroscopia"
+      },
+      {
+        "quimica_cuantica": "Química cuántica"
+      }
+    ]
+  },
+  "contaduria_publica": {
+    "name": "Contaduría Pública",
+    "documents": [
+      {
+        "contabilidad": "Contabilidad"
+      },
+      {
+        "contabilidad_financiera": "Contabilidad financiera"
+      },
+      {
+        "contabilidad_de_costos": "Contabilidad de costos"
+      },
+      {
+        "contabilidad_administrativa": "Contabilidad administrativa"
+      },
+      {
+        "auditoria": "Auditoría"
+      },
+      {
+        "auditoria_financiera": "Auditoría financiera"
+      },
+      {
+        "contabilidad_fiscal": "Contabilidad fiscal"
+      },
+      {
+        "estados_financieros": "Estados financieros"
+      },
+      {
+        "balance_general": "Balance general"
+      },
+      {
+        "estado_de_resultados": "Estado de resultados"
+      },
+      {
+        "flujo_de_efectivo": "Flujo de efectivo"
+      },
+      {
+        "normas_internacionales_de_informacion_financiera": "Normas Internacionales de Información Financiera"
+      },
+      {
+        "impuesto": "Impuesto"
+      },
+      {
+        "impuesto_sobre_la_renta": "Impuesto sobre la renta"
+      },
+      {
+        "impuesto_al_valor_agregado": "Impuesto al valor agregado"
+      },
+      {
+        "presupuesto": "Presupuesto"
+      },
+      {
+        "finanzas": "Finanzas"
+      },
+      {
+        "analisis_financiero": "Análisis financiero"
+      },
+      {
+        "control_interno": "Control interno"
+      },
+      {
+        "etica_profesional": "Ética profesional"
+      }
+    ]
+  },
+  "cultura_fisica": {
+    "name": "Cultura Física",
+    "documents": [
+      {
+        "educacion_fisica": "Educación física"
+      },
+      {
+        "actividad_fisica": "Actividad física"
+      },
+      {
+        "deporte": "Deporte"
+      },
+      {
+        "entrenamiento_deportivo": "Entrenamiento deportivo"
+      },
+      {
+        "fisiologia_del_ejercicio": "Fisiología del ejercicio"
+      },
+      {
+        "biomecanica": "Biomecánica"
+      },
+      {
+        "nutricion_deportiva": "Nutrición deportiva"
+      },
+      {
+        "psicologia_del_deporte": "Psicología del deporte"
+      },
+      {
+        "atletismo": "Atletismo"
+      },
+      {
+        "futbol": "Fútbol"
+      },
+      {
+        "baloncesto": "Baloncesto"
+      },
+      {
+        "voleibol": "Voleibol"
+      },
+      {
+        "natacion": "Natación"
+      },
+      {
+        "gimnasia": "Gimnasia"
+      },
+      {
+        "deporte_adaptado": "Deporte adaptado"
+      },
+      {
+        "preparacion_fisica": "Preparación física"
+      },
+      {
+        "rendimiento_deportivo": "Rendimiento deportivo"
+      },
+      {
+        "lesiones_deportivas": "Lesiones deportivas"
+      },
+      {
+        "desarrollo_motor": "Desarrollo motor"
+      },
+      {
+        "medicina_deportiva": "Medicina deportiva"
+      }
+    ]
+  },
+  "derecho": {
+    "name": "Derecho",
+    "documents": [
+      {
+        "derecho": "Derecho"
+      },
+      {
+        "derecho_constitucional": "Derecho constitucional"
+      },
+      {
+        "derecho_penal": "Derecho penal"
+      },
+      {
+        "derecho_civil": "Derecho civil"
+      },
+      {
+        "derecho_administrativo": "Derecho administrativo"
+      },
+      {
+        "derecho_laboral": "Derecho laboral"
+      },
+      {
+        "derecho_mercantil": "Derecho mercantil"
+      },
+      {
+        "derecho_internacional": "Derecho internacional"
+      },
+      {
+        "derecho_procesal": "Derecho procesal"
+      },
+      {
+        "derechos_humanos": "Derechos humanos"
+      },
+      {
+        "constitucion": "Constitución"
+      },
+      {
+        "justicia": "Justicia"
+      },
+      {
+        "estado_de_derecho": "Estado de derecho"
+      },
+      {
+        "codigo_penal": "Código penal"
+      },
+      {
+        "contratos": "Contratos"
+      },
+      {
+        "propiedad_intelectual": "Propiedad intelectual"
+      },
+      {
+        "derecho_ambiental": "Derecho ambiental"
+      },
+      {
+        "criminologia": "Criminología"
+      },
+      {
+        "filosofia_del_derecho": "Filosofía del derecho"
+      },
+      {
+        "sistema_judicial": "Sistema judicial"
+      }
+    ]
+  },
+  "economia": {
+    "name": "Economía",
+    "documents": [
+      {
+        "economia": "Economía"
+      },
+      {
+        "microeconomia": "Microeconomía"
+      },
+      {
+        "macroeconomia": "Macroeconomía"
+      },
+      {
+        "economia_internacional": "Economía internacional"
+      },
+      {
+        "economia_del_desarrollo": "Economía del desarrollo"
+      },
+      {
+        "economia_politica": "Economía política"
+      },
+      {
+        "economia_ambiental": "Economía ambiental"
+      },
+      {
+        "economia_conductual": "Economía conductual"
+      },
+      {
+        "oferta_y_demanda": "Oferta y demanda"
+      },
+      {
+        "producto_interno_bruto": "Producto interno bruto"
+      },
+      {
+        "inflacion": "Inflación"
+      },
+      {
+        "desempleo": "Desempleo"
+      },
+      {
+        "mercado": "Mercado"
+      },
+      {
+        "comercio_internacional": "Comercio internacional"
+      },
+      {
+        "politica_monetaria": "Política monetaria"
+      },
+      {
+        "politica_fiscal": "Política fiscal"
+      },
+      {
+        "banco_central": "Banco central"
+      },
+      {
+        "sistema_financiero": "Sistema financiero"
+      },
+      {
+        "capitalismo": "Capitalismo"
+      },
+      {
+        "desarrollo_economico": "Desarrollo económico"
+      }
+    ]
+  },
+  "enfermeria": {
+    "name": "Enfermería",
+    "documents": [
+      {
+        "enfermeria": "Enfermería"
+      },
+      {
+        "enfermeria_comunitaria": "Enfermería comunitaria"
+      },
+      {
+        "enfermeria_geriatrica": "Enfermería geriátrica"
+      },
+      {
+        "enfermeria_pediatrica": "Enfermería pediátrica"
+      },
+      {
+        "enfermeria_quirurgica": "Enfermería quirúrgica"
+      },
+      {
+        "enfermeria_obstetrica": "Enfermería obstétrica"
+      },
+      {
+        "cuidados_paliativos": "Cuidados paliativos"
+      },
+      {
+        "primeros_auxilios": "Primeros auxilios"
+      },
+      {
+        "salud_publica": "Salud pública"
+      },
+      {
+        "bioetica": "Bioética"
+      },
+      {
+        "proceso_de_atencion_de_enfermeria": "Proceso de atención de enfermería"
+      },
+      {
+        "signos_vitales": "Signos vitales"
+      },
+      {
+        "administracion_de_medicamentos": "Administración de medicamentos"
+      },
+      {
+        "control_de_infecciones": "Control de infecciones"
+      },
+      {
+        "higiene_hospitalaria": "Higiene hospitalaria"
+      },
+      {
+        "atencion_primaria_de_salud": "Atención primaria de salud"
+      },
+      {
+        "epidemiologia": "Epidemiología"
+      },
+      {
+        "seguridad_del_paciente": "Seguridad del paciente"
+      },
+      {
+        "reanimacion_cardiopulmonar": "Reanimación cardiopulmonar"
+      },
+      {
+        "promocion_de_la_salud": "Promoción de la salud"
+      }
+    ]
+  },
+  "estomatologia": {
+    "name": "Estomatología",
+    "documents": [
+      {
+        "odontologia": "Odontología"
+      },
+      {
+        "anatomia_dental": "Anatomía dental"
+      },
+      {
+        "caries_dental": "Caries dental"
+      },
+      {
+        "periodoncia": "Periodoncia"
+      },
+      {
+        "endodoncia": "Endodoncia"
+      },
+      {
+        "ortodoncia": "Ortodoncia"
+      },
+      {
+        "prostodoncia": "Prostodoncia"
+      },
+      {
+        "cirugia_oral": "Cirugía oral"
+      },
+      {
+        "odontopediatria": "Odontopediatría"
+      },
+      {
+        "implantologia_dental": "Implantología dental"
+      },
+      {
+        "higiene_bucal": "Higiene bucal"
+      },
+      {
+        "placa_bacteriana": "Placa bacteriana"
+      },
+      {
+        "enfermedad_periodontal": "Enfermedad periodontal"
+      },
+      {
+        "maloclusion": "Maloclusión"
+      },
+      {
+        "fluoruro": "Fluoruro"
+      },
+      {
+        "radiografia_dental": "Radiografía dental"
+      },
+      {
+        "anestesia_local": "Anestesia local"
+      },
+      {
+        "patologia_oral": "Patología oral"
+      },
+      {
+        "anatomia_de_la_cabeza_y_el_cuello": "Anatomía de la cabeza y el cuello"
+      },
+      {
+        "salud_bucodental": "Salud bucodental"
+      }
+    ]
+  },
+  "filosofia_y_letras": {
+    "name": "Filosofía y Letras",
+    "documents": [
+      {
+        "filosofia": "Filosofía"
+      },
+      {
+        "etica": "Ética"
+      },
+      {
+        "metafisica": "Metafísica"
+      },
+      {
+        "epistemologia": "Epistemología"
+      },
+      {
+        "logica": "Lógica"
+      },
+      {
+        "existencialismo": "Existencialismo"
+      },
+      {
+        "filosofia_antigua": "Filosofía antigua"
+      },
+      {
+        "filosofia_medieval": "Filosofía medieval"
+      },
+      {
+        "filosofia_moderna": "Filosofía moderna"
+      },
+      {
+        "filosofia_contemporanea": "Filosofía contemporánea"
+      },
+      {
+        "literatura": "Literatura"
+      },
+      {
+        "literatura_universal": "Literatura universal"
+      },
+      {
+        "literatura_mexicana": "Literatura mexicana"
+      },
+      {
+        "linguistica": "Lingüística"
+      },
+      {
+        "semiotica": "Semiótica"
+      },
+      {
+        "gramatica": "Gramática"
+      },
+      {
+        "retorica": "Retórica"
+      },
+      {
+        "hermeneutica": "Hermenéutica"
+      },
+      {
+        "mitologia_griega": "Mitología griega"
+      },
+      {
+        "historia_de_la_literatura": "Historia de la literatura"
+      }
+    ]
+  },
+  "ingenieria": {
+    "name": "Ingeniería",
+    "documents": [
+      {
+        "ingenieria": "Ingeniería"
+      },
+      {
+        "ingenieria_civil": "Ingeniería civil"
+      },
+      {
+        "ingenieria_mecanica": "Ingeniería mecánica"
+      },
+      {
+        "ingenieria_industrial": "Ingeniería industrial"
+      },
+      {
+        "ingenieria_electrica": "Ingeniería eléctrica"
+      },
+      {
+        "ingenieria_de_materiales": "Ingeniería de materiales"
+      },
+      {
+        "ingenieria_estructural": "Ingeniería estructural"
+      },
+      {
+        "mecanica_de_fluidos": "Mecánica de fluidos"
+      },
+      {
+        "resistencia_de_materiales": "Resistencia de materiales"
+      },
+      {
+        "termodinamica": "Termodinámica"
+      },
+      {
+        "diseno_asistido_por_computadora": "Diseño asistido por computadora"
+      },
+      {
+        "manufactura": "Manufactura"
+      },
+      {
+        "mecatronica": "Mecatrónica"
+      },
+      {
+        "automatizacion_industrial": "Automatización industrial"
+      },
+      {
+        "energia_renovable": "Energía renovable"
+      },
+      {
+        "energia_solar": "Energía solar"
+      },
+      {
+        "energia_eolica": "Energía eólica"
+      },
+      {
+        "control_de_calidad": "Control de calidad"
+      },
+      {
+        "investigacion_de_operaciones": "Investigación de operaciones"
+      },
+      {
+        "gestion_de_proyectos_de_ingenieria": "Gestión de proyectos de ingeniería"
+      }
+    ]
+  },
+  "ingenieria_quimica": {
+    "name": "Ingeniería Química",
+    "documents": [
+      {
+        "ingenieria_quimica": "Ingeniería química"
+      },
+      {
+        "operaciones_unitarias": "Operaciones unitarias"
+      },
+      {
+        "transferencia_de_calor": "Transferencia de calor"
+      },
+      {
+        "transferencia_de_masa": "Transferencia de masa"
+      },
+      {
+        "termodinamica_quimica": "Termodinámica química"
+      },
+      {
+        "reactores_quimicos": "Reactores químicos"
+      },
+      {
+        "ingenieria_de_procesos": "Ingeniería de procesos"
+      },
+      {
+        "destilacion": "Destilación"
+      },
+      {
+        "absorcion_quimica": "Absorción química"
+      },
+      {
+        "filtracion": "Filtración"
+      },
+      {
+        "evaporacion": "Evaporación"
+      },
+      {
+        "cristalizacion": "Cristalización"
+      },
+      {
+        "catalisis_quimica": "Catálisis química"
+      },
+      {
+        "cinetica_quimica": "Cinética química"
+      },
+      {
+        "petroquimica": "Petroquímica"
+      },
+      {
+        "ingenieria_ambiental": "Ingeniería ambiental"
+      },
+      {
+        "bioprocesos": "Bioprocesos"
+      },
+      {
+        "control_de_procesos": "Control de procesos"
+      },
+      {
+        "simulacion_de_procesos": "Simulación de procesos"
+      },
+      {
+        "diseno_de_plantas_industriales": "Diseño de plantas industriales"
+      }
+    ]
+  },
+  "lenguas": {
+    "name": "Lenguas",
+    "documents": [
+      {
+        "linguistica": "Lingüística"
+      },
+      {
+        "fonetica": "Fonética"
+      },
+      {
+        "fonologia": "Fonología"
+      },
+      {
+        "morfologia_linguistica": "Morfología lingüística"
+      },
+      {
+        "sintaxis": "Sintaxis"
+      },
+      {
+        "semantica": "Semántica"
+      },
+      {
+        "pragmatica": "Pragmática"
+      },
+      {
+        "traduccion": "Traducción"
+      },
+      {
+        "interpretacion_linguistica": "Interpretación lingüística"
+      },
+      {
+        "adquisicion_del_lenguaje": "Adquisición del lenguaje"
+      },
+      {
+        "ensenanza_de_idiomas": "Enseñanza de idiomas"
+      },
+      {
+        "bilinguismo": "Bilingüismo"
+      },
+      {
+        "multilinguismo": "Multilingüismo"
+      },
+      {
+        "sociolinguistica": "Sociolingüística"
+      },
+      {
+        "psicolinguistica": "Psicolingüística"
+      },
+      {
+        "lengua_espanola": "Lengua española"
+      },
+      {
+        "lengua_inglesa": "Lengua inglesa"
+      },
+      {
+        "lengua_francesa": "Lengua francesa"
+      },
+      {
+        "lengua_alemana": "Lengua alemana"
+      },
+      {
+        "lenguas_indigenas_de_mexico": "Lenguas indígenas de México"
+      }
+    ]
+  },
+  "medicina": {
+    "name": "Medicina",
+    "documents": [
+      {
+        "medicina": "Medicina"
+      },
+      {
+        "anatomia_humana": "Anatomía humana"
+      },
+      {
+        "fisiologia_humana": "Fisiología humana"
+      },
+      {
+        "patologia": "Patología"
+      },
+      {
+        "farmacologia": "Farmacología"
+      },
+      {
+        "inmunologia": "Inmunología"
+      },
+      {
+        "microbiologia_medica": "Microbiología médica"
+      },
+      {
+        "cardiologia": "Cardiología"
+      },
+      {
+        "neurologia": "Neurología"
+      },
+      {
+        "oncologia": "Oncología"
+      },
+      {
+        "pediatria": "Pediatría"
+      },
+      {
+        "ginecologia": "Ginecología"
+      },
+      {
+        "obstetricia": "Obstetricia"
+      },
+      {
+        "dermatologia": "Dermatología"
+      },
+      {
+        "psiquiatria": "Psiquiatría"
+      },
+      {
+        "endocrinologia": "Endocrinología"
+      },
+      {
+        "epidemiologia": "Epidemiología"
+      },
+      {
+        "medicina_interna": "Medicina interna"
+      },
+      {
+        "cirugia": "Cirugía"
+      },
+      {
+        "salud_publica": "Salud pública"
+      }
+    ]
+  },
+  "medicina_veterinaria_y_zootecnia": {
+    "name": "Medicina Veterinaria y Zootecnia",
+    "documents": [
+      {
+        "medicina_veterinaria": "Medicina veterinaria"
+      },
+      {
+        "zootecnia": "Zootecnia"
+      },
+      {
+        "anatomia_animal": "Anatomía animal"
+      },
+      {
+        "fisiologia_animal": "Fisiología animal"
+      },
+      {
+        "patologia_veterinaria": "Patología veterinaria"
+      },
+      {
+        "parasitologia_veterinaria": "Parasitología veterinaria"
+      },
+      {
+        "microbiologia_veterinaria": "Microbiología veterinaria"
+      },
+      {
+        "farmacologia_veterinaria": "Farmacología veterinaria"
+      },
+      {
+        "medicina_bovina": "Medicina bovina"
+      },
+      {
+        "medicina_equina": "Medicina equina"
+      },
+      {
+        "medicina_felina": "Medicina felina"
+      },
+      {
+        "medicina_canina": "Medicina canina"
+      },
+      {
+        "produccion_animal": "Producción animal"
+      },
+      {
+        "nutricion_animal": "Nutrición animal"
+      },
+      {
+        "bienestar_animal": "Bienestar animal"
+      },
+      {
+        "reproduccion_animal": "Reproducción animal"
+      },
+      {
+        "vacunacion_animal": "Vacunación animal"
+      },
+      {
+        "zoonosis": "Zoonosis"
+      },
+      {
+        "epidemiologia_veterinaria": "Epidemiología veterinaria"
+      },
+      {
+        "etologia_animal": "Etología animal"
+      }
+    ]
+  },
+  "psicologia": {
+    "name": "Psicología",
+    "documents": [
+      {
+        "psicologia": "Psicología"
+      },
+      {
+        "psicologia_clinica": "Psicología clínica"
+      },
+      {
+        "psicologia_social": "Psicología social"
+      },
+      {
+        "psicologia_educativa": "Psicología educativa"
+      },
+      {
+        "psicologia_cognitiva": "Psicología cognitiva"
+      },
+      {
+        "psicologia_del_desarrollo": "Psicología del desarrollo"
+      },
+      {
+        "psicologia_experimental": "Psicología experimental"
+      },
+      {
+        "psicoanalisis": "Psicoanálisis"
+      },
+      {
+        "conductismo": "Conductismo"
+      },
+      {
+        "neuropsicologia": "Neuropsicología"
+      },
+      {
+        "psicologia_organizacional": "Psicología organizacional"
+      },
+      {
+        "psicologia_humanista": "Psicología humanista"
+      },
+      {
+        "psicopatologia": "Psicopatología"
+      },
+      {
+        "inteligencia_emocional": "Inteligencia emocional"
+      },
+      {
+        "memoria": "Memoria"
+      },
+      {
+        "aprendizaje": "Aprendizaje"
+      },
+      {
+        "percepcion": "Percepción"
+      },
+      {
+        "personalidad": "Personalidad"
+      },
+      {
+        "motivacion": "Motivación"
+      },
+      {
+        "psicometria": "Psicometría"
+      }
+    ]
+  }
+}

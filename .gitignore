@@ -1,0 +1,36 @@
+# Byte-compiled / cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+
+# Variables de entorno y configuraciones locales
+.env
+.env.*
+!.env.example
+
+# Índice generado y archivos pesados / temporales de prueba
+index.json
+*_index.json
+corpus_test/
+*.log
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+

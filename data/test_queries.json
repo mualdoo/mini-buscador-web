@@ -1,0 +1,9 @@
+{
+  "queries": [
+    {
+      "id": 1,
+      "text": "Recuperación de información indexación de documentos",
+      "relevant": [1, 2, 3]
+    }
+  ]
+}
