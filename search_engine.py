@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Set
 
 import config
-from text_extraction import extract_text
+from text_extraction import extract_text_from_json
 from text_processing import normalizar, procesar, processing_fingerprint
 
 logger = logging.getLogger(__name__)
@@ -47,11 +47,17 @@ def buscar(consulta, indice, documentos=None, top_k=None):
 
 def metricas(recuperados, relevantes, k=None):
     if k is not None:
+        if k <= 0:
+            return 0.0, 0.0, 0
         recuperados = recuperados[:k]
-    recuperados_set = set(recuperados)
-    verdaderos_positivos = len(recuperados_set & relevantes)
-    precision = verdaderos_positivos / len(recuperados) if recuperados else 0.0
-    exhaustividad = verdaderos_positivos / len(relevantes) if relevantes else 0.0
+
+    recuperados_ids = {int(doc_id) for doc_id in recuperados}
+    relevantes_ids = {int(doc_id) for doc_id in relevantes}
+
+    verdaderos_positivos = len(recuperados_ids & relevantes_ids)
+    precision = verdaderos_positivos / len(recuperados_ids) if recuperados_ids else 0.0
+    exhaustividad = verdaderos_positivos / len(relevantes_ids) if relevantes_ids else 0.0
+
     return precision, exhaustividad, verdaderos_positivos
 
 
@@ -199,8 +205,8 @@ class SearchEngine:
         file_path = Path(doc["path"])
         if not file_path.is_absolute():
             file_path = (Path(config.CORPUS_PATH) / file_path).resolve()
-        content = extract_text(file_path)
-        return {"id": doc_id, "title": doc["title"], "faculty": doc["faculty"], "content": content}
+        doc_title, faculty_name, text, raw_id, _word_count = extract_text_from_json(file_path)
+        return {"id": doc_id, "title": doc["title"], "faculty": doc["faculty"], "content": text}
 
     # ---- Consultas de prueba -------------------------------------------- #
     def test_queries(self) -> List[dict]:
@@ -272,7 +278,14 @@ class SearchEngine:
 
         results = []
         for doc_id in ranking:
-            doc = self.documents[doc_id]
+            if doc_id in self.documents:
+                lookup_key = doc_id
+            else:
+                try:
+                    lookup_key = int(doc_id)
+                except (ValueError, TypeError):
+                    lookup_key = doc_id
+            doc = self.documents[lookup_key]
             results.append({"id": doc_id, "title": doc["title"], "faculty": doc["faculty"], "snippet": doc["snippet"]})
 
         relevantes = self.relevant_docs_for(query, terminos)

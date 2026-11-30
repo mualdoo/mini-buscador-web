@@ -4,549 +4,292 @@
       "id": 1,
       "text": "¿Qué es la recuperación de información y cuáles son sus principales aplicaciones?",
       "relevant": [
-        891547327,
-        2969482464,
-        3405647355,
-        648951077
+        1871895951,
+        1215220028,
+        2089196061,
+        2469261017,
+        2624081280
       ]
     },
     {
       "id": 2,
-      "text": "¿Cómo funciona la inteligencia artificial y qué técnicas utiliza para aprender de los datos?",
+      "text": "¿Cómo funciona el aprendizaje automático y qué lo diferencia del aprendizaje profundo?",
       "relevant": [
-        1910747794,
-        3466661552,
-        424134472,
-        2969482464
+        200958057,
+        1380543342,
+        2469261017,
+        4232056697,
+        551572015,
+        3121893770
       ]
     },
     {
       "id": 3,
-      "text": "¿Qué estructuras de datos existen y cómo se utilizan para organizar información en un programa?",
+      "text": "¿Qué papel juegan los microcontroladores y sensores en el internet de las cosas y la robótica?",
       "relevant": [
-        3069054170,
-        614502752,
-        2252659335
+        3592153769,
+        898070761,
+        1131922096,
+        1822937086,
+        3367804774,
+        1830906451
       ]
     },
     {
       "id": 4,
-      "text": "¿Cuáles son los principales riesgos de seguridad en las redes y los sistemas informáticos?",
+      "text": "¿Cómo se diseña una edificación con arquitectura bioclimática y sustentable?",
       "relevant": [
-        3341349609,
-        2343452644,
-        1178851852
+        3091665839,
+        2824145237,
+        3212852788,
+        911089583,
+        3632320964,
+        752240277
       ]
     },
     {
       "id": 5,
-      "text": "¿Cómo se almacenan, organizan y administran grandes cantidades de información?",
+      "text": "¿Cuáles son las características del surrealismo, el dadaísmo y el cubismo en las artes visuales?",
       "relevant": [
-        3405647355,
-        337195944,
-        2220651630,
-        3069054170
+        2894656449,
+        340546893,
+        3543244607,
+        408191714,
+        1286413603,
+        4053853586
       ]
     },
     {
       "id": 6,
-      "text": "¿Qué es el Internet de las cosas y cómo se relaciona con los microcontroladores?",
+      "text": "¿Qué elementos intervienen en la realización cinematográfica, desde el guion hasta la fotografía?",
       "relevant": [
-        1418629470,
-        2411968225,
-        470919893,
-        2091298232
+        2390736399,
+        1794563,
+        1474834177,
+        1154596652,
+        4177307271,
+        3411946982
       ]
     },
     {
       "id": 7,
-      "text": "¿Cómo funcionan los circuitos electrónicos y cuáles son sus componentes principales?",
+      "text": "¿Cómo promueven la sostenibilidad agrícola la agroecología, la permacultura y la rotación de cultivos?",
       "relevant": [
-        3529867954,
-        3636626905,
-        4187655293,
-        3030474144,
-        127281297
+        2478154563,
+        2208303099,
+        773845638,
+        1698114692,
+        2848833348,
+        1719908784
       ]
     },
     {
       "id": 8,
-      "text": "¿Qué aplicaciones tiene la robótica en la industria y en la vida cotidiana?",
+      "text": "¿Cuál es la relación entre genética, biología molecular y evolución biológica?",
       "relevant": [
-        785142371,
-        429936848,
-        1769053290,
-        1792298702
+        2493561551,
+        3020817214,
+        678725025,
+        3946555907,
+        2801622374
       ]
     },
     {
       "id": 9,
-      "text": "¿Cuáles son las diferencias entre la mecánica clásica y la mecánica cuántica?",
+      "text": "¿Cómo influyen las redes sociales y el periodismo digital en la opinión pública y la comunicación política?",
       "relevant": [
-        3640379544,
-        3781147845,
-        2705928246
+        3005429185,
+        1925320186,
+        3736459636,
+        2528384436,
+        2179860763,
+        3542515970
       ]
     },
     {
       "id": 10,
-      "text": "¿Cómo se utilizan las matemáticas para analizar fenómenos aleatorios y predecir resultados?",
+      "text": "¿Qué principios rigen la mecánica clásica, la termodinámica y el electromagnetismo en física?",
       "relevant": [
-        3936826778,
-        623030990,
-        3948634319
+        2487302440,
+        404473463,
+        789267840,
+        694649434,
+        2428057435
       ]
     },
     {
       "id": 11,
-      "text": "¿Qué es la biodiversidad y por qué es importante conservar los ecosistemas?",
+      "text": "¿Cómo se analiza el poder político, la democracia y los derechos humanos desde las ciencias sociales?",
       "relevant": [
-        657088715,
-        1778430424,
-        10800222,
-        1137928350
+        3498255439,
+        3480637264,
+        886889209,
+        1412451094,
+        4268445608,
+        3576149636
       ]
     },
     {
       "id": 12,
-      "text": "¿Cómo funciona la transmisión de información genética de una generación a otra?",
+      "text": "¿Qué estudia la química orgánica y la cinética química en las reacciones y compuestos?",
       "relevant": [
-        2423544531,
-        2982408256,
-        505775682,
-        4170829541
+        3479616372,
+        3360922666,
+        1532058878,
+        3951031655,
+        926480136
       ]
     },
     {
       "id": 13,
-      "text": "¿Qué es la fotosíntesis y cómo permite a las plantas producir su alimento?",
+      "text": "¿Para qué sirven los estados financieros, la auditoría y el control interno en una empresa?",
       "relevant": [
-        710795658,
-        344800063,
-        3676997202
+        2021429350,
+        687493716,
+        1457200421,
+        34628430,
+        2564656016,
+        1701793599
       ]
     },
     {
       "id": 14,
-      "text": "¿Cuáles son las técnicas agrícolas que permiten producir alimentos de manera sostenible?",
+      "text": "¿Cómo se aplican la fisiología del ejercicio, la biomecánica y la nutrición deportiva en el rendimiento?",
       "relevant": [
-        3518452462,
-        3592389726,
-        2111715442,
-        548665239
+        4014675579,
+        1506129123,
+        2243704482,
+        2387381433,
+        1061305104
       ]
     },
     {
       "id": 15,
-      "text": "¿Cómo se pueden controlar las plagas agrícolas sin depender exclusivamente de pesticidas químicos?",
+      "text": "¿Cuál es la diferencia entre el derecho constitucional, el derecho penal y el derecho mercantil?",
       "relevant": [
-        34254570,
-        3592389726,
-        3518452462
+        249235517,
+        1725245847,
+        1581385054,
+        2741650483,
+        1334197899,
+        3545470776
       ]
     },
     {
       "id": 16,
-      "text": "¿Qué factores influyen en la fertilidad del suelo y en el crecimiento de los cultivos?",
+      "text": "¿Cómo afectan la política monetaria, la inflación y los bancos centrales a la macroeconomía?",
       "relevant": [
-        2300089140,
-        84198427,
-        3672924185,
-        3665941030
+        1792944560,
+        1639047279,
+        2784283419,
+        3793140266,
+        3475412074,
+        888566684
       ]
     },
     {
       "id": 17,
-      "text": "¿Cómo se producen los medicamentos y qué papel desempeña la química orgánica en su desarrollo?",
+      "text": "¿En qué consisten el proceso enfermero, la atención primaria y la prevención de infecciones nosocomiales?",
       "relevant": [
-        2916657881,
-        75456909,
-        2070457098,
-        1444842201
+        2128248679,
+        2048384182,
+        933444808,
+        2946099554,
+        3179896743,
+        1729858622
       ]
     },
     {
       "id": 18,
-      "text": "¿Qué diferencia existe entre los ácidos y las bases y cómo se mide su acidez?",
+      "text": "¿Cuáles son las causas y tratamientos de la caries, la enfermedad periodontal y la mala oclusión?",
       "relevant": [
-        484007159,
-        75456909,
-        4264085882
+        601697791,
+        2956845474,
+        605981248,
+        3845811544,
+        38123958,
+        1832913293
       ]
     },
     {
       "id": 19,
-      "text": "¿Cómo se utilizan los polímeros en la fabricación de materiales y productos industriales?",
+      "text": "¿Qué abordan la epistemología, la ética, la lógica y la metafísica dentro de la filosofía?",
       "relevant": [
-        3396972639,
-        2101056203,
-        3494376960,
-        529867712
+        3021192555,
+        169785723,
+        2075926515,
+        3675519970,
+        2242582659
       ]
     },
     {
       "id": 20,
-      "text": "¿Qué procesos químicos se utilizan para separar y purificar sustancias en la industria?",
+      "text": "¿Cómo se relacionan la ingeniería civil, la ingeniería estructural y la resistencia de materiales?",
       "relevant": [
-        1911710177,
-        479654918,
-        1433703055,
-        3277729452
+        1415237807,
+        2338632465,
+        1729796064,
+        2159820657,
+        4249954461
       ]
     },
     {
       "id": 21,
-      "text": "¿Cómo se puede reducir el impacto ambiental de los procesos industriales?",
+      "text": "¿Qué procesos de separación y transporte se estudian en la ingeniería química, como destilación y transferencia de calor?",
       "relevant": [
-        1241029030,
-        4107339883,
-        1296705611,
-        3518452462
+        1439480891,
+        345147733,
+        1451376354,
+        1935546705,
+        3351713958,
+        1024020539
       ]
     },
     {
       "id": 22,
-      "text": "¿Qué enfermedades afectan al corazón y cómo se diagnostican?",
+      "text": "¿Qué áreas analizan fonética, fonología, sintaxis, semántica y pragmática en el estudio del lenguaje?",
       "relevant": [
-        363894160,
-        578613632,
-        290694823,
-        3811337348
+        1249303828,
+        2060533372,
+        4096447675,
+        1943060074,
+        2750967737,
+        2231003220
       ]
     },
     {
       "id": 23,
-      "text": "¿Cómo funciona el sistema inmunológico para proteger al organismo de infecciones?",
+      "text": "¿Cómo se vinculan la inmunología, la farmacología, la epidemiología y la medicina interna?",
       "relevant": [
-        14357506,
-        3185170944,
-        2933748909,
-        2328655224
+        987806383,
+        442651267,
+        3899556575,
+        827183641,
+        1838357693
       ]
     },
     {
       "id": 24,
-      "text": "¿Cuáles son las principales medidas para prevenir enfermedades infecciosas en hospitales?",
+      "text": "¿Qué enfermedades infecciosas, zoonosis y medidas de profilaxis se atienden en medicina veterinaria?",
       "relevant": [
-        3048673082,
-        200170878,
-        3092235276,
-        3185170944
+        4278647648,
+        4147249770,
+        1461247629,
+        721973988,
+        226028762,
+        2790275745
       ]
     },
     {
       "id": 25,
-      "text": "¿Qué cuidados necesitan los pacientes adultos mayores durante su atención médica?",
+      "text": "¿Cómo abordan la conducta humana la psicología cognitiva, el conductismo, el psicoanálisis y la neuropsicología?",
       "relevant": [
-        4048934064,
-        2434826912,
-        1014035916,
-        3811337348
-      ]
-    },
-    {
-      "id": 26,
-      "text": "¿Cómo se realiza una reanimación cardiopulmonar y cuándo debe aplicarse?",
-      "relevant": [
-        2715932221,
-        3883082707,
-        2622350323
-      ]
-    },
-    {
-      "id": 27,
-      "text": "¿Qué causa las caries dentales y cómo pueden prevenirse?",
-      "relevant": [
-        2628151897,
-        193158014,
-        586618033,
-        1072748077
-      ]
-    },
-    {
-      "id": 28,
-      "text": "¿Qué tratamientos existen para corregir los problemas de alineación de los dientes?",
-      "relevant": [
-        2220755885,
-        3382694253,
-        2920312771
-      ]
-    },
-    {
-      "id": 29,
-      "text": "¿Qué es el bienestar animal y cómo se garantiza en la producción ganadera?",
-      "relevant": [
-        496928018,
-        521804492,
-        3354863977,
-        1898408826
-      ]
-    },
-    {
-      "id": 30,
-      "text": "¿Qué enfermedades pueden transmitirse de los animales a los seres humanos?",
-      "relevant": [
-        120929578,
-        3933764488,
-        619159502,
-        2933748909
-      ]
-    },
-    {
-      "id": 31,
-      "text": "¿Cómo influye la alimentación en el rendimiento de los deportistas?",
-      "relevant": [
-        4266547539,
-        1587529791,
-        2093232596,
-        32781742
-      ]
-    },
-    {
-      "id": 32,
-      "text": "¿Qué lesiones son frecuentes durante la práctica deportiva y cómo se pueden prevenir?",
-      "relevant": [
-        2263189489,
-        490564606,
-        1461707322,
-        3937202073
-      ]
-    },
-    {
-      "id": 33,
-      "text": "¿Cómo influye la actividad física en la salud física y mental de las personas?",
-      "relevant": [
-        2197839805,
-        1572047725,
-        2093232596,
-        2179062490
-      ]
-    },
-    {
-      "id": 34,
-      "text": "¿Cuáles son las principales teorías psicológicas que explican el comportamiento humano?",
-      "relevant": [
-        2448192876,
-        841872799,
-        2723765359,
-        2877625788,
-        166941469
-      ]
-    },
-    {
-      "id": 35,
-      "text": "¿Cómo se desarrolla la memoria y qué factores afectan el aprendizaje?",
-      "relevant": [
-        1487562010,
-        2337143866,
-        2723765359,
-        1442417715
-      ]
-    },
-    {
-      "id": 36,
-      "text": "¿Qué es la inteligencia emocional y cómo influye en las relaciones interpersonales?",
-      "relevant": [
-        653344979,
-        233812840,
-        166941469,
-        585555873
-      ]
-    },
-    {
-      "id": 37,
-      "text": "¿Cómo influye la comunicación en la formación de la opinión pública?",
-      "relevant": [
-        615681351,
-        2356826979,
-        1524095506,
-        1850167006
-      ]
-    },
-    {
-      "id": 38,
-      "text": "¿Qué papel desempeñan las redes sociales en la comunicación de las empresas?",
-      "relevant": [
-        506455179,
-        3541838229,
-        2885868222,
-        664584922
-      ]
-    },
-    {
-      "id": 39,
-      "text": "¿Cuáles son las diferencias entre la democracia y otros sistemas políticos?",
-      "relevant": [
-        892838459,
-        3362245728,
-        1687063104,
-        2558196400
-      ]
-    },
-    {
-      "id": 40,
-      "text": "¿Cómo influyen los movimientos sociales en los cambios políticos y culturales?",
-      "relevant": [
-        4278422810,
-        3122057007,
-        1408244824,
-        2453853264
-      ]
-    },
-    {
-      "id": 41,
-      "text": "¿Qué derechos protegen a las personas frente a los abusos del poder del Estado?",
-      "relevant": [
-        1644056959,
-        893975499,
-        557048149,
-        831833415
-      ]
-    },
-    {
-      "id": 42,
-      "text": "¿Cuáles son las diferencias entre el derecho civil y el derecho penal?",
-      "relevant": [
-        258855556,
-        3088578734,
-        1940491041,
-        1798948351
-      ]
-    },
-    {
-      "id": 43,
-      "text": "¿Cómo afectan la inflación y el desempleo al crecimiento económico de un país?",
-      "relevant": [
-        3020730164,
-        113228051,
-        294701453,
-        1971494583,
-        3401413321
-      ]
-    },
-    {
-      "id": 44,
-      "text": "¿Cómo funciona la oferta y la demanda en la determinación de los precios de mercado?",
-      "relevant": [
-        1398838930,
-        396148595,
-        3968675634,
-        3019982373
-      ]
-    },
-    {
-      "id": 45,
-      "text": "¿Qué herramientas utilizan las empresas para administrar sus recursos financieros?",
-      "relevant": [
-        2473838482,
-        3110803391,
-        2277455959,
-        75223576,
-        1583211152
-      ]
-    },
-    {
-      "id": 46,
-      "text": "¿Cuál es la importancia de las auditorías y los controles internos en una organización?",
-      "relevant": [
-        2569508031,
-        1440109623,
-        3132925582,
-        1486121868
-      ]
-    },
-    {
-      "id": 47,
-      "text": "¿Cómo pueden las empresas mejorar su productividad mediante la planeación estratégica?",
-      "relevant": [
-        2383419693,
-        834076600,
-        469754939,
-        1167175409,
-        2876551504
-      ]
-    },
-    {
-      "id": 48,
-      "text": "¿Qué importancia tiene la logística en el transporte y distribución de productos?",
-      "relevant": [
-        1706063863,
-        2021028328,
-        1052209189,
-        469754939
-      ]
-    },
-    {
-      "id": 49,
-      "text": "¿Cómo influye la arquitectura sostenible en el diseño de edificios que aprovechan los recursos naturales?",
-      "relevant": [
-        905213028,
-        1930488670,
-        1296705611,
-        3604332496
-      ]
-    },
-    {
-      "id": 50,
-      "text": "¿Cuáles son las características principales de la arquitectura gótica y renacentista?",
-      "relevant": [
-        3756656626,
-        846456875,
-        471133431,
-        1117878367
-      ]
-    },
-    {
-      "id": 51,
-      "text": "¿Cómo han evolucionado las expresiones artísticas desde el impresionismo hasta el arte contemporáneo?",
-      "relevant": [
-        1272523199,
-        135893076,
-        2091580887,
-        1171786408,
-        1562632490
-      ]
-    },
-    {
-      "id": 52,
-      "text": "¿Qué técnicas se utilizan en la fotografía y cómo influyen en la composición de una imagen?",
-      "relevant": [
-        4136749268,
-        454749392,
-        2871846845,
-        3921368892
-      ]
-    },
-    {
-      "id": 53,
-      "text": "¿Cómo se desarrolla una producción cinematográfica desde la escritura del guion hasta la edición final?",
-      "relevant": [
-        20464769,
-        3482943751,
-        1053746148,
-        1948289254,
-        2871846845
-      ]
-    },
-    {
-      "id": 54,
-      "text": "¿Cómo se relacionan la filosofía, la ética y la toma de decisiones en la sociedad?",
-      "relevant": [
-        457335426,
-        2224760561,
-        3251167945,
-        1687063104
-      ]
-    },
-    {
-      "id": 55,
-      "text": "¿Cuáles son las principales diferencias entre la lingüística, la fonética y la fonología?",
-      "relevant": [
-        3094919584,
-        1662881535,
-        3731279469,
-        603193388,
-        442748304
+        3679223537,
+        2422264442,
+        1307933974,
+        3264676933,
+        3628716458,
+        37106033
       ]
     }
   ]

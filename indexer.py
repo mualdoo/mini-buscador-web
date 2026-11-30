@@ -1,30 +1,31 @@
 """
 Script independiente de indexación. NO se ejecuta desde la aplicación web.
 
-Recorre una carpeta raíz con una subcarpeta por facultad, extrae el texto de cada
-archivo, construye un índice invertido y guarda índice + documentos en un JSON local.
+Recorre recursivamente una carpeta raíz con archivos JSON (id, title, faculty,
+content, word_count), construye un índice invertido y guarda índice +
+documentos en un JSON local.
 
 Uso:
     python indexer.py corpus
-    python indexer.py corpus --output data/index.json --ext .txt
+    python indexer.py corpus --output data/index.json --ext .json
     python indexer.py corpus --list-ids
 
 Estructura esperada:
     corpus/
-    ├── Facultad_A/
-    │   ├── documento1.txt
-    │   └── documento2.txt
-    └── Facultad_B/
-        └── ...
+    ├── subcarpeta_a/
+    │   └── doc1.json
+    ├── subcarpeta_b/
+    │   └── doc2.json
+    └── ...
+
+Cada archivo tiene la forma:
+    {"id": 1234567890, "title": "...", "faculty": "...", "content": "...", "word_count": 150}
 
 Notas:
-- La facultad (nombre de la subcarpeta) se guarda solo como metadato; no interviene
-  en la búsqueda ni en la relevancia.
-- Los IDs son enteros asignados en orden alfabético de ruta relativa. Si agregas,
-  quitas o renombras archivos y reindexas, los IDs pueden cambiar: revisa entonces
-  los IDs de `test_queries.json` (usa --list-ids para ver la correspondencia).
-- El título de cada documento es el nombre del archivo (sin extensión), con guiones y
-  guiones bajos convertidos en espacios. Se define en `build_title`.
+- El ID del documento proviene del campo entero "id" dentro de cada JSON.
+- La facultad se guarda solo como metadato; no interviene en la búsqueda ni en la
+  relevancia.
+- "word_count" se lee y valida en la extracción, pero no se guarda en el índice.
 """
 
 import argparse
@@ -34,20 +35,11 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
-import zlib
+from typing import Dict, List, Tuple
 
 import config
-from text_extraction import extract_text
+from text_extraction import extract_text_from_json
 from text_processing import crear_indice_invertido, processing_fingerprint
-
-
-def generate_document_id(faculty_format: str, document_format: str) -> str:
-    """Genera un ID único y determinista a partir de la facultad y el documento."""
-
-    identifier = f"{faculty_format}:{document_format}"
-
-    return zlib.crc32(identifier.encode("utf-8"))
 
 
 def format_size(num_bytes: int) -> str:
@@ -57,72 +49,6 @@ def format_size(num_bytes: int) -> str:
             return f"{int(size)} {unit}" if unit == "B" else f"{size:.2f} {unit}"
         size /= 1024
     return f"{num_bytes} B"
-
-
-def build_title(file_path: Path) -> str:
-    """Título del documento a partir del nombre del archivo."""
-    return file_path.stem.replace("_", " ").replace("-", " ").strip() or file_path.stem
-
-
-def load_search_dict() -> Optional[dict]:
-    """Carga el diccionario de metadatos desde BUSQUEDA_DICT_PATH si existe."""
-    dict_path = getattr(config, "BUSQUEDA_DICT_PATH", None)
-    if not dict_path:
-        return None
-
-    path = Path(dict_path).expanduser().resolve()
-    if not path.is_file():
-        print(
-            f"Aviso: no se encontró el archivo de metadatos en {path}; se usará el fallback de carpeta/archivo.",
-            file=sys.stderr,
-        )
-        return None
-
-    try:
-        with open(path, "r", encoding="utf-8") as handle:
-            data = json.load(handle)
-        if isinstance(data, dict):
-            return data
-        print(f"Aviso: el contenido de {path} no es un objeto JSON válido; se usará el fallback.", file=sys.stderr)
-    except Exception as error:  # noqa: BLE001 - cualquier fallo de lectura del diccionario cae al fallback
-        print(f"Aviso: no se pudo leer {path} ({error}); se usará el fallback.", file=sys.stderr)
-
-    return None
-
-
-def resolve_metadata(faculty_folder: str, file_path: Path, search_dict: Optional[dict]) -> Tuple[str, str, str]:
-    """Devuelve (doc_id, faculty_name, title) usando el JSON de metadatos o el fallback de ruta."""
-    doc_stem = file_path.stem
-    fallback_id = generate_document_id(faculty_folder, doc_stem)
-    default_title = build_title(file_path)
-
-    if not search_dict:
-        return fallback_id, faculty_folder, default_title
-
-    faculty_entry = search_dict.get(faculty_folder)
-    if not isinstance(faculty_entry, dict):
-        return fallback_id, faculty_folder, default_title
-
-    faculty_name = faculty_entry.get("faculty")
-    resolved_faculty = faculty_name if isinstance(faculty_name, str) and faculty_name.strip() else faculty_folder
-
-    documents_list = faculty_entry.get("documents")
-    if isinstance(documents_list, list):
-        for item in documents_list:
-            if not isinstance(item, dict):
-                continue
-            for entry_id, entry_data in item.items():
-                if not isinstance(entry_data, dict):
-                    continue
-                if entry_data.get("file_name") == doc_stem:
-                    resolved_id = entry_id if isinstance(entry_id, str) and entry_id.strip() else fallback_id
-                    entry_title = entry_data.get("title")
-                    resolved_title = (
-                        entry_title if isinstance(entry_title, str) and entry_title.strip() else default_title
-                    )
-                    return resolved_id, resolved_faculty, resolved_title
-
-    return fallback_id, resolved_faculty, default_title
 
 
 def build_snippet(text: str) -> str:
@@ -135,37 +61,22 @@ def build_snippet(text: str) -> str:
     return text[:snippet_length]
 
 
-def discover_files(root: Path, extensions: Tuple[str, ...]) -> Tuple[List[Tuple[str, Path]], List[str]]:
-    """
-    Devuelve ([(facultad, ruta), ...] ordenado, [facultades]).
-    Cada subcarpeta de primer nivel es una facultad; se recorre recursivamente.
-    """
-    faculty_dirs = sorted(
-        (p for p in root.iterdir() if p.is_dir() and not p.name.startswith(".")), key=lambda p: p.name.casefold()
-    )
+def discover_files(root: Path, extensions: Tuple[str, ...]) -> List[Path]:
+    """Devuelve la lista ordenada de archivos en la carpeta raíz y sus subcarpetas."""
 
     def wanted(path: Path) -> bool:
-        if path.name.startswith("."):
+        if any(part.startswith(".") for part in path.relative_to(root).parts):
             return False
         return "*" in extensions or path.suffix.lower() in extensions
 
-    found: List[Tuple[str, Path]] = []
-    for faculty_dir in faculty_dirs:
-        for path in faculty_dir.rglob("*"):
-            if path.is_file() and wanted(path):
-                found.append((faculty_dir.name, path))
-
-    def sort_key(item: Tuple[str, Path]):
-        relative = item[1].relative_to(root).as_posix()
-        return (relative.casefold(), relative)
-
-    found.sort(key=sort_key)
-    return found, [d.name for d in faculty_dirs]
+    found = [p for p in root.rglob("*") if p.is_file() and wanted(p)]
+    found.sort(key=lambda p: (p.relative_to(root).as_posix().casefold(), p.name))
+    return found
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Indexa una carpeta de documentos (una subcarpeta por facultad).")
-    parser.add_argument("root", type=Path, help="Carpeta raíz con las subcarpetas de facultades.")
+    parser = argparse.ArgumentParser(description="Indexa recursivamente una carpeta de documentos JSON.")
+    parser.add_argument("root", type=Path, help="Carpeta raíz con los archivos JSON.")
     parser.add_argument(
         "--output",
         type=Path,
@@ -175,7 +86,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--ext",
         default=",".join(config.DEFAULT_EXTENSIONS),
-        help='Extensiones a indexar separadas por coma, p. ej. ".txt,.md". Usa "*" para todas.',
+        help='Extensiones a indexar separadas por coma, p. ej. ".json". Usa "*" para todas.',
     )
     parser.add_argument(
         "--list-ids", action="store_true", help="Al terminar, imprime la correspondencia ID -> archivo."
@@ -199,36 +110,35 @@ def main() -> int:
 
     started = time.perf_counter()
     print(f"Carpeta raíz: {root}")
-    print("Buscando archivos...")
+    print("Buscando archivos recursivamente...")
 
-    files, faculties = discover_files(root, extensions)
+    files = discover_files(root, extensions)
     if not files:
         print(f"Error: no se encontraron archivos con extensión {', '.join(extensions)}.", file=sys.stderr)
         return 1
-    if len(faculties) != config.EXPECTED_FACULTIES:
-        print(
-            f"Aviso: se encontraron {len(faculties)} carpetas de facultad "
-            f"(se esperaban {config.EXPECTED_FACULTIES})."
-        )
     print(f"Archivos encontrados: {len(files)}. Extrayendo texto e indexando...")
 
-    search_dict = load_search_dict()
-
     # --- Extracción ------------------------------------------------------- #
-    # El ID sale de la posición en la lista ordenada, de modo que un archivo ilegible
-    # no desplaza los IDs de los demás.
+    # El ID proviene del campo entero "id" dentro de cada JSON.
     documents: Dict[str, dict] = {}
     extracted_texts: Dict[str, str] = {}
     skipped: List[str] = []
-    for _, (faculty, path) in enumerate(files, start=1):
+    for path in files:
         relative = path.relative_to(root).as_posix()
         try:
-            text = extract_text(path)
+            doc_title, faculty_name, text, raw_id, _word_count = extract_text_from_json(path)
         except Exception as error:  # noqa: BLE001 - cualquier fallo de lectura omite el archivo
             skipped.append(relative)
             print(f"  Aviso: se omitió {relative} ({error})", file=sys.stderr)
             continue
-        doc_id, faculty_name, doc_title = resolve_metadata(faculty, path, search_dict)
+
+        doc_id = str(raw_id)
+        if doc_id in documents:
+            print(
+                f"  Aviso: ID duplicado {doc_id} en {relative} (ya registrado desde {documents[doc_id]['path']}); se sobrescribe.",
+                file=sys.stderr,
+            )
+
         extracted_texts[doc_id] = text
         documents[doc_id] = {
             "title": doc_title,
@@ -240,6 +150,10 @@ def main() -> int:
     if not documents:
         print("Error: no se pudo leer ningún documento.", file=sys.stderr)
         return 1
+
+    faculties = {doc["faculty"] for doc in documents.values()}
+    if len(faculties) != config.EXPECTED_FACULTIES:
+        print(f"Aviso: se encontraron {len(faculties)} facultades (se esperaban {config.EXPECTED_FACULTIES}).")
 
     # --- Índice invertido (normalización + stopwords + stemming) ---------- #
     inverted = crear_indice_invertido(extracted_texts)

@@ -1,0 +1,66 @@
+Arquitectura | Diseño arquitectónico | 932
+Arquitectura | Restauración arquitectónica | 191
+Artes | Instalación (arte) | 578
+Ciencias Agrícolas y Pecuarias | Avicultura | 428
+Ciencias Agrícolas y Pecuarias | Edafología | 595
+Ciencias Agrícolas y Pecuarias | Maíz transgénico | 734
+Ciencias Agrícolas y Pecuarias | Rotación de cultivos | 289
+Ciencias Agrícolas y Pecuarias | Trigo candeal | 513
+Ciencias Agrícolas y Pecuarias | Zootecnia | 661
+Ciencias de la Comunicación | Comunicación audiovisual | 907
+Ciencias de la Comunicación | Semana Mundial de la Alfabetización Mediática e Informacional | 294
+Ciencias de la Electrónica | Electrónica analógica | 668
+Ciencias de la Electrónica | Electrónica digital | 597
+Ciencias de la Electrónica | Procesamiento digital de señales | 792
+Ciencias de la Electrónica | Señal eléctrica | 547
+Ciencias Políticas y Sociales | Poder político | 535
+Ciencias Químicas | Química industrial | 565
+Ciencias Químicas | Termoquímica | 474
+Contaduría Pública | Balance general | 673
+Contaduría Pública | Control interno | 701
+Contaduría Pública | Deontología (profesional) | 843
+Contaduría Pública | Estados financieros | 847
+Contaduría Pública | Impuesto al valor agregado | 757
+Cultura Física | Condición física | 292
+Cultura Física | Entrenamiento | 87
+Cultura Física | Lesiones deportivas | 274
+Derecho | Código penal | 745
+Economía | Economía internacional | 752
+Enfermería | Comité de higiene hospitalaria | 173
+Enfermería | Enfermería familiar y comunitaria | 380
+Enfermería | Enfermería geriátrica | 545
+Enfermería | Enfermería pediátrica | 906
+Enfermería | Signos vitales | 579
+Estomatología | Anestesia local | 633
+Estomatología | Esmalte dental | 602
+Estomatología | Higiene bucodental | 995
+Estomatología | Implantología dental | 379
+Estomatología | Patología bucal | 431
+Estomatología | Periodoncia | 532
+Estomatología | Prostodoncia | 370
+Ingeniería | Ingeniería de materiales | 802
+Ingeniería Química | Bioproceso | 485
+Ingeniería Química | Ingeniería ambiental | 743
+Ingeniería Química | Ingeniería de procesos | 930
+Ingeniería Química | Instrumentación y control de procesos | 247
+Ingeniería Química | Simulación de procesos | 949
+Ingeniería Química | Transferencia de masa | 765
+Lenguas | Multilingüismo | 14
+Lenguas | Semántica | 932
+Medicina | Endocrinología | 742
+Medicina | Ginecología | 572
+Medicina | Medicina interna | 875
+Medicina | Obstetricia | 94
+Medicina Veterinaria y Zootecnia | Anatomía animal | 431
+Medicina Veterinaria y Zootecnia | Fiebre aftosa | 36
+Medicina Veterinaria y Zootecnia | Fisiología animal | 548
+Medicina Veterinaria y Zootecnia | Leishmaniasis canina | 806
+Medicina Veterinaria y Zootecnia | Nutrición animal | 571
+Medicina Veterinaria y Zootecnia | Profilaxis | 57
+Medicina Veterinaria y Zootecnia | Protozoología | 105
+Medicina Veterinaria y Zootecnia | Síndrome de cauda equina | 462
+Medicina Veterinaria y Zootecnia | Virus de la viruela bovina | 597
+Medicina Veterinaria y Zootecnia | Zoonosis | 272
+Medicina Veterinaria y Zootecnia | Zootecnia | 661
+Psicología | Memoria | 570
+Psicología | Psicología experimental | 828
