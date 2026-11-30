@@ -16,7 +16,7 @@ from typing import Dict, List, Optional, Set
 
 import config
 from text_extraction import extract_text_from_json
-from text_processing import normalizar, procesar, processing_fingerprint
+from factory import procesador
 
 logger = logging.getLogger(__name__)
 
@@ -34,7 +34,7 @@ def buscar(consulta, indice, documentos=None, top_k=None):
 
     `documentos` no se usa (igual que en la práctica); se conserva en la firma.
     """
-    terminos = procesar(consulta)
+    terminos = procesador.procesar(consulta)
     puntuaciones = Counter()
     for termino in terminos:
         for doc_id in indice.get(termino, set()):
@@ -181,7 +181,7 @@ class SearchEngine:
             documents = {int(doc_id): doc for doc_id, doc in data["documents"].items()}
             index = {term: set(ids) for term, ids in data["inverted_index"].items()}
 
-            if data.get("text_processing") != processing_fingerprint():
+            if data.get("text_processing") != procesador.processing_fingerprint():
                 logger.warning(
                     "El índice se creó con otra configuración de stopwords/sufijos. "
                     "Vuelve a ejecutar indexer.py para evitar resultados inconsistentes."
@@ -240,9 +240,9 @@ class SearchEngine:
 
     def find_test_query(self, query: str) -> Optional[dict]:
         """Busca la consulta en el catálogo (sin distinguir mayúsculas, acentos ni espacios extra)."""
-        key = normalizar(query)
+        key = procesador.normalizar(query)
         for candidate in self.test_queries():
-            if normalizar(candidate["text"]) == key:
+            if procesador.normalizar(candidate["text"]) == key:
                 return candidate
         return None
 

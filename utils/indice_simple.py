@@ -24,13 +24,14 @@ def procesar_carpeta(carpeta: Path) -> None:
             print(f"Formato inesperado en {archivo}: se esperaba un objeto JSON")
             continue
 
+        id = str(data.get("id", "-")).strip()
         faculty = str(data.get("faculty", "N/A")).strip()
         title = str(data.get("title", "Sin título")).strip()
         word_count = str(data.get("word_count", "-")).strip()
         # if int(word_count) >= 300:
         #     continue
 
-        print(f"{title}")
+        print(f"{id} | {faculty} | {title}")
 
 
 if __name__ == "__main__":

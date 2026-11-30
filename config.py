@@ -13,7 +13,8 @@ BASE_DIR = Path(__file__).resolve().parent
 
 # Archivos locales
 CORPUS_PATH = Path(os.environ.get("CORPUS_PATH", BASE_DIR / "corpus"))
-INDEX_PATH = Path(os.environ.get("BUSQUEDA_INDEX_PATH", BASE_DIR / "data" / "index.json"))
+# INDEX_PATH = Path(os.environ.get("BUSQUEDA_INDEX_PATH", BASE_DIR / "data" / "index.json"))
+INDEX_PATH = Path(os.environ.get("BUSQUEDA_INDEX_PATH", BASE_DIR / "data" / "opt_index.json"))
 TEST_QUERIES_PATH = Path(os.environ.get("BUSQUEDA_TEST_QUERIES_PATH", BASE_DIR / "data" / "test_queries.json"))
 
 # Indexación
@@ -30,4 +31,4 @@ SNIPPET_LENGTH = 300  # caracteres de la vista previa (el CSS la recorta a 2 ren
 
 # Consultas libres: True = se usa la heurística `free_query_relevant_docs` para
 # calcular métricas; False = las consultas libres devuelven has_metrics = false.
-ENABLE_FREE_QUERY_HEURISTIC = True
+ENABLE_FREE_QUERY_HEURISTIC = False

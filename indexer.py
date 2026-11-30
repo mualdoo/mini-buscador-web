@@ -39,7 +39,7 @@ from typing import Dict, List, Tuple
 
 import config
 from text_extraction import extract_text_from_json
-from text_processing import crear_indice_invertido, processing_fingerprint
+from factory import procesador
 
 
 def format_size(num_bytes: int) -> str:
@@ -156,13 +156,13 @@ def main() -> int:
         print(f"Aviso: se encontraron {len(faculties)} facultades (se esperaban {config.EXPECTED_FACULTIES}).")
 
     # --- Índice invertido (normalización + stopwords + stemming) ---------- #
-    inverted = crear_indice_invertido(extracted_texts)
+    inverted = procesador.crear_indice_invertido(extracted_texts)
 
     payload = {
         "version": config.INDEX_FORMAT_VERSION,
         "created_at": datetime.now().isoformat(timespec="seconds"),
         "root": str(root),
-        "text_processing": processing_fingerprint(),
+        "text_processing": procesador.processing_fingerprint(),
         "documents": documents,
         "inverted_index": {term: sorted(ids) for term, ids in sorted(inverted.items())},
     }
