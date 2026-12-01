@@ -219,7 +219,7 @@ class SearchEngine:
         file_path = Path(doc["path"])
         if not file_path.is_absolute():
             file_path = (Path(config.CORPUS_PATH) / file_path).resolve()
-        doc_title, faculty_name, text, raw_id, _word_count = extract_text_from_json(file_path)
+        doc_title, faculty_name, text, raw_id, _word_count, _links = extract_text_from_json(file_path)
         return {"id": doc_id, "title": doc["title"], "faculty": doc["faculty"], "content": text}
 
     # ---- Consultas de prueba -------------------------------------------- #

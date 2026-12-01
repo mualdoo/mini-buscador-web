@@ -37,6 +37,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Tuple
 from collections import Counter
+import networkx as nx
 
 
 import config
@@ -76,6 +77,58 @@ def discover_files(root: Path, extensions: Tuple[str, ...]) -> List[Path]:
     return found
 
 
+def compute_pagerank(graph_path: Path, doc_ids: List[int]) -> dict:
+    """PageRank sobre data/graphs.json, restringido a los documentos del corpus."""
+    if not graph_path.is_file():
+        raise FileNotFoundError(f"No existe el grafo: {graph_path}")
+    with open(graph_path, "r", encoding="utf-8-sig") as handle:
+        raw_graph = json.load(handle)
+
+    corpus = set(doc_ids)
+    graph = nx.DiGraph()
+    discarded = 0
+    for src, targets in raw_graph.items():
+        src = int(src)
+        if src not in corpus:
+            discarded += len(targets)
+            continue
+        for dst in targets:
+            if int(dst) in corpus:
+                graph.add_edge(src, int(dst))
+            else:
+                discarded += 1
+    if discarded:
+        print(f"  Aviso: {discarded} enlaces descartados por apuntar a IDs fuera del corpus.", file=sys.stderr)
+
+    raw = (
+        nx.pagerank(graph, alpha=config.PAGERANK_ALPHA, max_iter=config.PAGERANK_MAX_ITER, tol=config.PAGERANK_TOL)
+        if graph.number_of_nodes()
+        else {}
+    )
+
+    # Documentos del corpus sin presencia en el grafo: reciben el mínimo.
+    fallback = min(raw.values()) if raw else 1.0 / len(doc_ids)
+    missing = [d for d in doc_ids if d not in raw]
+    if missing:
+        print(
+            f"  Aviso: {len(missing)} documentos sin enlaces en el grafo; se les asigna el PageRank mínimo.",
+            file=sys.stderr,
+        )
+    scores = {d: raw.get(d, fallback) for d in doc_ids}
+
+    lo, hi = min(scores.values()), max(scores.values())
+    span = hi - lo
+    normalized = {d: ((v - lo) / span if span > 0 else 0.0) for d, v in scores.items()}
+
+    return {
+        "alpha": config.PAGERANK_ALPHA,
+        "max_iter": config.PAGERANK_MAX_ITER,
+        "tol": config.PAGERANK_TOL,
+        "raw": {str(d): v for d, v in scores.items()},
+        "normalized": {str(d): v for d, v in normalized.items()},
+    }
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Indexa recursivamente una carpeta de documentos JSON.")
     parser.add_argument("root", type=Path, help="Carpeta raíz con los archivos JSON.")
@@ -92,6 +145,12 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--list-ids", action="store_true", help="Al terminar, imprime la correspondencia ID -> archivo."
+    )
+    parser.add_argument(
+        "--graph",
+        type=Path,
+        default=config.GRAPH_PATH,
+        help=f"JSON del grafo de enlaces (por defecto: {config.GRAPH_PATH}).",
     )
     return parser.parse_args()
 
@@ -128,7 +187,7 @@ def main() -> int:
     for path in files:
         relative = path.relative_to(root).as_posix()
         try:
-            doc_title, faculty_name, text, raw_id, _word_count = extract_text_from_json(path)
+            doc_title, faculty_name, text, raw_id, _word_count, _links = extract_text_from_json(path)
         except Exception as error:  # noqa: BLE001 - cualquier fallo de lectura omite el archivo
             skipped.append(relative)
             print(f"  Aviso: se omitió {relative} ({error})", file=sys.stderr)
@@ -174,6 +233,12 @@ def main() -> int:
 
     avgdl = (sum(doc_lengths.values()) / len(doc_lengths)) if doc_lengths else 0.0
 
+    try:
+        pagerank = compute_pagerank(args.graph.expanduser().resolve(), ordered_doc_ids)
+    except Exception as error:  # noqa: BLE001
+        print(f"Error al calcular PageRank: {error}", file=sys.stderr)
+        return 1
+
     payload = {
         "version": config.INDEX_FORMAT_VERSION,
         "created_at": datetime.now().isoformat(timespec="seconds"),
@@ -188,6 +253,7 @@ def main() -> int:
             "doc_freqs": dict(doc_freqs),
             "avgdl": avgdl,
         },
+        "pagerank": pagerank,
         "documents": documents,
         "inverted_index": {term: sorted(ids) for term, ids in sorted(inverted.items())},
     }
@@ -217,6 +283,7 @@ def main() -> int:
     print(f" Archivo de índice        : {output}")
     print(f" Tamaño del índice (disco): {format_size(index_size)}")
     print(f" Tiempo total             : {elapsed:.2f} s")
+    print(f" Nodos con PageRank      : {len(pagerank['raw']):,}")
     print(line)
 
     if args.list_ids:
