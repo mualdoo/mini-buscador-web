@@ -10,6 +10,7 @@ Ejecución (accesible desde la red local):
     # o bien:
     uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 """
+
 import logging
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -39,8 +40,7 @@ async def lifespan(_app: FastAPI):
         logger.info("Índice listo: %d documentos.", len(engine.documents))
     else:
         logger.warning(
-            "No hay un índice utilizable en %s. Ejecuta: python indexer.py RUTA_CARPETA_RAIZ",
-            config.INDEX_PATH,
+            "No hay un índice utilizable en %s. Ejecuta: python indexer.py RUTA_CARPETA_RAIZ", config.INDEX_PATH
         )
     yield
 
@@ -109,11 +109,18 @@ class SearchResponse(BaseModel):
     metrics: Optional[Metrics] = None
 
 
+class LinkItem(BaseModel):
+    id: int
+    title: str
+
+
 class DocumentResponse(BaseModel):
     id: int
     title: str
     faculty: str
     content: str
+    word_count: int
+    links: List[LinkItem] = []
 
 
 # --------------------------------------------------------------------------- #
@@ -122,10 +129,7 @@ class DocumentResponse(BaseModel):
 def require_index() -> None:
     """Recarga el índice si cambió en disco; responde 503 si no hay uno usable."""
     if not engine.refresh():
-        raise HTTPException(
-            status_code=503,
-            detail="El índice no está disponible. Ejecuta indexer.py para generarlo.",
-        )
+        raise HTTPException(status_code=503, detail="El índice no está disponible. Ejecuta indexer.py para generarlo.")
 
 
 # --------------------------------------------------------------------------- #
@@ -140,9 +144,7 @@ def index() -> FileResponse:
 @app.get("/api/test-queries", response_model=TestQueriesResponse)
 def test_queries() -> TestQueriesResponse:
     """Consultas de prueba, leídas de test_queries.json."""
-    return TestQueriesResponse(
-        queries=[TestQuery(id=q["id"], text=q["text"]) for q in engine.test_queries()]
-    )
+    return TestQueriesResponse(queries=[TestQuery(id=q["id"], text=q["text"]) for q in engine.test_queries()])
 
 
 @app.get("/api/search", response_model=SearchResponse)
@@ -150,8 +152,7 @@ def search(
     q: str = Query(..., min_length=1, max_length=300, description="Consulta de búsqueda"),
     top_k: int = Query(10, ge=1, le=50, description="Máximo de resultados a devolver"),
     beta: float = Query(
-        config.DEFAULT_BETA, gt=0, le=10,
-        description="β de la medida F (opcional; el frontend no lo envía)",
+        config.DEFAULT_BETA, gt=0, le=10, description="β de la medida F (opcional; el frontend no lo envía)"
     ),
 ) -> SearchResponse:
     """Búsqueda por coincidencia exacta de términos, con métricas cuando aplican."""
