@@ -31,7 +31,8 @@ def procesar_carpeta(carpeta: Path) -> None:
         # if int(word_count) >= 300:
         #     continue
 
-        print(f"{id} | {faculty} | {title}")
+        print(f"{id} : {title}")
+        # print(f"{id} | {faculty} | {title}")
 
 
 if __name__ == "__main__":

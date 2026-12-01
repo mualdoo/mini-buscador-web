@@ -36,6 +36,8 @@ import time
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Tuple
+from collections import Counter
+
 
 import config
 from text_extraction import extract_text_from_json
@@ -121,7 +123,7 @@ def main() -> int:
     # --- Extracción ------------------------------------------------------- #
     # El ID proviene del campo entero "id" dentro de cada JSON.
     documents: Dict[str, dict] = {}
-    extracted_texts: Dict[str, str] = {}
+    extracted_texts: Dict[int, str] = {}
     skipped: List[str] = []
     for path in files:
         relative = path.relative_to(root).as_posix()
@@ -132,14 +134,15 @@ def main() -> int:
             print(f"  Aviso: se omitió {relative} ({error})", file=sys.stderr)
             continue
 
-        doc_id = str(raw_id)
+        doc_id_int = int(raw_id)
+        doc_id = str(doc_id_int)
         if doc_id in documents:
             print(
                 f"  Aviso: ID duplicado {doc_id} en {relative} (ya registrado desde {documents[doc_id]['path']}); se sobrescribe.",
                 file=sys.stderr,
             )
 
-        extracted_texts[doc_id] = text
+        extracted_texts[doc_id_int] = text
         documents[doc_id] = {
             "title": doc_title,
             "faculty": faculty_name,
@@ -155,14 +158,36 @@ def main() -> int:
     if len(faculties) != config.EXPECTED_FACULTIES:
         print(f"Aviso: se encontraron {len(faculties)} facultades (se esperaban {config.EXPECTED_FACULTIES}).")
 
-    # --- Índice invertido (normalización + stopwords + stemming) ---------- #
+    # --- Índice invertido + datos para BM25 ------------------------------- #
     inverted = procesador.crear_indice_invertido(extracted_texts)
+
+    ordered_doc_ids = sorted(extracted_texts.keys())
+    doc_tokens: Dict[str, List[str]] = {}
+    doc_lengths: Dict[str, int] = {}
+    doc_freqs: Counter = Counter()
+
+    for d_id in ordered_doc_ids:
+        tokens = procesador.procesar(extracted_texts[d_id])
+        doc_tokens[str(d_id)] = tokens
+        doc_lengths[str(d_id)] = len(tokens)
+        doc_freqs.update(set(tokens))
+
+    avgdl = (sum(doc_lengths.values()) / len(doc_lengths)) if doc_lengths else 0.0
 
     payload = {
         "version": config.INDEX_FORMAT_VERSION,
         "created_at": datetime.now().isoformat(timespec="seconds"),
         "root": str(root),
         "text_processing": procesador.processing_fingerprint(),
+        "bm25": {
+            "k1": 1.5,
+            "b": 0.75,
+            "doc_ids": ordered_doc_ids,
+            "doc_tokens": doc_tokens,
+            "doc_lengths": doc_lengths,
+            "doc_freqs": dict(doc_freqs),
+            "avgdl": avgdl,
+        },
         "documents": documents,
         "inverted_index": {term: sorted(ids) for term, ids in sorted(inverted.items())},
     }

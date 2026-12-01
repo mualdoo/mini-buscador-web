@@ -16,7 +16,8 @@ from typing import Dict, List, Optional, Set
 
 import config
 from text_extraction import extract_text_from_json
-from factory import procesador
+from factory import procesador, buscador, crear_buscador
+from buscador_base import BuscadorStrategy
 
 logger = logging.getLogger(__name__)
 
@@ -149,9 +150,17 @@ class SearchEngine:
     recarga automáticamente en la siguiente petición (sin reiniciar el servidor).
     """
 
-    def __init__(self, index_path: Path, test_queries_path: Path) -> None:
+    def __init__(
+        self,
+        index_path: Path,
+        test_queries_path: Path,
+        procesador_inst,
+        buscador_inst: Optional[BuscadorStrategy] = None,
+    ) -> None:
         self.index_path = Path(index_path)
         self.test_queries_path = Path(test_queries_path)
+        self.procesador = procesador_inst
+        self.buscador: BuscadorStrategy = buscador_inst or crear_buscador()
         self.documents: Dict[int, dict] = {}
         self.index: Dict[str, Set[int]] = {}
         self._mtime: Optional[int] = None
@@ -179,13 +188,16 @@ class SearchEngine:
                 data = json.load(handle)
 
             documents = {int(doc_id): doc for doc_id, doc in data["documents"].items()}
-            index = {term: set(ids) for term, ids in data["inverted_index"].items()}
+            index = {term: {int(doc_id) for doc_id in ids} for term, ids in data["inverted_index"].items()}
 
-            if data.get("text_processing") != procesador.processing_fingerprint():
+            if data.get("text_processing") != self.procesador.processing_fingerprint():
                 logger.warning(
                     "El índice se creó con otra configuración de stopwords/sufijos. "
                     "Vuelve a ejecutar indexer.py para evitar resultados inconsistentes."
                 )
+
+            if hasattr(self.buscador, "cargar_desde_indice"):
+                self.buscador.cargar_desde_indice(data)
 
             self.documents, self.index = documents, index
             self._ready = True
@@ -193,6 +205,8 @@ class SearchEngine:
         except Exception:  # noqa: BLE001
             logger.exception("No se pudo leer el índice %s", self.index_path)
             self.documents, self.index = {}, {}
+            if hasattr(self.buscador, "limpiar"):
+                self.buscador.limpiar()
             self._ready = False
         finally:
             self._mtime = mtime
@@ -240,9 +254,9 @@ class SearchEngine:
 
     def find_test_query(self, query: str) -> Optional[dict]:
         """Busca la consulta en el catálogo (sin distinguir mayúsculas, acentos ni espacios extra)."""
-        key = procesador.normalizar(query)
+        key = self.procesador.normalizar(query)
         for candidate in self.test_queries():
-            if procesador.normalizar(candidate["text"]) == key:
+            if self.procesador.normalizar(candidate["text"]) == key:
                 return candidate
         return None
 
@@ -274,19 +288,24 @@ class SearchEngine:
             has_metrics -> bool
             metrics     -> dict o None
         """
-        ranking, terminos, _ = buscar(query, self.index, self.documents, top_k)
+        if not self.refresh():
+            return {"results": [], "has_metrics": False, "metrics": None}
 
-        results = []
-        for doc_id in ranking:
-            if doc_id in self.documents:
-                lookup_key = doc_id
-            else:
-                try:
-                    lookup_key = int(doc_id)
-                except (ValueError, TypeError):
-                    lookup_key = doc_id
-            doc = self.documents[lookup_key]
-            results.append({"id": doc_id, "title": doc["title"], "faculty": doc["faculty"], "snippet": doc["snippet"]})
+        terminos = self.procesador.procesar(query)
+        ranking = self.buscador.buscar(
+            query=query, procesador=self.procesador, index=self.index, documents=self.documents, top_k=top_k
+        )
+
+        results = [
+            {
+                "id": doc_id,
+                "title": self.documents[doc_id]["title"],
+                "faculty": self.documents[doc_id]["faculty"],
+                "snippet": self.documents[doc_id]["snippet"],
+            }
+            for doc_id in ranking
+            if doc_id in self.documents
+        ]
 
         relevantes = self.relevant_docs_for(query, terminos)
         metrics = build_metrics(ranking, relevantes, beta) if relevantes else None
@@ -295,4 +314,4 @@ class SearchEngine:
 
 
 # Instancia única que usa el servidor.
-engine = SearchEngine(config.INDEX_PATH, config.TEST_QUERIES_PATH)
+engine = SearchEngine(config.INDEX_PATH, config.TEST_QUERIES_PATH, procesador, buscador)
