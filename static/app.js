@@ -24,6 +24,9 @@
     backBtn: $('#back-btn'),
     docTitle: $('#doc-title'),
     docFaculty: $('#doc-faculty'),
+    docWords: $('#doc-words'),
+    docLinksList: $('#doc-links-list'),
+    docLinksEmpty: $('#doc-links-empty'),
     docContent: $('#doc-content'),
     dialog: $('#metrics-dialog'),
     metricsClose: $('#metrics-close'),
@@ -245,9 +248,29 @@
   /* Vista de documento                                                      */
   /* ---------------------------------------------------------------------- */
 
+  function renderDocLinks(links) {
+    els.docLinksList.replaceChildren();
+    els.docLinksEmpty.hidden = links.length > 0;
+
+    for (const link of links) {
+      const item = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'doc-link-btn';
+      button.textContent = link.title;
+      button.addEventListener('click', () => openDocument(link.id));
+      item.append(button);
+      els.docLinksList.append(item);
+    }
+  }
+
   function renderDocument(doc) {
     els.docTitle.textContent = doc.title;
-    els.docFaculty.textContent = doc.faculty;
+    els.docFaculty.textContent = `Facultad de ${doc.faculty}`;
+
+    const words = Number(doc.word_count) || 0;
+    els.docWords.textContent =
+      `${words.toLocaleString('es-MX')} ${words === 1 ? 'palabra' : 'palabras'}`;
 
     els.docContent.replaceChildren();
     const paragraphs = String(doc.content).split(/\n{2,}/);
@@ -256,10 +279,14 @@
       p.textContent = text.trim();
       els.docContent.append(p);
     }
+
+    renderDocLinks(doc.links || []);
   }
 
   async function openDocument(id) {
-    state.scrollY = window.scrollY;
+    // Solo se recuerda el scroll de la lista de resultados; al saltar entre
+    // documentos enlazados no se sobrescribe, así "Regresar" vuelve a donde estabas.
+    if (document.body.dataset.view === 'results') state.scrollY = window.scrollY;
     try {
       const doc = await fetchJSON(`/api/document/${encodeURIComponent(id)}`);
       renderDocument(doc);

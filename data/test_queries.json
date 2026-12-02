@@ -2,6 +2,226 @@
   "queries": [
     {
       "id": 1,
+      "text": "Inteligencia artificial",
+      "relevant": [
+        2469261017,
+        200958057,
+        1380543342,
+        2089196061,
+        4232056697
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Arquitectura sustentable",
+      "relevant": [
+        2824145237,
+        3091665839,
+        3212852788,
+        911089583,
+        3632320964
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Estados financieros",
+      "relevant": [
+        2021429350,
+        2564656016,
+        1701793599,
+        858952201,
+        1984361128
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Derechos humanos",
+      "relevant": [
+        886889209,
+        4251408196,
+        249235517,
+        3480637264,
+        1908048005
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Genética y ADN",
+      "relevant": [
+        2493561551,
+        3946555907,
+        3020817214,
+        2801622374,
+        678725025
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Robótica e IoT",
+      "relevant": [
+        1131922096,
+        898070761,
+        3592153769,
+        1822937086,
+        1830906451
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Cinematografía",
+      "relevant": [
+        1794563,
+        2390736399,
+        1154596652,
+        1474834177,
+        4177307271
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Política monetaria",
+      "relevant": [
+        1792944560,
+        2784283419,
+        1639047279,
+        3793140266,
+        3475412074
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Agroecología",
+      "relevant": [
+        2478154563,
+        1698114692,
+        2208303099,
+        773845638,
+        2848833348
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Psicología cognitiva",
+      "relevant": [
+        3679223537,
+        4255407602,
+        2327927596,
+        1842993531,
+        3264676933
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Gestión estratégica y liderazgo empresarial",
+      "relevant": [
+        2161547885,
+        3199893446,
+        1188852196,
+        1534932122,
+        676669154
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Vanguardias del arte moderno",
+      "relevant": [
+        408191714,
+        1286413603,
+        3543244607,
+        2894656449,
+        340546893
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Opinión pública en medios digitales",
+      "relevant": [
+        3736459636,
+        1925320186,
+        3005429185,
+        2528384436,
+        2179860763
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Cálculo diferencial y ecuaciones diferenciales",
+      "relevant": [
+        2702167566,
+        2428057435,
+        1949844142,
+        962336457,
+        2427405690
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Cinética y catálisis en reacciones químicas",
+      "relevant": [
+        3360922666,
+        3951031655,
+        1532058878,
+        1287170855,
+        1557045671
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Fisiología y nutrición en el deporte",
+      "relevant": [
+        4014675579,
+        2243704482,
+        2387381433,
+        1061305104,
+        1019696098
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Prevención de infecciones en enfermería",
+      "relevant": [
+        933444808,
+        2946099554,
+        1081311742,
+        3179896743,
+        2128248679
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Tratamiento de caries y enfermedad periodontal",
+      "relevant": [
+        601697791,
+        2956845474,
+        3845811544,
+        1832913293,
+        2414134737
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Destilación y transferencia de calor industrial",
+      "relevant": [
+        1439480891,
+        345147733,
+        1935546705,
+        1024020539,
+        1451376354
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Control de zoonosis en medicina veterinaria",
+      "relevant": [
+        4278647648,
+        226028762,
+        4147249770,
+        1461247629,
+        721973988
+      ]
+    },
+    {
+      "id": 21,
       "text": "¿Qué es la recuperación de información y cuáles son sus principales aplicaciones?",
       "relevant": [
         1871895951,
@@ -12,7 +232,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": 22,
       "text": "¿Cómo funciona el aprendizaje automático y qué lo diferencia del aprendizaje profundo?",
       "relevant": [
         200958057,
@@ -24,7 +244,7 @@
       ]
     },
     {
-      "id": 3,
+      "id": 23,
       "text": "¿Qué papel juegan los microcontroladores y sensores en el internet de las cosas y la robótica?",
       "relevant": [
         3592153769,
@@ -36,7 +256,7 @@
       ]
     },
     {
-      "id": 4,
+      "id": 24,
       "text": "¿Cómo se diseña una edificación con arquitectura bioclimática y sustentable?",
       "relevant": [
         3091665839,
@@ -48,7 +268,7 @@
       ]
     },
     {
-      "id": 5,
+      "id": 25,
       "text": "¿Cuáles son las características del surrealismo, el dadaísmo y el cubismo en las artes visuales?",
       "relevant": [
         2894656449,
@@ -60,7 +280,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": 26,
       "text": "¿Qué elementos intervienen en la realización cinematográfica, desde el guion hasta la fotografía?",
       "relevant": [
         2390736399,
@@ -72,7 +292,7 @@
       ]
     },
     {
-      "id": 7,
+      "id": 27,
       "text": "¿Cómo promueven la sostenibilidad agrícola la agroecología, la permacultura y la rotación de cultivos?",
       "relevant": [
         2478154563,
@@ -84,7 +304,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": 28,
       "text": "¿Cuál es la relación entre genética, biología molecular y evolución biológica?",
       "relevant": [
         2493561551,
@@ -95,7 +315,7 @@
       ]
     },
     {
-      "id": 9,
+      "id": 29,
       "text": "¿Cómo influyen las redes sociales y el periodismo digital en la opinión pública y la comunicación política?",
       "relevant": [
         3005429185,
@@ -107,7 +327,7 @@
       ]
     },
     {
-      "id": 10,
+      "id": 30,
       "text": "¿Qué principios rigen la mecánica clásica, la termodinámica y el electromagnetismo en física?",
       "relevant": [
         2487302440,
@@ -115,181 +335,6 @@
         789267840,
         694649434,
         2428057435
-      ]
-    },
-    {
-      "id": 11,
-      "text": "¿Cómo se analiza el poder político, la democracia y los derechos humanos desde las ciencias sociales?",
-      "relevant": [
-        3498255439,
-        3480637264,
-        886889209,
-        1412451094,
-        4268445608,
-        3576149636
-      ]
-    },
-    {
-      "id": 12,
-      "text": "¿Qué estudia la química orgánica y la cinética química en las reacciones y compuestos?",
-      "relevant": [
-        3479616372,
-        3360922666,
-        1532058878,
-        3951031655,
-        926480136
-      ]
-    },
-    {
-      "id": 13,
-      "text": "¿Para qué sirven los estados financieros, la auditoría y el control interno en una empresa?",
-      "relevant": [
-        2021429350,
-        687493716,
-        1457200421,
-        34628430,
-        2564656016,
-        1701793599
-      ]
-    },
-    {
-      "id": 14,
-      "text": "¿Cómo se aplican la fisiología del ejercicio, la biomecánica y la nutrición deportiva en el rendimiento?",
-      "relevant": [
-        4014675579,
-        1506129123,
-        2243704482,
-        2387381433,
-        1061305104
-      ]
-    },
-    {
-      "id": 15,
-      "text": "¿Cuál es la diferencia entre el derecho constitucional, el derecho penal y el derecho mercantil?",
-      "relevant": [
-        249235517,
-        1725245847,
-        1581385054,
-        2741650483,
-        1334197899,
-        3545470776
-      ]
-    },
-    {
-      "id": 16,
-      "text": "¿Cómo afectan la política monetaria, la inflación y los bancos centrales a la macroeconomía?",
-      "relevant": [
-        1792944560,
-        1639047279,
-        2784283419,
-        3793140266,
-        3475412074,
-        888566684
-      ]
-    },
-    {
-      "id": 17,
-      "text": "¿En qué consisten el proceso enfermero, la atención primaria y la prevención de infecciones nosocomiales?",
-      "relevant": [
-        2128248679,
-        2048384182,
-        933444808,
-        2946099554,
-        3179896743,
-        1729858622
-      ]
-    },
-    {
-      "id": 18,
-      "text": "¿Cuáles son las causas y tratamientos de la caries, la enfermedad periodontal y la mala oclusión?",
-      "relevant": [
-        601697791,
-        2956845474,
-        605981248,
-        3845811544,
-        38123958,
-        1832913293
-      ]
-    },
-    {
-      "id": 19,
-      "text": "¿Qué abordan la epistemología, la ética, la lógica y la metafísica dentro de la filosofía?",
-      "relevant": [
-        3021192555,
-        169785723,
-        2075926515,
-        3675519970,
-        2242582659
-      ]
-    },
-    {
-      "id": 20,
-      "text": "¿Cómo se relacionan la ingeniería civil, la ingeniería estructural y la resistencia de materiales?",
-      "relevant": [
-        1415237807,
-        2338632465,
-        1729796064,
-        2159820657,
-        4249954461
-      ]
-    },
-    {
-      "id": 21,
-      "text": "¿Qué procesos de separación y transporte se estudian en la ingeniería química, como destilación y transferencia de calor?",
-      "relevant": [
-        1439480891,
-        345147733,
-        1451376354,
-        1935546705,
-        3351713958,
-        1024020539
-      ]
-    },
-    {
-      "id": 22,
-      "text": "¿Qué áreas analizan fonética, fonología, sintaxis, semántica y pragmática en el estudio del lenguaje?",
-      "relevant": [
-        1249303828,
-        2060533372,
-        4096447675,
-        1943060074,
-        2750967737,
-        2231003220
-      ]
-    },
-    {
-      "id": 23,
-      "text": "¿Cómo se vinculan la inmunología, la farmacología, la epidemiología y la medicina interna?",
-      "relevant": [
-        987806383,
-        442651267,
-        3899556575,
-        827183641,
-        1838357693
-      ]
-    },
-    {
-      "id": 24,
-      "text": "¿Qué enfermedades infecciosas, zoonosis y medidas de profilaxis se atienden en medicina veterinaria?",
-      "relevant": [
-        4278647648,
-        4147249770,
-        1461247629,
-        721973988,
-        226028762,
-        2790275745
-      ]
-    },
-    {
-      "id": 25,
-      "text": "¿Cómo abordan la conducta humana la psicología cognitiva, el conductismo, el psicoanálisis y la neuropsicología?",
-      "relevant": [
-        3679223537,
-        2422264442,
-        1307933974,
-        3264676933,
-        3628716458,
-        37106033
       ]
     }
   ]

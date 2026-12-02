@@ -219,8 +219,22 @@ class SearchEngine:
         file_path = Path(doc["path"])
         if not file_path.is_absolute():
             file_path = (Path(config.CORPUS_PATH) / file_path).resolve()
-        doc_title, faculty_name, text, raw_id, _word_count = extract_text_from_json(file_path)
-        return {"id": doc_id, "title": doc["title"], "faculty": doc["faculty"], "content": text}
+        _title, _faculty, text, _raw_id, word_count, links = extract_text_from_json(file_path)
+
+        # Solo enlaces a documentos indexados (los demás darían 404 al hacer clic).
+        link_items = [
+            {"id": int(link_id), "title": link_title}
+            for link_id, link_title in links.items()
+            if int(link_id) in self.documents
+        ]
+        return {
+            "id": doc_id,
+            "title": doc["title"],
+            "faculty": doc["faculty"],
+            "content": text,
+            "word_count": word_count,
+            "links": link_items,
+        }
 
     # ---- Consultas de prueba -------------------------------------------- #
     def test_queries(self) -> List[dict]:

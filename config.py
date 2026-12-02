@@ -32,3 +32,10 @@ SNIPPET_LENGTH = 300  # caracteres de la vista previa (el CSS la recorta a 2 ren
 # Consultas libres: True = se usa la heurística `free_query_relevant_docs` para
 # calcular métricas; False = las consultas libres devuelven has_metrics = false.
 ENABLE_FREE_QUERY_HEURISTIC = False
+
+# Grafo de enlaces y PageRank
+GRAPH_PATH = Path(os.environ.get("BUSQUEDA_GRAPH_PATH", BASE_DIR / "data" / "graph.json"))
+PAGERANK_LAMBDA = 0.5  # score = base · (1 + λ · PR_norm)
+PAGERANK_ALPHA = 0.85  # factor de amortiguamiento
+PAGERANK_MAX_ITER = 100
+PAGERANK_TOL = 1e-6

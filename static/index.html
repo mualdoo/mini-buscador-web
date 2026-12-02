@@ -67,19 +67,32 @@
     </section>
 
     <!-- Vista de documento -->
+    <!-- Vista de documento -->
     <section id="document-view" class="page" hidden>
       <button type="button" id="back-btn" class="back-btn">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M19 12H5M12 19l-7-7 7-7"/>
         </svg>
         Regresar
       </button>
-      <article class="doc">
-        <h2 id="doc-title" class="doc-title"></h2>
-        <p id="doc-faculty" class="doc-faculty"></p>
-        <div id="doc-content" class="doc-content"></div>
-      </article>
+
+      <div class="doc-layout">
+        <article class="doc">
+          <h2 id="doc-title" class="doc-title"></h2>
+          <div class="doc-meta">
+            <p id="doc-faculty" class="doc-faculty"></p>
+            <p id="doc-words" class="doc-words"></p>
+          </div>
+          <div id="doc-content" class="doc-content"></div>
+        </article>
+
+        <aside class="doc-links" aria-labelledby="doc-links-title">
+          <h3 id="doc-links-title" class="doc-links-title">Enlaces disponibles</h3>
+          <ul id="doc-links-list" class="doc-links-list"></ul>
+          <p id="doc-links-empty" class="doc-links-empty" hidden>Este documento no tiene enlaces.</p>
+        </aside>
+      </div>
     </section>
   </main>
 

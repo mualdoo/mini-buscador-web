@@ -22,6 +22,7 @@ index.json
 *_index.json
 corpus_test/
 *.log
+utils/
 
 # Editores e IDEs
 .vscode/
